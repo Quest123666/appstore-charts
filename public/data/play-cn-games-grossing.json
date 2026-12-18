@@ -8,7 +8,7 @@
   "chart": "grossing",
   "chartLabel": "畅销榜",
   "count": 100,
-  "fetchedAt": "2026-12-17T20:56:54.284Z",
+  "fetchedAt": "2026-12-18T00:16:06.706Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,7 +20,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fatmerge.global",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5594883,
+      "rating": 4.5594225,
       "ratingText": "4.6"
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.multicastgames.butcher",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.262137,
+      "rating": 4.263002,
       "ratingText": "4.3"
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cedargames.mysterytown",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.8412447,
+      "rating": 4.841293,
       "ratingText": "4.8"
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.combo.yarnflow",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.3990345,
+      "rating": 4.3973646,
       "ratingText": "4.4"
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.abi.colony.flow",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6838183,
+      "rating": 4.6832023,
       "ratingText": "4.7"
     },
     {
@@ -80,7 +80,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.epicgames.fortnite",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5801806,
+      "rating": 4.580398,
       "ratingText": "4.6"
     },
     {
@@ -92,23 +92,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.bingo.cruise.free.best.top.game",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.805855,
+      "rating": 4.8061466,
       "ratingText": "4.8"
     },
     {
       "rank": 8,
-      "id": "com.funtomic.matchmasters",
-      "name": "匹配大师 - 玩家对玩家匹配3益智游戏",
-      "artist": "Candivore",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY_fwUQYu1_5m9_WilccYX31eDvyFq8Lom6L5WhQID-oNOLqDwos1_QIUbSBJ4cO056o70divnQLb-z5Oi2moTo8kcl6A",
-      "url": "https://play.google.com/store/apps/details?id=com.funtomic.matchmasters",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.677043,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 9,
       "id": "com.everywear.game5",
       "name": "Merge Mansion: Puzzles & Story",
       "artist": "Metacore Games Oy",
@@ -116,8 +104,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.everywear.game5",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.284791,
+      "rating": 4.2848444,
       "ratingText": "4.3"
+    },
+    {
+      "rank": 9,
+      "id": "com.funtomic.matchmasters",
+      "name": "匹配大师 - 玩家对玩家匹配3益智游戏",
+      "artist": "Candivore",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY_fwUQYu1_5m9_WilccYX31eDvyFq8Lom6L5WhQID-oNOLqDwos1_QIUbSBJ4cO056o70divnQLb-z5Oi2moTo8kcl6A",
+      "url": "https://play.google.com/store/apps/details?id=com.funtomic.matchmasters",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6770325,
+      "ratingText": "4.7"
     },
     {
       "rank": 10,
@@ -128,7 +128,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.chess",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7500153,
+      "rating": 4.750121,
       "ratingText": "4.8"
     },
     {
@@ -140,7 +140,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.vigafun.funfinity.foodhunt",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.580892,
+      "rating": 4.580619,
       "ratingText": "4.6"
     },
     {
@@ -152,35 +152,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.firsttouchgames.dls7",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.527952,
+      "rating": 4.527943,
       "ratingText": "4.5"
     },
     {
       "rank": 13,
-      "id": "com.cooking.bingo.ldkwh",
-      "name": "Bingo Frenzy™-Live Bingo Games",
-      "artist": "VERTEX GAMES PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphalkaTYZUJ6lFii3ze63ousj7WuKix09TshiY7tn1kgTV3cXBvDHklCTt82lqPVtD8t-7MF9TFPLihF05Pc6DJ46AjDF6w",
-      "url": "https://play.google.com/store/apps/details?id=com.cooking.bingo.ldkwh",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.8384233,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 14,
-      "id": "com.rotatelab.cubeblast",
-      "name": "Cube Land Puzzle Game",
-      "artist": "Rotatelab Yazilim ve Bilisim A.S.",
-      "icon": "https://play-lh.googleusercontent.com/OxZ_l4qJpJOVmuCiGAXBXSMA5EyJZsjik90OkXbbXCQjDW7ho99Rr2f7YjWxjidw1VTdM22d3XtUbTqV6eegxuc",
-      "url": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.49372,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 15,
       "id": "com.grandgames.magicsort",
       "name": "Magic Sort!",
       "artist": "Grand Games A.Ş.",
@@ -188,8 +164,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.grandgames.magicsort",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5714126,
+      "rating": 4.5713825,
       "ratingText": "4.6"
+    },
+    {
+      "rank": 14,
+      "id": "com.cooking.bingo.ldkwh",
+      "name": "Bingo Frenzy™-Live Bingo Games",
+      "artist": "VERTEX GAMES PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphalkaTYZUJ6lFii3ze63ousj7WuKix09TshiY7tn1kgTV3cXBvDHklCTt82lqPVtD8t-7MF9TFPLihF05Pc6DJ46AjDF6w",
+      "url": "https://play.google.com/store/apps/details?id=com.cooking.bingo.ldkwh",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.8383985,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 15,
+      "id": "com.rotatelab.cubeblast",
+      "name": "Cube Land Puzzle Game",
+      "artist": "Rotatelab Yazilim ve Bilisim A.S.",
+      "icon": "https://play-lh.googleusercontent.com/OxZ_l4qJpJOVmuCiGAXBXSMA5EyJZsjik90OkXbbXCQjDW7ho99Rr2f7YjWxjidw1VTdM22d3XtUbTqV6eegxuc",
+      "url": "https://play.google.com/store/apps/details?id=com.rotatelab.cubeblast",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.50085,
+      "ratingText": "4.5"
     },
     {
       "rank": 16,
@@ -200,7 +200,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.GybeGames.ColorBlockJam",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.3376493,
+      "rating": 4.338042,
       "ratingText": "4.3"
     },
     {
@@ -212,35 +212,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.homagames.studio.allinhole",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.759875,
+      "rating": 4.760049,
       "ratingText": "4.8"
     },
     {
       "rank": 18,
-      "id": "adventure.party.real.life",
-      "name": "Sunday City",
-      "artist": "KEFIR!",
-      "icon": "https://play-lh.googleusercontent.com/NLweqBTw-ZOqfrIysgCK6373GLaJc0MhfE7LzITkIvRZML8n7BDCPlc8v-mdL0HGuY0kQvXJz47RsEfbPNmL",
-      "url": "https://play.google.com/store/apps/details?id=adventure.party.real.life",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.4741683,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 19,
-      "id": "com.axlebolt.standoff2",
-      "name": "Standoff 2",
-      "artist": "AXLEBOLT LTD",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY-k6ICevYebeE0ur5DKaD4w_2CpEioQO3c5rqgfm0UzxfprD9ijduFwHEXUUuXrHGGwwgqtCnLILtxVVtBAyp5KpEuWSE",
-      "url": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.500387,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 20,
       "id": "com.miniclip.eightballpool",
       "name": "8 Ball Pool",
       "artist": "Miniclip.com",
@@ -248,8 +224,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.miniclip.eightballpool",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.741679,
+      "rating": 4.7416677,
       "ratingText": "4.7"
+    },
+    {
+      "rank": 19,
+      "id": "adventure.party.real.life",
+      "name": "Sunday City",
+      "artist": "KEFIR!",
+      "icon": "https://play-lh.googleusercontent.com/NLweqBTw-ZOqfrIysgCK6373GLaJc0MhfE7LzITkIvRZML8n7BDCPlc8v-mdL0HGuY0kQvXJz47RsEfbPNmL",
+      "url": "https://play.google.com/store/apps/details?id=adventure.party.real.life",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4752293,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 20,
+      "id": "com.axlebolt.standoff2",
+      "name": "Standoff 2",
+      "artist": "AXLEBOLT LTD",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphY-k6ICevYebeE0ur5DKaD4w_2CpEioQO3c5rqgfm0UzxfprD9ijduFwHEXUUuXrHGGwwgqtCnLILtxVVtBAyp5KpEuWSE",
+      "url": "https://play.google.com/store/apps/details?id=com.axlebolt.standoff2",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5003676,
+      "ratingText": "4.5"
     },
     {
       "rank": 21,
@@ -260,7 +260,7 @@
       "url": "https://play.google.com/store/apps/details?id=ai.heyyyy.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6044393,
+      "rating": 4.604551,
       "ratingText": "4.6"
     },
     {
@@ -272,7 +272,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.percent.aos.luckydefense",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.331135,
+      "rating": 4.3310137,
       "ratingText": "4.3"
     },
     {
@@ -284,7 +284,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hitappsgames.wordsolitaire",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4833794,
+      "rating": 4.4834657,
       "ratingText": "4.5"
     },
     {
@@ -296,7 +296,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.ig.screwdom",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.587535,
+      "rating": 4.5876474,
       "ratingText": "4.6"
     },
     {
@@ -308,7 +308,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.a3.topgirl.gplay",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.643347,
+      "rating": 4.64328,
       "ratingText": "4.6"
     },
     {
@@ -320,7 +320,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.CircleGames.TidyRoom",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6192985,
+      "rating": 4.619119,
       "ratingText": "4.6"
     },
     {
@@ -332,7 +332,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.cyphergames.royalsmash",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6284127,
+      "rating": 4.6281824,
       "ratingText": "4.6"
     },
     {
@@ -344,11 +344,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.play.merge.restyle",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.895448,
+      "rating": 4.8954554,
       "ratingText": "4.9"
     },
     {
       "rank": 29,
+      "id": "com.fiveminlab.overgeared.hero.backpack.merge",
+      "name": "靠装勇者：背包合成RPG",
+      "artist": "5minlab Corp.",
+      "icon": "https://play-lh.googleusercontent.com/FlgRbNYRBUcP4XULi8iIliAvyd_RRPzzgXHqSi_Ye9Yy1Ta3G-wDVFI4Cp3iLY_sRkfXzdsqDEQlD0imdBFAJyg",
+      "url": "https://play.google.com/store/apps/details?id=com.fiveminlab.overgeared.hero.backpack.merge",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.7090364,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 30,
       "id": "jp.co.goodroid.hyper.busflow",
       "name": "Bus Traffic Fever!",
       "artist": "GOODROID,Inc.",
@@ -356,11 +368,11 @@
       "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.busflow",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.1448684,
+      "rating": 4.144893,
       "ratingText": "4.1"
     },
     {
-      "rank": 30,
+      "rank": 31,
       "id": "com.riotgames.league.teamfighttactics",
       "name": "TFT: Teamfight Tactics",
       "artist": "Riot Games, Inc",
@@ -372,7 +384,7 @@
       "ratingText": ""
     },
     {
-      "rank": 31,
+      "rank": 32,
       "id": "com.im30.ROE.gp",
       "name": "泰拉贝尔",
       "artist": "Make Time More Interesting Network Limited",
@@ -380,11 +392,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.im30.ROE.gp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5154104,
+      "rating": 4.515405,
       "ratingText": "4.5"
     },
     {
-      "rank": 32,
+      "rank": 33,
       "id": "com.fungames.battletanksbeta",
       "name": "战争机器：坦克军队游戏 (War Machines)",
       "artist": "Wildlife Studios",
@@ -392,32 +404,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.fungames.battletanksbeta",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.403034,
+      "rating": 4.4030867,
       "ratingText": "4.4"
     },
     {
-      "rank": 33,
-      "id": "com.fiveminlab.overgeared.hero.backpack.merge",
-      "name": "靠装勇者：背包合成RPG",
-      "artist": "5minlab Corp.",
-      "icon": "https://play-lh.googleusercontent.com/FlgRbNYRBUcP4XULi8iIliAvyd_RRPzzgXHqSi_Ye9Yy1Ta3G-wDVFI4Cp3iLY_sRkfXzdsqDEQlD0imdBFAJyg",
-      "url": "https://play.google.com/store/apps/details?id=com.fiveminlab.overgeared.hero.backpack.merge",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.7095327,
-      "ratingText": "4.7"
-    },
-    {
       "rank": 34,
-      "id": "com.gameduell.romme.treff.kartenspiel",
-      "name": "Rummy - Fun & Friends",
-      "artist": "GameDuell",
-      "icon": "https://play-lh.googleusercontent.com/_wsqzHqhSaktl3xvTg_G6ut-1xxXOQDijh3hgg_tdhV0J-ElsnsA09B5zBzm7DKCvGvJ08mbvnakn1eozShhCQE",
-      "url": "https://play.google.com/store/apps/details?id=com.gameduell.romme.treff.kartenspiel",
+      "id": "net.peakgames.Yuzbir",
+      "name": "101 Okey Plus Rummy Board Game",
+      "artist": "Zynga",
+      "icon": "https://play-lh.googleusercontent.com/P478PaJ7zEJrt2ZQwAIyE54M2sAKW8mlfoXV61lIEqFsHr_ZtQzA0Y9Y46dPizlrkbqKs74GcVdn8kmHVIrDAw",
+      "url": "https://play.google.com/store/apps/details?id=net.peakgames.Yuzbir",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6714325,
-      "ratingText": "4.7"
+      "rating": 4.418342,
+      "ratingText": "4.4"
     },
     {
       "rank": 35,
@@ -428,59 +428,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.percent.aos.cooptd",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5578423,
+      "rating": 4.558232,
       "ratingText": "4.6"
     },
     {
       "rank": 36,
-      "id": "net.peakgames.Yuzbir",
-      "name": "101 Okey Plus Rummy Board Game",
-      "artist": "Zynga",
-      "icon": "https://play-lh.googleusercontent.com/P478PaJ7zEJrt2ZQwAIyE54M2sAKW8mlfoXV61lIEqFsHr_ZtQzA0Y9Y46dPizlrkbqKs74GcVdn8kmHVIrDAw",
-      "url": "https://play.google.com/store/apps/details?id=net.peakgames.Yuzbir",
+      "id": "com.gameduell.romme.treff.kartenspiel",
+      "name": "Rummy - Fun & Friends",
+      "artist": "GameDuell",
+      "icon": "https://play-lh.googleusercontent.com/_wsqzHqhSaktl3xvTg_G6ut-1xxXOQDijh3hgg_tdhV0J-ElsnsA09B5zBzm7DKCvGvJ08mbvnakn1eozShhCQE",
+      "url": "https://play.google.com/store/apps/details?id=com.gameduell.romme.treff.kartenspiel",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.418358,
-      "ratingText": "4.4"
+      "rating": 4.6713576,
+      "ratingText": "4.7"
     },
     {
       "rank": 37,
-      "id": "com.checkbox.minershminer",
-      "name": "Idle Obelisk Miner",
-      "artist": "Checkbox Entertainment LTD",
-      "icon": "https://play-lh.googleusercontent.com/ZnA0knx9doBSiw4GPZFchMyPmwo5usthvMun5jiPnL2qENVGLpdUI5eimo-XGaxQQhFJXaOfH1gvB_mnDvS9GXY",
-      "url": "https://play.google.com/store/apps/details?id=com.checkbox.minershminer",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.872416,
-      "ratingText": "4.9"
-    },
-    {
-      "rank": 38,
-      "id": "com.rocket.holeit",
-      "name": "Hole it!",
-      "artist": "Supersonic Studios LTD",
-      "icon": "https://play-lh.googleusercontent.com/cobjoSw12bKF6VS1SqVxb6E9mRCDQ0sbQsOC3NhTanleIB1PCkMgOZlCmwUtEKokKnBFR6qqHel4cdrPKM4QzSo",
-      "url": "https://play.google.com/store/apps/details?id=com.rocket.holeit",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.676006,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 39,
-      "id": "com.pockethaven.roguelegend",
-      "name": "Rogue Legend - Roguelike RPG",
-      "artist": "PocketHaven",
-      "icon": "https://play-lh.googleusercontent.com/TJ2J_Xl-hXJ-067S_bG981LQgc1DbRAR3dCLATZ_ovXtB_Pj3yhxB2peGFMj2oD-iay-RxH0JKoT2ILjcPtT3aU",
-      "url": "https://play.google.com/store/apps/details?id=com.pockethaven.roguelegend",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6728797,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 40,
       "id": "com.ProjectMoon.LimbusCompany",
       "name": "Limbus Company",
       "artist": "Project Moon",
@@ -488,11 +452,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.ProjectMoon.LimbusCompany",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.4856098,
+      "rating": 3.4866807,
       "ratingText": "3.5"
     },
     {
-      "rank": 41,
+      "rank": 38,
+      "id": "com.gear2.growslayer",
+      "name": "Slayer Legend : Idle RPG",
+      "artist": "GEAR2",
+      "icon": "https://play-lh.googleusercontent.com/10UeXqK-Ark_vcCGfa7qwmh9nEMxuSygTLKaawR3qoQd0AQRRRebI6owc_1PYYg3ZqDl2zodOBFBo9oYgtbb",
+      "url": "https://play.google.com/store/apps/details?id=com.gear2.growslayer",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.672543,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 39,
       "id": "com.uncosoft.wordpuzzle",
       "name": "Sand Blocks: Drop Puzzle",
       "artist": "Rollic Games",
@@ -500,35 +476,47 @@
       "url": "https://play.google.com/store/apps/details?id=com.uncosoft.wordpuzzle",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.242221,
+      "rating": 4.2470026,
       "ratingText": "4.2"
     },
     {
-      "rank": 42,
-      "id": "com.devsisters.ck",
-      "name": "CookieRun: Kingdom",
-      "artist": "Devsisters Corporation",
-      "icon": "https://play-lh.googleusercontent.com/J1zzZf_Clyg51sikuBbfTMD_sGVK64Ki5vyVtn3MmkUUzQ-AxKWq2-WuVDnpkrpai6Icun3wXspttadNAxy4djI",
-      "url": "https://play.google.com/store/apps/details?id=com.devsisters.ck",
+      "rank": 40,
+      "id": "com.checkbox.minershminer",
+      "name": "Idle Obelisk Miner",
+      "artist": "Checkbox Entertainment LTD",
+      "icon": "https://play-lh.googleusercontent.com/ZnA0knx9doBSiw4GPZFchMyPmwo5usthvMun5jiPnL2qENVGLpdUI5eimo-XGaxQQhFJXaOfH1gvB_mnDvS9GXY",
+      "url": "https://play.google.com/store/apps/details?id=com.checkbox.minershminer",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7403936,
+      "rating": 4.8721437,
+      "ratingText": "4.9"
+    },
+    {
+      "rank": 41,
+      "id": "com.rocket.holeit",
+      "name": "Hole it!",
+      "artist": "Supersonic Studios LTD",
+      "icon": "https://play-lh.googleusercontent.com/cobjoSw12bKF6VS1SqVxb6E9mRCDQ0sbQsOC3NhTanleIB1PCkMgOZlCmwUtEKokKnBFR6qqHel4cdrPKM4QzSo",
+      "url": "https://play.google.com/store/apps/details?id=com.rocket.holeit",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.67901,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 42,
+      "id": "com.pockethaven.roguelegend",
+      "name": "Rogue Legend - Roguelike RPG",
+      "artist": "PocketHaven",
+      "icon": "https://play-lh.googleusercontent.com/TJ2J_Xl-hXJ-067S_bG981LQgc1DbRAR3dCLATZ_ovXtB_Pj3yhxB2peGFMj2oD-iay-RxH0JKoT2ILjcPtT3aU",
+      "url": "https://play.google.com/store/apps/details?id=com.pockethaven.roguelegend",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.672064,
       "ratingText": "4.7"
     },
     {
       "rank": 43,
-      "id": "com.highbrow.games.dvo",
-      "name": "龙村3",
-      "artist": "highbrow",
-      "icon": "https://play-lh.googleusercontent.com/xkwb3p2V6SkaxRq3uC_NM3n_tkw_UOcfe6uw75plux3o-e_XiY5Ixis8HTfjjix0U14HMqIbVNICs8IoVRFs",
-      "url": "https://play.google.com/store/apps/details?id=com.highbrow.games.dvo",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.828301,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 44,
       "id": "com.catsbit.oxidesurvivalisland",
       "name": "氧化物：生存岛 - 生存、制作、征服！",
       "artist": "HYPERHUG",
@@ -536,11 +524,35 @@
       "url": "https://play.google.com/store/apps/details?id=com.catsbit.oxidesurvivalisland",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.378369,
+      "rating": 4.378528,
       "ratingText": "4.4"
     },
     {
+      "rank": 44,
+      "id": "com.devsisters.ck",
+      "name": "CookieRun: Kingdom",
+      "artist": "Devsisters Corporation",
+      "icon": "https://play-lh.googleusercontent.com/J1zzZf_Clyg51sikuBbfTMD_sGVK64Ki5vyVtn3MmkUUzQ-AxKWq2-WuVDnpkrpai6Icun3wXspttadNAxy4djI",
+      "url": "https://play.google.com/store/apps/details?id=com.devsisters.ck",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.73916,
+      "ratingText": "4.7"
+    },
+    {
       "rank": 45,
+      "id": "com.highbrow.games.dvo",
+      "name": "龙村3",
+      "artist": "highbrow",
+      "icon": "https://play-lh.googleusercontent.com/xkwb3p2V6SkaxRq3uC_NM3n_tkw_UOcfe6uw75plux3o-e_XiY5Ixis8HTfjjix0U14HMqIbVNICs8IoVRFs",
+      "url": "https://play.google.com/store/apps/details?id=com.highbrow.games.dvo",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.8281145,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 46,
       "id": "com.hariwn.legendofcivilizations",
       "name": "Forge Master",
       "artist": "Lessmore GmbH",
@@ -548,11 +560,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.hariwn.legendofcivilizations",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4870567,
+      "rating": 4.4878826,
       "ratingText": "4.5"
     },
     {
-      "rank": 46,
+      "rank": 47,
+      "id": "com.superking.ludo.star",
+      "name": "Ludo STAR",
+      "artist": "Gameberry Labs",
+      "icon": "https://play-lh.googleusercontent.com/a7mmkfyeuz09Z8n-NbjhX-LmDPNrL53luNWtrvkDYiksZNT-cY7eJHXKlVuPIZ1GRH-AuZo3K73hjGFiK_9sGEo",
+      "url": "https://play.google.com/store/apps/details?id=com.superking.ludo.star",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.634525,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 48,
       "id": "com.topwar.gp",
       "name": "口袋奇兵-超休闲的策略游戏",
       "artist": "RiverGame",
@@ -560,11 +584,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.topwar.gp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5597825,
+      "rating": 4.559737,
       "ratingText": "4.6"
     },
     {
-      "rank": 47,
+      "rank": 49,
       "id": "zombie.survival.craft.z",
       "name": "地球末日：生存",
       "artist": "KEFIR!",
@@ -572,11 +596,11 @@
       "url": "https://play.google.com/store/apps/details?id=zombie.survival.craft.z",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4105725,
+      "rating": 4.410577,
       "ratingText": "4.4"
     },
     {
-      "rank": 48,
+      "rank": 50,
       "id": "com.crazylabs.fashion.squad",
       "name": "Glow Fashion Idol",
       "artist": "CrazyLabs LTD",
@@ -584,11 +608,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7554464,
+      "rating": 4.7552686,
       "ratingText": "4.8"
     },
     {
-      "rank": 49,
+      "rank": 51,
       "id": "com.master.triple3d.find",
       "name": "Triple Match 3D",
       "artist": "Boombox Games LTD",
@@ -598,30 +622,6 @@
       "priceLabel": "免费",
       "rating": 4.264577,
       "ratingText": "4.3"
-    },
-    {
-      "rank": 50,
-      "id": "com.superking.ludo.star",
-      "name": "Ludo STAR",
-      "artist": "Gameberry Labs",
-      "icon": "https://play-lh.googleusercontent.com/a7mmkfyeuz09Z8n-NbjhX-LmDPNrL53luNWtrvkDYiksZNT-cY7eJHXKlVuPIZ1GRH-AuZo3K73hjGFiK_9sGEo",
-      "url": "https://play.google.com/store/apps/details?id=com.superking.ludo.star",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6344824,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 51,
-      "id": "ball.voxel.color.blast.cube.stacking.spatial",
-      "name": "BlockVerse:ColorBlast",
-      "artist": "EASY PLAY GAME TECHNOLOGY LIMITED-huawei",
-      "icon": "https://play-lh.googleusercontent.com/SaK0R6-Jt1Je-X4WVXdZVQ3PHyLwz1zr5B01r_AT5cyMS4-Fh2GOsbaNR4KTKMkSSnvx9C6G3nG101O3XXvnhw",
-      "url": "https://play.google.com/store/apps/details?id=ball.voxel.color.blast.cube.stacking.spatial",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.866667,
-      "ratingText": "4.9"
     },
     {
       "rank": 52,
@@ -637,15 +637,15 @@
     },
     {
       "rank": 53,
-      "id": "com.gear2.growslayer",
-      "name": "Slayer Legend : Idle RPG",
-      "artist": "GEAR2",
-      "icon": "https://play-lh.googleusercontent.com/10UeXqK-Ark_vcCGfa7qwmh9nEMxuSygTLKaawR3qoQd0AQRRRebI6owc_1PYYg3ZqDl2zodOBFBo9oYgtbb",
-      "url": "https://play.google.com/store/apps/details?id=com.gear2.growslayer",
+      "id": "ball.voxel.color.blast.cube.stacking.spatial",
+      "name": "BlockVerse:ColorBlast",
+      "artist": "EASY PLAY GAME TECHNOLOGY LIMITED-huawei",
+      "icon": "https://play-lh.googleusercontent.com/SaK0R6-Jt1Je-X4WVXdZVQ3PHyLwz1zr5B01r_AT5cyMS4-Fh2GOsbaNR4KTKMkSSnvx9C6G3nG101O3XXvnhw",
+      "url": "https://play.google.com/store/apps/details?id=ball.voxel.color.blast.cube.stacking.spatial",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6727405,
-      "ratingText": "4.7"
+      "rating": 4.8443804,
+      "ratingText": "4.8"
     },
     {
       "rank": 54,
@@ -656,7 +656,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.dalakgames.slitherrush",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.478264,
+      "rating": 4.4782434,
       "ratingText": "4.5"
     },
     {
@@ -668,7 +668,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.funplus.familyfarm",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.231651,
+      "rating": 4.2315836,
       "ratingText": "4.2"
     },
     {
@@ -680,7 +680,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.catdaddy.cat22",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.316555,
+      "rating": 4.3163743,
       "ratingText": "4.3"
     },
     {
@@ -692,7 +692,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.goodjobgames.matchvillains",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6181054,
+      "rating": 4.61815,
       "ratingText": "4.6"
     },
     {
@@ -704,7 +704,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.ryonggame.dragonknightidle",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.68438,
+      "rating": 4.6809525,
       "ratingText": "4.7"
     },
     {
@@ -716,7 +716,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.scientificgames.monopolyslots",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.549908,
+      "rating": 4.5497527,
       "ratingText": "4.5"
     },
     {
@@ -728,59 +728,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.playworks.aos.darkedenr",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.696,
+      "rating": 4.71831,
       "ratingText": "4.7"
     },
     {
       "rank": 61,
-      "id": "com.slg.savagesurvival",
-      "name": "Savage Survival:Jurassic Isle",
-      "artist": "Phantix Games",
-      "icon": "https://play-lh.googleusercontent.com/lQk91XJ-esQ23lf8xLgjdZx1Kq9SeX73T6N2Yx7Q0jjFDluIOue8swaSQZ_qM7VMrBO6evc2tY0P3yf0ypM6YUo",
-      "url": "https://play.google.com/store/apps/details?id=com.slg.savagesurvival",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.542399,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 62,
-      "id": "com.TechTreeGames.TheTower",
-      "name": "The Tower - Idle Tower Defense",
-      "artist": "Tech Tree Games",
-      "icon": "https://play-lh.googleusercontent.com/MIVx3liX3HXHpaBnbVwnzapGOdICzWMcQVt61DK26E1R4XEzYIug5dDbClZkn62TIb2u0LBhYJ5omCjLv7Ln",
-      "url": "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.9672089,
-      "ratingText": "4.0"
-    },
-    {
-      "rank": 63,
-      "id": "com.cyberjoy.galaxydefense",
-      "name": "Galaxy Defense: Fortress TD",
-      "artist": "CyberJoy Games",
-      "icon": "https://play-lh.googleusercontent.com/-9vjYNnQEq2uOoH54BmHyeEFNCGpBewnirTbHgSBIgdQNqKXVNsvGFdc0EfBBBkPYo-8cZCClrVCaXCadA9rALc",
-      "url": "https://play.google.com/store/apps/details?id=com.cyberjoy.galaxydefense",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6387115,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 64,
-      "id": "com.gaijingames.wtm",
-      "name": "War Thunder Mobile",
-      "artist": "GAIJIN NETWORK LTD",
-      "icon": "https://play-lh.googleusercontent.com/38PmqW0Yv874sbL9YO86za7aHqRKmRZYZEAu8BVf-EYoPd6IEnE1Lnv9EYnxwPvU7Th4Bppt9Q2WPANJlojcJG0",
-      "url": "https://play.google.com/store/apps/details?id=com.gaijingames.wtm",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6430545,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 65,
       "id": "com.goodville.goodgame",
       "name": "古德维尔：农场游戏冒险",
       "artist": "Goodville AG",
@@ -788,23 +740,59 @@
       "url": "https://play.google.com/store/apps/details?id=com.goodville.goodgame",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4668665,
+      "rating": 4.466348,
       "ratingText": "4.5"
     },
     {
-      "rank": 66,
-      "id": "com.solitairetripeaks.masterdesign",
-      "name": "Carnival Tycoon",
-      "artist": "Wild Candle Spin LLC",
-      "icon": "https://play-lh.googleusercontent.com/kbAD9jozSTqecUAyIlzSt3D5JxKJ2oW_QNrlEDviUWAQtyDpclglwr7bX_fdskTxWDv5ZoY0iv5vqSs3ic9v7hg",
-      "url": "https://play.google.com/store/apps/details?id=com.solitairetripeaks.masterdesign",
+      "rank": 62,
+      "id": "com.gaijingames.wtm",
+      "name": "War Thunder Mobile",
+      "artist": "GAIJIN NETWORK LTD",
+      "icon": "https://play-lh.googleusercontent.com/38PmqW0Yv874sbL9YO86za7aHqRKmRZYZEAu8BVf-EYoPd6IEnE1Lnv9EYnxwPvU7Th4Bppt9Q2WPANJlojcJG0",
+      "url": "https://play.google.com/store/apps/details?id=com.gaijingames.wtm",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7194414,
-      "ratingText": "4.7"
+      "rating": 4.6434555,
+      "ratingText": "4.6"
     },
     {
-      "rank": 67,
+      "rank": 63,
+      "id": "com.slg.savagesurvival",
+      "name": "Savage Survival:Jurassic Isle",
+      "artist": "Phantix Games",
+      "icon": "https://play-lh.googleusercontent.com/lQk91XJ-esQ23lf8xLgjdZx1Kq9SeX73T6N2Yx7Q0jjFDluIOue8swaSQZ_qM7VMrBO6evc2tY0P3yf0ypM6YUo",
+      "url": "https://play.google.com/store/apps/details?id=com.slg.savagesurvival",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5423665,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 64,
+      "id": "com.TechTreeGames.TheTower",
+      "name": "The Tower - Idle Tower Defense",
+      "artist": "Tech Tree Games",
+      "icon": "https://play-lh.googleusercontent.com/MIVx3liX3HXHpaBnbVwnzapGOdICzWMcQVt61DK26E1R4XEzYIug5dDbClZkn62TIb2u0LBhYJ5omCjLv7Ln",
+      "url": "https://play.google.com/store/apps/details?id=com.TechTreeGames.TheTower",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.9674141,
+      "ratingText": "4.0"
+    },
+    {
+      "rank": 65,
+      "id": "com.cyberjoy.galaxydefense",
+      "name": "Galaxy Defense: Fortress TD",
+      "artist": "CyberJoy Games",
+      "icon": "https://play-lh.googleusercontent.com/-9vjYNnQEq2uOoH54BmHyeEFNCGpBewnirTbHgSBIgdQNqKXVNsvGFdc0EfBBBkPYo-8cZCClrVCaXCadA9rALc",
+      "url": "https://play.google.com/store/apps/details?id=com.cyberjoy.galaxydefense",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6383476,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 66,
       "id": "com.more.dayzsurvival.gp",
       "name": "守望黎明",
       "artist": "Make Time More Interesting Network Limited",
@@ -812,47 +800,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.more.dayzsurvival.gp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.180054,
+      "rating": 4.180031,
       "ratingText": "4.2"
     },
     {
-      "rank": 68,
-      "id": "com.Shooter.ModernWarships",
-      "name": "现代战舰：在线海战",
-      "artist": "Artstorm FZE",
-      "icon": "https://play-lh.googleusercontent.com/CbJIZbma9S7zhK6PYYcYMwnoGWPY9WgOTYi1tEPl7APVmRuZGKVQRKXi4_TY_RuhWxa43JrM6gYAO29PuFHXuWQ",
-      "url": "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarships",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5368633,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 69,
-      "id": "com.boundless.jawaker",
-      "name": "Jawaker Hand, Tarneeb & Trix",
-      "artist": "Jawaker",
-      "icon": "https://play-lh.googleusercontent.com/dm01d0oAosyASvO8d4JYzdmUFBY72aIgFnokYyrbuYpB6S4pmuT-veakDLOWh42C_4wH_eh_0Jz-xNdGu3G4",
-      "url": "https://play.google.com/store/apps/details?id=com.boundless.jawaker",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.784294,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 70,
-      "id": "com.wireless.defenseland",
-      "name": "雷霆来袭：塔防",
-      "artist": "Panteon",
-      "icon": "https://play-lh.googleusercontent.com/yuHQfFdjz8fLxnGIqKYFaCSgnFQ7yf8qfUmd7W2dOABzXIafDmUacNM7edkT1GPVLq38B1LDQuupEtyfgZTcsQ",
-      "url": "https://play.google.com/store/apps/details?id=com.wireless.defenseland",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.2016153,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 71,
+      "rank": 67,
       "id": "com.vizorapps.merge",
       "name": "Pines Peak: 皇家合併遊戲",
       "artist": "VIZOR APPS LTD.",
@@ -860,35 +812,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.vizorapps.merge",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6238904,
+      "rating": 4.6321697,
       "ratingText": "4.6"
     },
     {
-      "rank": 72,
-      "id": "com.fallenbeauty.google",
-      "name": "Fallen Beauty: Merge & Story",
-      "artist": "Kinetic Energy Game",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbsh35h7TL2K-2Fg2rA-_RRK_-7-4JKZkXWIjvthQBKlIzZEwWt4Bf3C9p3NBd0aEmk42j2nJAjo7_DuG-zj2SX1IOeS1s",
-      "url": "https://play.google.com/store/apps/details?id=com.fallenbeauty.google",
+      "rank": 68,
+      "id": "com.solitairetripeaks.masterdesign",
+      "name": "Carnival Tycoon",
+      "artist": "Wild Candle Spin LLC",
+      "icon": "https://play-lh.googleusercontent.com/kbAD9jozSTqecUAyIlzSt3D5JxKJ2oW_QNrlEDviUWAQtyDpclglwr7bX_fdskTxWDv5ZoY0iv5vqSs3ic9v7hg",
+      "url": "https://play.google.com/store/apps/details?id=com.solitairetripeaks.masterdesign",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7004733,
+      "rating": 4.719051,
       "ratingText": "4.7"
     },
     {
-      "rank": 73,
-      "id": "games.vaveda.militaryoverturn",
-      "name": "塔楼之战 (Tower War)",
-      "artist": "SayGames Ltd",
-      "icon": "https://play-lh.googleusercontent.com/swDn_qXROSs8TXzo_hi1gVod61shlQxFNSJ5CPVr6h9Q1OYhteaWIo8_VHS-2CPxTtmy70B9OhMcRiUcUYHlsds",
-      "url": "https://play.google.com/store/apps/details?id=games.vaveda.militaryoverturn",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.225245,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 74,
+      "rank": 69,
       "id": "com.hypgames.sniperbattle",
       "name": "Sniper Battle: 3D War Shooter",
       "artist": "HypGames.",
@@ -896,8 +836,68 @@
       "url": "https://play.google.com/store/apps/details?id=com.hypgames.sniperbattle",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4713645,
+      "rating": 4.4713125,
       "ratingText": "4.5"
+    },
+    {
+      "rank": 70,
+      "id": "com.Shooter.ModernWarships",
+      "name": "现代战舰：在线海战",
+      "artist": "Artstorm FZE",
+      "icon": "https://play-lh.googleusercontent.com/CbJIZbma9S7zhK6PYYcYMwnoGWPY9WgOTYi1tEPl7APVmRuZGKVQRKXi4_TY_RuhWxa43JrM6gYAO29PuFHXuWQ",
+      "url": "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarships",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5368237,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 71,
+      "id": "com.boundless.jawaker",
+      "name": "Jawaker Hand, Tarneeb & Trix",
+      "artist": "Jawaker",
+      "icon": "https://play-lh.googleusercontent.com/dm01d0oAosyASvO8d4JYzdmUFBY72aIgFnokYyrbuYpB6S4pmuT-veakDLOWh42C_4wH_eh_0Jz-xNdGu3G4",
+      "url": "https://play.google.com/store/apps/details?id=com.boundless.jawaker",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.7842,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 72,
+      "id": "com.wireless.defenseland",
+      "name": "雷霆来袭：塔防",
+      "artist": "Panteon",
+      "icon": "https://play-lh.googleusercontent.com/yuHQfFdjz8fLxnGIqKYFaCSgnFQ7yf8qfUmd7W2dOABzXIafDmUacNM7edkT1GPVLq38B1LDQuupEtyfgZTcsQ",
+      "url": "https://play.google.com/store/apps/details?id=com.wireless.defenseland",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.20182,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 73,
+      "id": "com.fallenbeauty.google",
+      "name": "Fallen Beauty: Merge & Story",
+      "artist": "Kinetic Energy Game",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbsh35h7TL2K-2Fg2rA-_RRK_-7-4JKZkXWIjvthQBKlIzZEwWt4Bf3C9p3NBd0aEmk42j2nJAjo7_DuG-zj2SX1IOeS1s",
+      "url": "https://play.google.com/store/apps/details?id=com.fallenbeauty.google",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.7019844,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 74,
+      "id": "games.vaveda.militaryoverturn",
+      "name": "塔楼之战 (Tower War)",
+      "artist": "SayGames Ltd",
+      "icon": "https://play-lh.googleusercontent.com/swDn_qXROSs8TXzo_hi1gVod61shlQxFNSJ5CPVr6h9Q1OYhteaWIo8_VHS-2CPxTtmy70B9OhMcRiUcUYHlsds",
+      "url": "https://play.google.com/store/apps/details?id=games.vaveda.militaryoverturn",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.2252746,
+      "ratingText": "4.2"
     },
     {
       "rank": 75,
@@ -908,23 +908,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.merge.foodie.cooking.restaurant",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.8366246,
+      "rating": 4.8380785,
       "ratingText": "4.8"
     },
     {
       "rank": 76,
-      "id": "com.kamagames.pokerist",
-      "name": "德州扑克 - Pokerist",
-      "artist": "KamaGames",
-      "icon": "https://play-lh.googleusercontent.com/_geJvx9MUHiadvjkzpNctqhRJqYWPYEeOhTPBUNunLPBiijoMsOr6CNvOc08xbPwM7dXV73YwkNNBt5i1myb",
-      "url": "https://play.google.com/store/apps/details?id=com.kamagames.pokerist",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.525283,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 77,
       "id": "com.gamebasics.afm",
       "name": "Football Head Coach 27 NFL PA",
       "artist": "Gamebasics BV",
@@ -932,11 +920,47 @@
       "url": "https://play.google.com/store/apps/details?id=com.gamebasics.afm",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.8128586,
+      "rating": 4.8133492,
       "ratingText": "4.8"
     },
     {
+      "rank": 77,
+      "id": "com.kamagames.pokerist",
+      "name": "德州扑克 - Pokerist",
+      "artist": "KamaGames",
+      "icon": "https://play-lh.googleusercontent.com/_geJvx9MUHiadvjkzpNctqhRJqYWPYEeOhTPBUNunLPBiijoMsOr6CNvOc08xbPwM7dXV73YwkNNBt5i1myb",
+      "url": "https://play.google.com/store/apps/details?id=com.kamagames.pokerist",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.525278,
+      "ratingText": "4.5"
+    },
+    {
       "rank": 78,
+      "id": "puzzle.happy.tidy.room",
+      "name": "Happy Tidy Room",
+      "artist": "Brave Labs",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbckc15cMUq2MD4feiUrhWNVU5B-YGxNrpT26AI4HvCc7pPoxaP0zl5luVUS9g2GwPHV_7P5jnigmQ9IVlW9uZH3lm-bTG_",
+      "url": "https://play.google.com/store/apps/details?id=puzzle.happy.tidy.room",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6855145,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 79,
+      "id": "com.pocket.sort.coin.puzzle.game",
+      "name": "Pocket Sort: Coin Merge Puzzle",
+      "artist": "SayGames Ltd",
+      "icon": "https://play-lh.googleusercontent.com/WV-qXHySGTOpPlIWvtZyDFsFyh0vi1Y-2elgP_9yb4GWqwzZpkhcRLqClaNzMxv7OgHLeiwXE_cNpOaNdQrg8w",
+      "url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.457562,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 80,
       "id": "com.redcell.goldandgoblins",
       "name": "Gold & Goblins：放置金矿开采游戏",
       "artist": "AppQuantum",
@@ -948,67 +972,7 @@
       "ratingText": "3.9"
     },
     {
-      "rank": 79,
-      "id": "com.star.union.planetant",
-      "name": "小小蚁国",
-      "artist": "StarUnion",
-      "icon": "https://play-lh.googleusercontent.com/q1iMkNWtSDukrL75MJtK9uVXTYN6DBXcB745SCJaxeL88cmZRl2qLUFyj4apNsYkp82He5B9VRZWLvhip9Un",
-      "url": "https://play.google.com/store/apps/details?id=com.star.union.planetant",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.253953,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 80,
-      "id": "com.pocket.sort.coin.puzzle.game",
-      "name": "Pocket Sort: Coin Merge Puzzle",
-      "artist": "SayGames Ltd",
-      "icon": "https://play-lh.googleusercontent.com/WV-qXHySGTOpPlIWvtZyDFsFyh0vi1Y-2elgP_9yb4GWqwzZpkhcRLqClaNzMxv7OgHLeiwXE_cNpOaNdQrg8w",
-      "url": "https://play.google.com/store/apps/details?id=com.pocket.sort.coin.puzzle.game",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.4573493,
-      "ratingText": "4.5"
-    },
-    {
       "rank": 81,
-      "id": "com.solotopiax.merge.cooking",
-      "name": "Merge Bistro™ 烹饪与装饰",
-      "artist": "Gaming Laboratory",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbjrTgOHdXS4Uv8uMQbFP2ByVVqN9AOA8F6o7deQ3f8sbHFI_X0hsGd0kwwjfVU0vJKBSDPnMq489ED87RdPLzNBqaWtPtQ",
-      "url": "https://play.google.com/store/apps/details?id=com.solotopiax.merge.cooking",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6521935,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 82,
-      "id": "azurgames.idle.war",
-      "name": "王国冲突：策略游戏",
-      "artist": "CASUAL AZUR GAMES",
-      "icon": "https://play-lh.googleusercontent.com/WwZKzsn-XUx-MUx7BjPwAUF6st_WgeXX1CVfxZgQGXc5w0wnua-chOLnlueV-Rp1rTSpAA2LBgevcMzHnbwIkw",
-      "url": "https://play.google.com/store/apps/details?id=azurgames.idle.war",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5079947,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 83,
-      "id": "puzzle.happy.tidy.room",
-      "name": "Happy Tidy Room",
-      "artist": "Brave Labs",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbckc15cMUq2MD4feiUrhWNVU5B-YGxNrpT26AI4HvCc7pPoxaP0zl5luVUS9g2GwPHV_7P5jnigmQ9IVlW9uZH3lm-bTG_",
-      "url": "https://play.google.com/store/apps/details?id=puzzle.happy.tidy.room",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6836734,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 84,
       "id": "com.superking.parchisi.star",
       "name": "Parchisi STAR Online",
       "artist": "Gameberry Labs",
@@ -1016,8 +980,44 @@
       "url": "https://play.google.com/store/apps/details?id=com.superking.parchisi.star",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6225643,
+      "rating": 4.622557,
       "ratingText": "4.6"
+    },
+    {
+      "rank": 82,
+      "id": "com.star.union.planetant",
+      "name": "小小蚁国",
+      "artist": "StarUnion",
+      "icon": "https://play-lh.googleusercontent.com/q1iMkNWtSDukrL75MJtK9uVXTYN6DBXcB745SCJaxeL88cmZRl2qLUFyj4apNsYkp82He5B9VRZWLvhip9Un",
+      "url": "https://play.google.com/store/apps/details?id=com.star.union.planetant",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.2539105,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 83,
+      "id": "com.solotopiax.merge.cooking",
+      "name": "Merge Bistro™ 烹饪与装饰",
+      "artist": "Gaming Laboratory",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbjrTgOHdXS4Uv8uMQbFP2ByVVqN9AOA8F6o7deQ3f8sbHFI_X0hsGd0kwwjfVU0vJKBSDPnMq489ED87RdPLzNBqaWtPtQ",
+      "url": "https://play.google.com/store/apps/details?id=com.solotopiax.merge.cooking",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6518054,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 84,
+      "id": "azurgames.idle.war",
+      "name": "王国冲突：策略游戏",
+      "artist": "CASUAL AZUR GAMES",
+      "icon": "https://play-lh.googleusercontent.com/WwZKzsn-XUx-MUx7BjPwAUF6st_WgeXX1CVfxZgQGXc5w0wnua-chOLnlueV-Rp1rTSpAA2LBgevcMzHnbwIkw",
+      "url": "https://play.google.com/store/apps/details?id=azurgames.idle.war",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.508143,
+      "ratingText": "4.5"
     },
     {
       "rank": 85,
@@ -1033,6 +1033,30 @@
     },
     {
       "rank": 86,
+      "id": "com.os.airforce",
+      "name": "空军1945：射击飞机街机游戏",
+      "artist": "1SOFT",
+      "icon": "https://play-lh.googleusercontent.com/TO_RWb0YYiV5zQRE5J5M_FZ4phplSQqVrZPPjqy2Zp4nhMPUkFpwbTMkB3akiYFZAmjTSsSYgqFaP3H9InGRrg",
+      "url": "https://play.google.com/store/apps/details?id=com.os.airforce",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.750515,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 87,
+      "id": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
+      "name": "CubeAway - 3DPuzzle",
+      "artist": "GOODROID,Inc.",
+      "icon": "https://play-lh.googleusercontent.com/k_9MZtpdy3gYNVgynIWwv-1omuSkl4WGr5bOKYT-PJDC5PsEdFQMXWEBU7Jr3TfyjeBviAD3DN3_2KpDhGfa",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.542303,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 88,
       "id": "com.global.tmslg",
       "name": "智城战记",
       "artist": "37GAMES",
@@ -1040,11 +1064,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.global.tmslg",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.536146,
+      "rating": 4.5362363,
       "ratingText": "4.5"
     },
     {
-      "rank": 87,
+      "rank": 89,
       "id": "com.doradogames.conflictnations.worldwar3",
       "name": "至高无上：第三次世界大战",
       "artist": "Stillfront Supremacy Ltd",
@@ -1052,11 +1076,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.doradogames.conflictnations.worldwar3",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.360171,
+      "rating": 4.359629,
       "ratingText": "4.4"
     },
     {
-      "rank": 88,
+      "rank": 90,
       "id": "com.pocketchamps.game",
       "name": "Pocket Champs：3D竞速游戏",
       "artist": "Madbox",
@@ -1064,11 +1088,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.pocketchamps.game",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4406548,
+      "rating": 4.4407434,
       "ratingText": "4.4"
     },
     {
-      "rank": 89,
+      "rank": 91,
       "id": "com.greenhorsegames.footballrivals",
       "name": "Football Rivals: Soccer Clash",
       "artist": "Green Horse Games",
@@ -1080,7 +1104,7 @@
       "ratingText": "4.4"
     },
     {
-      "rank": 90,
+      "rank": 92,
       "id": "com.duykanbakay.carconveyortransfer",
       "name": "Car Sort: Color Puzzle",
       "artist": "Rollic Games",
@@ -1088,23 +1112,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.duykanbakay.carconveyortransfer",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.510979,
+      "rating": 4.5130296,
       "ratingText": "4.5"
     },
     {
-      "rank": 91,
-      "id": "com.os.airforce",
-      "name": "空军1945：射击飞机街机游戏",
-      "artist": "1SOFT",
-      "icon": "https://play-lh.googleusercontent.com/TO_RWb0YYiV5zQRE5J5M_FZ4phplSQqVrZPPjqy2Zp4nhMPUkFpwbTMkB3akiYFZAmjTSsSYgqFaP3H9InGRrg",
-      "url": "https://play.google.com/store/apps/details?id=com.os.airforce",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.7505207,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 92,
+      "rank": 93,
       "id": "com.billionairegames.serares",
       "name": "变身传奇",
       "artist": "BillionaireGames",
@@ -1112,11 +1124,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.billionairegames.serares",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7175393,
+      "rating": 4.7182465,
       "ratingText": "4.7"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "id": "com.playbrew.tanks",
       "name": "Steelborn: Tank Idle RPG",
       "artist": "SayGames Ltd",
@@ -1124,23 +1136,35 @@
       "url": "https://play.google.com/store/apps/details?id=com.playbrew.tanks",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.0802917,
+      "rating": 4.0816326,
       "ratingText": "4.1"
     },
     {
-      "rank": 94,
-      "id": "jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
-      "name": "CubeAway - 3DPuzzle",
-      "artist": "GOODROID,Inc.",
-      "icon": "https://play-lh.googleusercontent.com/k_9MZtpdy3gYNVgynIWwv-1omuSkl4WGr5bOKYT-PJDC5PsEdFQMXWEBU7Jr3TfyjeBviAD3DN3_2KpDhGfa",
-      "url": "https://play.google.com/store/apps/details?id=jp.co.goodroid.hyper.puzzle.arrows3dcubepuzzle",
+      "rank": 95,
+      "id": "com.supersolid.cookandmerge",
+      "name": "名厨小镇：合成大厨 (Cook & Merge)",
+      "artist": "Supersolid",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZwWNa3-5rZbLuAqStr0eYWBC_IS1e5fJJVv_F_masCn75RV6p2tkrOpbWRccKq4KtTgMSrrze8oVtRrxYLvsnbI0_5Mw",
+      "url": "https://play.google.com/store/apps/details?id=com.supersolid.cookandmerge",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5419345,
-      "ratingText": "4.5"
+      "rating": 4.600429,
+      "ratingText": "4.6"
     },
     {
-      "rank": 95,
+      "rank": 96,
+      "id": "com.moonfrog.ludo.club",
+      "name": "Ludo Club - Fun Dice Game",
+      "artist": "Moonfrog",
+      "icon": "https://play-lh.googleusercontent.com/0ij9YouLL2f4gKSsb6XFc-i3roTUKonUHSgRD3QWFnrF8pgyi5PN2uWBHolGYEQxUaTaK1mi7nqpSItBpXJ9",
+      "url": "https://play.google.com/store/apps/details?id=com.moonfrog.ludo.club",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.2546964,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 97,
       "id": "net.kernys.aooni",
       "name": "좀비고등학교",
       "artist": "AWESOMEPIECE",
@@ -1148,11 +1172,11 @@
       "url": "https://play.google.com/store/apps/details?id=net.kernys.aooni",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.9943755,
+      "rating": 3.9945178,
       "ratingText": "4.0"
     },
     {
-      "rank": 96,
+      "rank": 98,
       "id": "dovi.darkhero.survival",
       "name": "Dark Hunter - Hunter Hero RPG",
       "artist": "Dovi Games",
@@ -1160,11 +1184,11 @@
       "url": "https://play.google.com/store/apps/details?id=dovi.darkhero.survival",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.780505,
+      "rating": 4.7836704,
       "ratingText": "4.8"
     },
     {
-      "rank": 97,
+      "rank": 99,
       "id": "com.tinybytes.massivewarfare2",
       "name": "Massive Warfare: 坦克对战",
       "artist": "TinyBytes",
@@ -1172,11 +1196,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.tinybytes.massivewarfare2",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.545713,
+      "rating": 4.5457172,
       "ratingText": "4.5"
     },
     {
-      "rank": 98,
+      "rank": 100,
       "id": "com.kiwifun.game.android.screw.master",
       "name": "Unscrew Frenzy 3D",
       "artist": "Kiwi Fun",
@@ -1184,32 +1208,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.kiwifun.game.android.screw.master",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.2283707,
+      "rating": 4.233947,
       "ratingText": "4.2"
-    },
-    {
-      "rank": 99,
-      "id": "com.igs.fafafa",
-      "name": "金猴爷老虎机-街机捕鱼游戏",
-      "artist": "International Games System Co., Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/9EGPtJMLeZAo4HMreJ9nDOyGvnF48QTzfd16lEKpMLFN--WVjghFiaL5P8LA7vtzj4UjHLuU_EfIML0WeGm0wGc",
-      "url": "https://play.google.com/store/apps/details?id=com.igs.fafafa",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.072247,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 100,
-      "id": "com.lavalabs.autodrill",
-      "name": "Auto Drill: Galaxy",
-      "artist": "LAVA LABS OYUN YAZILIM VE PAZARLAMA ANONİM ŞİRKETİ",
-      "icon": "https://play-lh.googleusercontent.com/OTOTGldUVOZzyrUF7aj-wo5KzqXGSesVQXEow61-X4qUZM-LA6k8ZIkHuTJbYJaE8H2hUj9Pgh3F7cgmULzv7A",
-      "url": "https://play.google.com/store/apps/details?id=com.lavalabs.autodrill",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.9436913,
-      "ratingText": "3.9"
     }
   ]
 }

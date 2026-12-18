@@ -8,7 +8,7 @@
   "chart": "paid",
   "chartLabel": "付费榜",
   "count": 100,
-  "fetchedAt": "2026-12-17T20:56:54.284Z",
+  "fetchedAt": "2026-12-18T00:16:06.706Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,7 +20,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.299165,
+      "rating": 4.299215,
       "ratingText": "4.3"
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.playdigious.cultist",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.6101427,
+      "rating": 4.6113744,
       "ratingText": "4.6"
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.ninjakiwi.bloonstd6",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.7651606,
+      "rating": 4.7651753,
       "ratingText": "4.8"
     },
     {
@@ -68,23 +68,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.robtopx.geometryjump",
       "price": 3.99,
       "priceLabel": "$3.99",
-      "rating": 4.753831,
+      "rating": 4.7539635,
       "ratingText": "4.8"
     },
     {
       "rank": 6,
-      "id": "com.adhoc.dispatch",
-      "name": "Dispatch",
-      "artist": "AdHoc Studio, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/4eIKxr5PsQ6hhGwc0HtNxUAlbQ3mF-rcBR1OL2-holS8b78WW_C82PWeSyRDlEcbcm37DKJ6yjt0cdMK5vAPF18",
-      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch",
-      "price": 19.99,
-      "priceLabel": "$19.99",
-      "rating": 4.78,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 7,
       "id": "com.slugdisco.pathogenic",
       "name": "Pathogenic",
       "artist": "Slug Disco",
@@ -96,7 +84,7 @@
       "ratingText": "5.0"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "id": "com.chucklefish.stardewvalley",
       "name": "Stardew Valley",
       "artist": "ConcernedApe",
@@ -108,6 +96,18 @@
       "ratingText": "4.6"
     },
     {
+      "rank": 8,
+      "id": "com.adhoc.dispatch",
+      "name": "Dispatch",
+      "artist": "AdHoc Studio, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/4eIKxr5PsQ6hhGwc0HtNxUAlbQ3mF-rcBR1OL2-holS8b78WW_C82PWeSyRDlEcbcm37DKJ6yjt0cdMK5vAPF18",
+      "url": "https://play.google.com/store/apps/details?id=com.adhoc.dispatch",
+      "price": 19.99,
+      "priceLabel": "$19.99",
+      "rating": 4.8137255,
+      "ratingText": "4.8"
+    },
+    {
       "rank": 9,
       "id": "com.spellmasons.zombiesarentreal",
       "name": "Zombies Aren't Real",
@@ -116,7 +116,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.spellmasons.zombiesarentreal",
       "price": 4.99,
       "priceLabel": "$4.99",
-      "rating": 4.6153846,
+      "rating": 4.571429,
       "ratingText": "4.6"
     },
     {
@@ -128,7 +128,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtasa",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.5448446,
+      "rating": 4.5443664,
       "ratingText": "4.5"
     },
     {
@@ -176,7 +176,7 @@
       "url": "https://play.google.com/store/apps/details?id=ivysly.hustle",
       "price": 4.99,
       "priceLabel": "$4.99",
-      "rating": 4.6792455,
+      "rating": 4.690909,
       "ratingText": "4.7"
     },
     {
@@ -193,18 +193,6 @@
     },
     {
       "rank": 16,
-      "id": "com.marmalade.monopoly",
-      "name": "MONOPOLY",
-      "artist": "Marmalade Game Studio",
-      "icon": "https://play-lh.googleusercontent.com/InQDZJSAdNFejIjlTw7eDl8TORl_6wmXJV6ANi3vWFgmqDudh_c7T2zT6jvALqXT-Pe3e--Bkat6c1YSVBUXrw",
-      "url": "https://play.google.com/store/apps/details?id=com.marmalade.monopoly",
-      "price": 2.5,
-      "priceLabel": "$2.50",
-      "rating": 4.1019697,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 17,
       "id": "com.AurochDigital.WarhammerSurvivors",
       "name": "Warhammer Survivors",
       "artist": "Auroch Digital",
@@ -212,20 +200,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.AurochDigital.WarhammerSurvivors",
       "price": 7.99,
       "priceLabel": "$7.99",
-      "rating": 3.6960785,
+      "rating": 3.7087379,
       "ratingText": "3.7"
     },
     {
+      "rank": 17,
+      "id": "com.and.games505.TerrariaPaid",
+      "name": "Terraria",
+      "artist": "505 Games Srl",
+      "icon": "https://play-lh.googleusercontent.com/47ylywbi2wh_pogL2XorXhg5HEbRDW1k_IqacSd3_2t-6sh7PIniak-k2lhTE0Y360TmO0coyJ7U_Ea_g-ym",
+      "url": "https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 4.5482655,
+      "ratingText": "4.5"
+    },
+    {
       "rank": 18,
-      "id": "com.rikegames.billsmustbepaid",
-      "name": "Bills Must Be Paid",
-      "artist": "Rike Games",
-      "icon": "https://play-lh.googleusercontent.com/yUzIo_mZoR1_VV4HypUwiPEhHJTWyAo9ZjsZSmAMzvS5CuodHUzRu3Bc8F3U1pYtgIruO4fmZN3izBfUpC4D",
-      "url": "https://play.google.com/store/apps/details?id=com.rikegames.billsmustbepaid",
-      "price": 4.79,
-      "priceLabel": "$4.79",
-      "rating": 4.67,
-      "ratingText": "4.7"
+      "id": "com.marmalade.monopoly",
+      "name": "MONOPOLY",
+      "artist": "Marmalade Game Studio",
+      "icon": "https://play-lh.googleusercontent.com/InQDZJSAdNFejIjlTw7eDl8TORl_6wmXJV6ANi3vWFgmqDudh_c7T2zT6jvALqXT-Pe3e--Bkat6c1YSVBUXrw",
+      "url": "https://play.google.com/store/apps/details?id=com.marmalade.monopoly",
+      "price": 2.5,
+      "priceLabel": "$2.50",
+      "rating": 4.1021433,
+      "ratingText": "4.1"
     },
     {
       "rank": 19,
@@ -241,15 +241,15 @@
     },
     {
       "rank": 20,
-      "id": "com.and.games505.TerrariaPaid",
-      "name": "Terraria",
-      "artist": "505 Games Srl",
-      "icon": "https://play-lh.googleusercontent.com/47ylywbi2wh_pogL2XorXhg5HEbRDW1k_IqacSd3_2t-6sh7PIniak-k2lhTE0Y360TmO0coyJ7U_Ea_g-ym",
-      "url": "https://play.google.com/store/apps/details?id=com.and.games505.TerrariaPaid",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 4.548184,
-      "ratingText": "4.5"
+      "id": "com.rikegames.billsmustbepaid",
+      "name": "Bills Must Be Paid",
+      "artist": "Rike Games",
+      "icon": "https://play-lh.googleusercontent.com/yUzIo_mZoR1_VV4HypUwiPEhHJTWyAo9ZjsZSmAMzvS5CuodHUzRu3Bc8F3U1pYtgIruO4fmZN3izBfUpC4D",
+      "url": "https://play.google.com/store/apps/details?id=com.rikegames.billsmustbepaid",
+      "price": 4.79,
+      "priceLabel": "$4.79",
+      "rating": 4.67,
+      "ratingText": "4.7"
     },
     {
       "rank": 21,
@@ -265,6 +265,30 @@
     },
     {
       "rank": 22,
+      "id": "com.ironhidegames.android.kingdomrush6.genesis",
+      "name": "Kingdom Rush 6: Genesis TD",
+      "artist": "Ironhide Games",
+      "icon": "https://play-lh.googleusercontent.com/OEcpMNaiFRCca12qpIQWR8jGJCxPrRQsly00833YrzDh65hpTzVe2c1lBwReZku2j6ApAvWRC9Zz19X92Q8Dqg",
+      "url": "https://play.google.com/store/apps/details?id=com.ironhidegames.android.kingdomrush6.genesis",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 4.632911,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 23,
+      "id": "com.fundaygames.boosterpack",
+      "name": "Booster Pack Heroes",
+      "artist": "Funday Games ApS",
+      "icon": "https://play-lh.googleusercontent.com/69B5VvcFbHFHoc41BR4Surgm_WiuyKOrfzgOSdNIMBleHXlB831Oy5DLJpK3pe85pVwlLdY-rvE4qWCynUKjoA",
+      "url": "https://play.google.com/store/apps/details?id=com.fundaygames.boosterpack",
+      "price": 9.99,
+      "priceLabel": "$9.99",
+      "rating": 4.8431373,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 24,
       "id": "com.fundaygames.scritchyscratchy",
       "name": "Scritchy Scratchy",
       "artist": "Funday Games ApS",
@@ -272,11 +296,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.fundaygames.scritchyscratchy",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.80916,
+      "rating": 4.8022814,
       "ratingText": "4.8"
     },
     {
-      "rank": 23,
+      "rank": 25,
       "id": "nz.co.codepoint.minimetro",
       "name": "Mini Metro",
       "artist": "Dinosaur Polo Club",
@@ -288,7 +312,7 @@
       "ratingText": "4.6"
     },
     {
-      "rank": 24,
+      "rank": 26,
       "id": "com.khg.doorkickers2",
       "name": "Door Kickers 2",
       "artist": "KillHouse Games",
@@ -300,7 +324,7 @@
       "ratingText": "4.8"
     },
     {
-      "rank": 25,
+      "rank": 27,
       "id": "com.quanticbit.neonvalleyvoid",
       "name": "Neon Valley VOID",
       "artist": "Quantic Bit",
@@ -312,55 +336,7 @@
       "ratingText": "3.9"
     },
     {
-      "rank": 26,
-      "id": "com.fundaygames.boosterpack",
-      "name": "Booster Pack Heroes",
-      "artist": "Funday Games ApS",
-      "icon": "https://play-lh.googleusercontent.com/69B5VvcFbHFHoc41BR4Surgm_WiuyKOrfzgOSdNIMBleHXlB831Oy5DLJpK3pe85pVwlLdY-rvE4qWCynUKjoA",
-      "url": "https://play.google.com/store/apps/details?id=com.fundaygames.boosterpack",
-      "price": 9.99,
-      "priceLabel": "$9.99",
-      "rating": 4.84,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 27,
-      "id": "com.marmalade.tickettoride",
-      "name": "Ticket to Ride®",
-      "artist": "Marmalade Game Studio",
-      "icon": "https://play-lh.googleusercontent.com/4UMfr5HUowRcs9_rncRAw46U7wHtfNmwMDtSKxMM0WssMvsEbrzfJ6qFxDomUA0v7Z7Myu_o9F_x4GSlJ4IGsg",
-      "url": "https://play.google.com/store/apps/details?id=com.marmalade.tickettoride",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 4.468421,
-      "ratingText": "4.5"
-    },
-    {
       "rank": 28,
-      "id": "com.rockstargames.gtavc",
-      "name": "Grand Theft Auto: Vice City",
-      "artist": "Rockstar Games",
-      "icon": "https://play-lh.googleusercontent.com/MifaYJQGECAUExGfC3p1YS7lVTqIGq-imqNb6RFpCnkk0G9UQ5A_pmTDvi1dyXmv5eCFFa4r5vlKeqef1ub_4NI",
-      "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtavc",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 3.381301,
-      "ratingText": "3.4"
-    },
-    {
-      "rank": 29,
-      "id": "com.fastemulator.gba",
-      "name": "My Boy! - GBA Emulator",
-      "artist": "Pixel Respawn LLC",
-      "icon": "https://play-lh.googleusercontent.com/GmMy8HhuZPLeCep5Op5SOo7hn2S_n9520IZU0G6YStm4qIzzn7AlX1BD9S2jyQ8AOlOWX5hEuHHAM-VGaa8CrTo",
-      "url": "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 4.1327434,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 30,
       "id": "com.scottgames.fivenightsatfreddys",
       "name": "Five Nights at Freddy's",
       "artist": "Clickteam USA LLC",
@@ -372,43 +348,19 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 31,
-      "id": "com.ironhidegames.android.kingdomrush6.genesis",
-      "name": "Kingdom Rush 6: Genesis TD",
-      "artist": "Ironhide Games",
-      "icon": "https://play-lh.googleusercontent.com/OEcpMNaiFRCca12qpIQWR8jGJCxPrRQsly00833YrzDh65hpTzVe2c1lBwReZku2j6ApAvWRC9Zz19X92Q8Dqg",
-      "url": "https://play.google.com/store/apps/details?id=com.ironhidegames.android.kingdomrush6.genesis",
+      "rank": 29,
+      "id": "com.marmalade.tickettoride",
+      "name": "Ticket to Ride®",
+      "artist": "Marmalade Game Studio",
+      "icon": "https://play-lh.googleusercontent.com/4UMfr5HUowRcs9_rncRAw46U7wHtfNmwMDtSKxMM0WssMvsEbrzfJ6qFxDomUA0v7Z7Myu_o9F_x4GSlJ4IGsg",
+      "url": "https://play.google.com/store/apps/details?id=com.marmalade.tickettoride",
       "price": 4.99,
       "priceLabel": "$4.99",
-      "rating": 4.6538463,
-      "ratingText": "4.7"
+      "rating": 4.468421,
+      "ratingText": "4.5"
     },
     {
-      "rank": 32,
-      "id": "com.poncle.vampirecrawlers",
-      "name": "Vampire Crawlers",
-      "artist": "Poncle",
-      "icon": "https://play-lh.googleusercontent.com/kasDpsIOpoKDClezcO7rch46jfkORlCaJyjb_Gvsfm-X8VBCvGHEhrn4YTGJhCipR9jnSoLZPpA_PcFSmSlVPw",
-      "url": "https://play.google.com/store/apps/details?id=com.poncle.vampirecrawlers",
-      "price": 9.99,
-      "priceLabel": "$9.99",
-      "rating": 4.08,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 33,
-      "id": "air.com.flipline.papasfreezeriatogo",
-      "name": "Papa's Freezeria To Go!",
-      "artist": "Flipline Studios",
-      "icon": "https://play-lh.googleusercontent.com/BnJt_m16bEuPMm1-nHyRl_V-EFBNCe4EuwWiGYa9JDrOFNMYFhn1uIzL5C_tMgdWURkoixCqe6QOfnQ3SY8KIw",
-      "url": "https://play.google.com/store/apps/details?id=air.com.flipline.papasfreezeriatogo",
-      "price": 0.99,
-      "priceLabel": "$0.99",
-      "rating": 4.5771604,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 34,
+      "rank": 30,
       "id": "com.brotato.shooting.survivors.games.paid.android",
       "name": "Brotato: Premium",
       "artist": "Erabit Studios",
@@ -420,31 +372,19 @@
       "ratingText": "4.8"
     },
     {
-      "rank": 35,
-      "id": "com.Friedemann.SlotsAndDaggers",
-      "name": "Slots & Daggers",
-      "artist": "Future Friends Games",
-      "icon": "https://play-lh.googleusercontent.com/0QRRhUbNzRl5AummI5bC5zyCCV_n-RH4iJyrhMp6O1KFn-r0FHrUR5DtTJR2m39PQnYdXbaWgv4cCfKtx5aB4A",
-      "url": "https://play.google.com/store/apps/details?id=com.Friedemann.SlotsAndDaggers",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.6771655,
-      "ratingText": "4.7"
+      "rank": 31,
+      "id": "com.rockstargames.gtavc",
+      "name": "Grand Theft Auto: Vice City",
+      "artist": "Rockstar Games",
+      "icon": "https://play-lh.googleusercontent.com/MifaYJQGECAUExGfC3p1YS7lVTqIGq-imqNb6RFpCnkk0G9UQ5A_pmTDvi1dyXmv5eCFFa4r5vlKeqef1ub_4NI",
+      "url": "https://play.google.com/store/apps/details?id=com.rockstargames.gtavc",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 3.381301,
+      "ratingText": "3.4"
     },
     {
-      "rank": 36,
-      "id": "com.zeptolab.ctr.remastered",
-      "name": "Cut the Rope Remastered",
-      "artist": "ZeptoLab",
-      "icon": "https://play-lh.googleusercontent.com/alxjJJa4cV_Z8hYfYxYG6vG94hxAE8BZzn28NV8-8bYXt7foP8SZM6xD7NzBv_JF1AsLgCaLPkV5ZI99z5f7uQo",
-      "url": "https://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.24,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 37,
+      "rank": 32,
       "id": "com.bscotch.hmd",
       "name": "How Many Dudes?",
       "artist": "Butterscotch Shenanigans",
@@ -454,6 +394,66 @@
       "priceLabel": "$9.99",
       "rating": 4.54,
       "ratingText": "4.5"
+    },
+    {
+      "rank": 33,
+      "id": "com.fastemulator.gba",
+      "name": "My Boy! - GBA Emulator",
+      "artist": "Pixel Respawn LLC",
+      "icon": "https://play-lh.googleusercontent.com/GmMy8HhuZPLeCep5Op5SOo7hn2S_n9520IZU0G6YStm4qIzzn7AlX1BD9S2jyQ8AOlOWX5hEuHHAM-VGaa8CrTo",
+      "url": "https://play.google.com/store/apps/details?id=com.fastemulator.gba",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 4.1327434,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 34,
+      "id": "com.Friedemann.SlotsAndDaggers",
+      "name": "Slots & Daggers",
+      "artist": "Future Friends Games",
+      "icon": "https://play-lh.googleusercontent.com/0QRRhUbNzRl5AummI5bC5zyCCV_n-RH4iJyrhMp6O1KFn-r0FHrUR5DtTJR2m39PQnYdXbaWgv4cCfKtx5aB4A",
+      "url": "https://play.google.com/store/apps/details?id=com.Friedemann.SlotsAndDaggers",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 4.6744184,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 35,
+      "id": "com.poncle.vampirecrawlers",
+      "name": "Vampire Crawlers",
+      "artist": "Poncle",
+      "icon": "https://play-lh.googleusercontent.com/kasDpsIOpoKDClezcO7rch46jfkORlCaJyjb_Gvsfm-X8VBCvGHEhrn4YTGJhCipR9jnSoLZPpA_PcFSmSlVPw",
+      "url": "https://play.google.com/store/apps/details?id=com.poncle.vampirecrawlers",
+      "price": 9.99,
+      "priceLabel": "$9.99",
+      "rating": 4.08,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 36,
+      "id": "air.com.flipline.papasfreezeriatogo",
+      "name": "Papa's Freezeria To Go!",
+      "artist": "Flipline Studios",
+      "icon": "https://play-lh.googleusercontent.com/BnJt_m16bEuPMm1-nHyRl_V-EFBNCe4EuwWiGYa9JDrOFNMYFhn1uIzL5C_tMgdWURkoixCqe6QOfnQ3SY8KIw",
+      "url": "https://play.google.com/store/apps/details?id=air.com.flipline.papasfreezeriatogo",
+      "price": 0.99,
+      "priceLabel": "$0.99",
+      "rating": 4.5771604,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 37,
+      "id": "it.dbtecno.pizzaboygbapro",
+      "name": "Pizza Boy A Pro: GBA Emulator",
+      "artist": "Pizza Emulators",
+      "icon": "https://play-lh.googleusercontent.com/UBk-Dz6axuI40pE-ZlK-4-WG2bCx6CMELlGvc_jNBl1Tj8qtN5fcrqi5QaTzkuYZXm4_mFFHTt0RcOIlP5kwYQ",
+      "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 4.81565,
+      "ratingText": "4.8"
     },
     {
       "rank": 38,
@@ -469,6 +469,30 @@
     },
     {
       "rank": 39,
+      "id": "com.zeptolab.ctr.remastered",
+      "name": "Cut the Rope Remastered",
+      "artist": "ZeptoLab",
+      "icon": "https://play-lh.googleusercontent.com/alxjJJa4cV_Z8hYfYxYG6vG94hxAE8BZzn28NV8-8bYXt7foP8SZM6xD7NzBv_JF1AsLgCaLPkV5ZI99z5f7uQo",
+      "url": "https://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered",
+      "price": 2.99,
+      "priceLabel": "$2.99",
+      "rating": 4.24,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 40,
+      "id": "com.mobentertainment.PoppyPlaytimeChapter5",
+      "name": "Poppy Playtime Chapter 5",
+      "artist": "Mob Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/J9tMKf6ChDi0_Ym1pWAG_fI9yMUI61JYxV0Db_P2C2JyNcLqhzBaEh3r1KEVoty0ryOaF6BwLMM2VOl9Ee76GGQ",
+      "url": "https://play.google.com/store/apps/details?id=com.mobentertainment.PoppyPlaytimeChapter5",
+      "price": 5.59,
+      "priceLabel": "$5.59",
+      "rating": 4.19802,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 41,
       "id": "com.FireproofStudios.TheRoom",
       "name": "The Room",
       "artist": "Fireproof Games",
@@ -480,19 +504,7 @@
       "ratingText": "4.8"
     },
     {
-      "rank": 40,
-      "id": "it.dbtecno.pizzaboygbapro",
-      "name": "Pizza Boy A Pro: GBA Emulator",
-      "artist": "Pizza Emulators",
-      "icon": "https://play-lh.googleusercontent.com/UBk-Dz6axuI40pE-ZlK-4-WG2bCx6CMELlGvc_jNBl1Tj8qtN5fcrqi5QaTzkuYZXm4_mFFHTt0RcOIlP5kwYQ",
-      "url": "https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboygbapro",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 4.81565,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 41,
+      "rank": 42,
       "id": "air.com.darkdome.everlasting.curse",
       "name": "Everlasting Curse",
       "artist": "Dark Dome",
@@ -500,11 +512,11 @@
       "url": "https://play.google.com/store/apps/details?id=air.com.darkdome.everlasting.curse",
       "price": 4.99,
       "priceLabel": "$4.99",
-      "rating": 4.177419,
+      "rating": 4.1904764,
       "ratingText": "4.2"
     },
     {
-      "rank": 42,
+      "rank": 43,
       "id": "com.SecretModeLimited.EverythingisCrab",
       "name": "Everything is Crab",
       "artist": "Secret Mode Ltd",
@@ -516,7 +528,7 @@
       "ratingText": "3.9"
     },
     {
-      "rank": 43,
+      "rank": 44,
       "id": "jp.co.capcom.rxdoff",
       "name": "MEGA MAN X DiVE Offline",
       "artist": "CAPCOM CO., LTD.",
@@ -528,7 +540,7 @@
       "ratingText": "4.1"
     },
     {
-      "rank": 44,
+      "rank": 45,
       "id": "com.rockstar.maxpayne",
       "name": "Max Payne Mobile",
       "artist": "Rockstar Games",
@@ -540,31 +552,7 @@
       "ratingText": "4.2"
     },
     {
-      "rank": 45,
-      "id": "com.mobentertainment.PoppyPlaytimeChapter5",
-      "name": "Poppy Playtime Chapter 5",
-      "artist": "Mob Entertainment",
-      "icon": "https://play-lh.googleusercontent.com/J9tMKf6ChDi0_Ym1pWAG_fI9yMUI61JYxV0Db_P2C2JyNcLqhzBaEh3r1KEVoty0ryOaF6BwLMM2VOl9Ee76GGQ",
-      "url": "https://play.google.com/store/apps/details?id=com.mobentertainment.PoppyPlaytimeChapter5",
-      "price": 6.99,
-      "priceLabel": "$6.99",
-      "rating": 4.19802,
-      "ratingText": "4.2"
-    },
-    {
       "rank": 46,
-      "id": "com.EvilTortillaGamesInc.WhosYourDaddy",
-      "name": "Who's Your Daddy?!",
-      "artist": "Evil Tortilla Games Incorporated",
-      "icon": "https://play-lh.googleusercontent.com/aTXuKGglK2g3kZXcpHGV2V2Icp-cqX3R0-qVar9AWpyiLPCmtcLoUZmAJv0eICqcKb_wjGHuhcFiThCRltPSrQ",
-      "url": "https://play.google.com/store/apps/details?id=com.EvilTortillaGamesInc.WhosYourDaddy",
-      "price": 0.99,
-      "priceLabel": "$0.99",
-      "rating": 2.8461537,
-      "ratingText": "2.8"
-    },
-    {
-      "rank": 47,
       "id": "com.hg.wreckfest",
       "name": "Wreckfest - Demolition Racing",
       "artist": "THQ Nordic Mobileㅤ",
@@ -576,7 +564,7 @@
       "ratingText": "3.9"
     },
     {
-      "rank": 48,
+      "rank": 47,
       "id": "com.playdigious.northgard",
       "name": "Northgard",
       "artist": "Playdigious",
@@ -588,7 +576,7 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 49,
+      "rank": 48,
       "id": "com.ustraderoute.linemansimulator",
       "name": "Lineman Simulator",
       "artist": "Cerberus Utility Technologies",
@@ -600,7 +588,7 @@
       "ratingText": ""
     },
     {
-      "rank": 50,
+      "rank": 49,
       "id": "com.weswaregames.hamburgerhill",
       "name": "Hamburger Hill",
       "artist": "Wesware",
@@ -608,11 +596,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.weswaregames.hamburgerhill",
       "price": 4.99,
       "priceLabel": "$4.99",
-      "rating": 4.322581,
+      "rating": 4.3125,
       "ratingText": "4.3"
     },
     {
-      "rank": 51,
+      "rank": 50,
       "id": "com.GameCoaster.DungeonWithin",
       "name": "Dungeon Within",
       "artist": "GameCoaster",
@@ -620,11 +608,35 @@
       "url": "https://play.google.com/store/apps/details?id=com.GameCoaster.DungeonWithin",
       "price": 5.99,
       "priceLabel": "$5.99",
-      "rating": 4.8160377,
+      "rating": 4.8,
       "ratingText": "4.8"
     },
     {
+      "rank": 51,
+      "id": "com.ANOOGAMES.SudokuMasterPremiumOffline",
+      "name": "Sudoku Master Premium: Offline",
+      "artist": "otto games",
+      "icon": "https://play-lh.googleusercontent.com/-D0dCwLNugu4Q0yafvogyXQbO9t0vIryrqWR6wZrcKgPSmpQCnwf1AS6h-MqYqNATG5MHdLJL_ybhMjxCBU96w",
+      "url": "https://play.google.com/store/apps/details?id=com.ANOOGAMES.SudokuMasterPremiumOffline",
+      "price": 2.99,
+      "priceLabel": "$2.99",
+      "rating": 4.8625956,
+      "ratingText": "4.9"
+    },
+    {
       "rank": 52,
+      "id": "com.EvilTortillaGamesInc.WhosYourDaddy",
+      "name": "Who's Your Daddy?!",
+      "artist": "Evil Tortilla Games Incorporated",
+      "icon": "https://play-lh.googleusercontent.com/aTXuKGglK2g3kZXcpHGV2V2Icp-cqX3R0-qVar9AWpyiLPCmtcLoUZmAJv0eICqcKb_wjGHuhcFiThCRltPSrQ",
+      "url": "https://play.google.com/store/apps/details?id=com.EvilTortillaGamesInc.WhosYourDaddy",
+      "price": 0.99,
+      "priceLabel": "$0.99",
+      "rating": 2.8461537,
+      "ratingText": "2.8"
+    },
+    {
+      "rank": 53,
       "id": "com.MonsterCouch.Flamecraft",
       "name": "Flamecraft: The Board Game",
       "artist": "Monster Couch sp. z o.o.",
@@ -636,7 +648,7 @@
       "ratingText": ""
     },
     {
-      "rank": 53,
+      "rank": 54,
       "id": "com.scottgames.fnaf2",
       "name": "Five Nights at Freddy's 2",
       "artist": "Clickteam USA LLC",
@@ -648,7 +660,7 @@
       "ratingText": "4.6"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "id": "com.rockstargames.gtasa.de",
       "name": "GTA: San Andreas - Definitive",
       "artist": "Rockstar Games",
@@ -660,7 +672,7 @@
       "ratingText": "4.1"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "id": "com.PanikArcade.CloverPit",
       "name": "CloverPit",
       "artist": "Future Friends Games",
@@ -670,18 +682,6 @@
       "priceLabel": "$6.99",
       "rating": 4.8377695,
       "ratingText": "4.8"
-    },
-    {
-      "rank": 56,
-      "id": "com.ANOOGAMES.SudokuMasterPremiumOffline",
-      "name": "Sudoku Master Premium: Offline",
-      "artist": "otto games",
-      "icon": "https://play-lh.googleusercontent.com/-D0dCwLNugu4Q0yafvogyXQbO9t0vIryrqWR6wZrcKgPSmpQCnwf1AS6h-MqYqNATG5MHdLJL_ybhMjxCBU96w",
-      "url": "https://play.google.com/store/apps/details?id=com.ANOOGAMES.SudokuMasterPremiumOffline",
-      "price": 2.99,
-      "priceLabel": "$2.99",
-      "rating": 4.8625956,
-      "ratingText": "4.9"
     },
     {
       "rank": 57,
@@ -812,7 +812,7 @@
       "url": "https://play.google.com/store/apps/details?id=it.rortos.realflightsimulator",
       "price": 0.99,
       "priceLabel": "$0.99",
-      "rating": 4.253812,
+      "rating": 4.252471,
       "ratingText": "4.3"
     },
     {
@@ -853,6 +853,18 @@
     },
     {
       "rank": 71,
+      "id": "com.RustyLake.ServantOfTheLake",
+      "name": "Servant of the Lake",
+      "artist": "Rusty Lake",
+      "icon": "https://play-lh.googleusercontent.com/rgEydSyELNBQ-_IdNRUyc8d3DaqEaGqJY92SBh7ncP4lEMjn98RNxe33EE120IBX-RPcRYx0PFp4SfhfQdsE",
+      "url": "https://play.google.com/store/apps/details?id=com.RustyLake.ServantOfTheLake",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 4.93125,
+      "ratingText": "4.9"
+    },
+    {
+      "rank": 72,
       "id": "com.doghowlgames.pokeridler",
       "name": "This Aint Even Poker, Ya Joker",
       "artist": "Doghowl Games Ltd",
@@ -864,19 +876,19 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "id": "com.marmalade.gol2",
       "name": "The Game of Life 2",
       "artist": "Marmalade Game Studio",
       "icon": "https://play-lh.googleusercontent.com/-gsOj5eLtMLpXRFIo-KBPalUP_JxbXqmF1Q7r5tClIlmAlDb-Uoz0OFbkliH5vMofd79IEpYIWMPnBg77IBzLg",
       "url": "https://play.google.com/store/apps/details?id=com.marmalade.gol2",
-      "price": 4.99,
-      "priceLabel": "$4.99",
+      "price": 2.5,
+      "priceLabel": "$2.50",
       "rating": 4.5136614,
       "ratingText": "4.5"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "id": "com.quanticbit.pocketrpg",
       "name": "Pocket RPG Auto Idle",
       "artist": "Quantic Bit",
@@ -888,175 +900,7 @@
       "ratingText": "4.0"
     },
     {
-      "rank": 74,
-      "id": "com.lavaflame.fortunemill",
-      "name": "Fortune Mill",
-      "artist": "LavaFlame2",
-      "icon": "https://play-lh.googleusercontent.com/yJczyCJqSR785kJihWlsX7ZASLHuHVh8mmrlhSBR-OhrilZhDsc_5Hrun8CS68xPrWzNU4mS-XrwlWvQF3qz",
-      "url": "https://play.google.com/store/apps/details?id=com.lavaflame.fortunemill",
-      "price": 8.99,
-      "priceLabel": "$8.99",
-      "rating": 3.8640776,
-      "ratingText": "3.9"
-    },
-    {
       "rank": 75,
-      "id": "com.strayfawnstudio.gambonanza",
-      "name": "Gambonanza",
-      "artist": "Stray Fawn Studio",
-      "icon": "https://play-lh.googleusercontent.com/aPeUytf5y1c0YCwU-hh1G3vULaPCLnoi5BXrQZWNJ3BH0FqVLXU6AX5i7c8mFkTD5eeOwjzhDHOoj9T_T3UhcrE",
-      "url": "https://play.google.com/store/apps/details?id=com.strayfawnstudio.gambonanza",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 4.8245616,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 76,
-      "id": "com.rockstar.gta3",
-      "name": "Grand Theft Auto III",
-      "artist": "Rockstar Games",
-      "icon": "https://play-lh.googleusercontent.com/Pn5l06VAjzIu47TlBYpVNubkgkwt6DBivr-0PzIQVnGJ7kkuWzBzzFWiszXHbsB9-Q1PtVmfBodQ_49tgO2Q8AI",
-      "url": "https://play.google.com/store/apps/details?id=com.rockstar.gta3",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 3.4328809,
-      "ratingText": "3.4"
-    },
-    {
-      "rank": 77,
-      "id": "org.hempuli.baba",
-      "name": "Baba Is You",
-      "artist": "Hempuli",
-      "icon": "https://play-lh.googleusercontent.com/GjPq8BQ9kZhsi81cWwsYWD2kOeaW-j1Cv8YcStd0Y4OhIpiCOzKREsFCIbUV4LUdLn1fpGpcx716K6OGYvt0Zg",
-      "url": "https://play.google.com/store/apps/details?id=org.hempuli.baba",
-      "price": 6.99,
-      "priceLabel": "$6.99",
-      "rating": 4.64,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 78,
-      "id": "com.pgp.bybb01",
-      "name": "Backyard Baseball '01",
-      "artist": "Playground Productions LLC",
-      "icon": "https://play-lh.googleusercontent.com/0QOYrryUnzm7o6oPUSrE2Y6w0EuLnltk1NlMg-GeFDKXrcrD3pdAMQmVyjy3U3U91ywrrnSyXpuBPY_8qaZ2GtY",
-      "url": "https://play.google.com/store/apps/details?id=com.pgp.bybb01",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 3.96,
-      "ratingText": "4.0"
-    },
-    {
-      "rank": 79,
-      "id": "com.playdigious.deadcells.mobile",
-      "name": "Dead Cells",
-      "artist": "Playdigious",
-      "icon": "https://play-lh.googleusercontent.com/n0bJeYsKsrAD7hByDv0OmdHuoYQ23kXFsu91iGSLwhVXwlb65xe47TKwdeRGu7vw5IZ25_SoN24wOrZOzrtt_QA",
-      "url": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile",
-      "price": 8.99,
-      "priceLabel": "$8.99",
-      "rating": 4.8096333,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 80,
-      "id": "com.atari.mobile.rctclassic",
-      "name": "RollerCoaster Tycoon® Classic",
-      "artist": "Atari, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/4J2fj5s8Z6LHF2TCkLQPODMPl3Vps1JmCPYf09GPYh-giMbjX_7b_cHlw2g43pDfYNCfPmXo-Mi8ArMKx1yytA",
-      "url": "https://play.google.com/store/apps/details?id=com.atari.mobile.rctclassic",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 3.9160306,
-      "ratingText": "3.9"
-    },
-    {
-      "rank": 81,
-      "id": "com.quanticbit.megavoid",
-      "name": "MEGAVOID: Roguelike",
-      "artist": "Quantic Bit",
-      "icon": "https://play-lh.googleusercontent.com/SRVq6INTlPv0QqQ_cp7tAYEMZJz3FgWk5juyEYZtNwen7aPHEgATkWsT3gB3w79W-de3YltyaybCsAsA1ZZ7cw",
-      "url": "https://play.google.com/store/apps/details?id=com.quanticbit.megavoid",
-      "price": 0.05,
-      "priceLabel": "$0.05",
-      "rating": 3.6,
-      "ratingText": "3.6"
-    },
-    {
-      "rank": 82,
-      "id": "com.batomon.showdown",
-      "name": "Batomon Showdown",
-      "artist": "berrymint",
-      "icon": "https://play-lh.googleusercontent.com/aoHQJmD4R_vvS9dWjjloMSgwX5zulBeRf7JrKofCHZchJQVvN_zxR_oITVPjvdoSltkPambad60pkvj5TsDfXw",
-      "url": "https://play.google.com/store/apps/details?id=com.batomon.showdown",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 4.2376237,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 83,
-      "id": "com.rubberbandgames.wobblylifev2",
-      "name": "Wobbly Life",
-      "artist": "Curve Games",
-      "icon": "https://play-lh.googleusercontent.com/cH7yJARfE_wJ2lXnrsKiXnpAdJlv5VNKWthRQdQ4bnOnYYZJjmuoX7inCu7MKGU6r2unnNG6VIIe0z9EXE_3",
-      "url": "https://play.google.com/store/apps/details?id=com.rubberbandgames.wobblylifev2",
-      "price": 9.99,
-      "priceLabel": "$9.99",
-      "rating": 4.3762374,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 84,
-      "id": "com.clickteam.ultimatecustomnight",
-      "name": "Ultimate Custom Night",
-      "artist": "Clickteam USA LLC",
-      "icon": "https://play-lh.googleusercontent.com/HcvO9zOifBjdS5insyoZQ5VLqh5ScSW5XSKQW-u9d3imlwS4mp8FN5XfX_JUpBkSYmFo63giwi6QfhjDHjiqTg",
-      "url": "https://play.google.com/store/apps/details?id=com.clickteam.ultimatecustomnight",
-      "price": 2.99,
-      "priceLabel": "$2.99",
-      "rating": 4.6047745,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 85,
-      "id": "com.RustyLake.ServantOfTheLake",
-      "name": "Servant of the Lake",
-      "artist": "Rusty Lake",
-      "icon": "https://play-lh.googleusercontent.com/rgEydSyELNBQ-_IdNRUyc8d3DaqEaGqJY92SBh7ncP4lEMjn98RNxe33EE120IBX-RPcRYx0PFp4SfhfQdsE",
-      "url": "https://play.google.com/store/apps/details?id=com.RustyLake.ServantOfTheLake",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 4.9308176,
-      "ratingText": "4.9"
-    },
-    {
-      "rank": 86,
-      "id": "com.ellikurusapp",
-      "name": "50 Kuruş: A Mint Adventure",
-      "artist": "Arda Studio",
-      "icon": "https://play-lh.googleusercontent.com/8P7s8VWliGOIwOCuScUdDd8IO7V6_ACdroxPXBIRCrTVcN4vNyAactpgCxvDTKIpAq53Fm8bhMk_o0hurZ2a",
-      "url": "https://play.google.com/store/apps/details?id=com.ellikurusapp",
-      "price": 0.1,
-      "priceLabel": "$0.10",
-      "rating": 3.5294118,
-      "ratingText": "3.5"
-    },
-    {
-      "rank": 87,
-      "id": "com.thunderful.replaced4mobile",
-      "name": "REPLACED",
-      "artist": "Atari, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaU7RdIQESsvsapwZsA4h_XN-Z0wYo41EDTlIVcClOWIFw2zwGotJZym7d_6FLKXeGqBrD9FstDhk6CTAXz_uns1Jd193mh",
-      "url": "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile",
-      "price": 17.99,
-      "priceLabel": "$17.99",
-      "rating": 4.076923,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 88,
       "id": "com.drycactus.polybridge2",
       "name": "Poly Bridge 2",
       "artist": "Dry Cactus Limited",
@@ -1068,7 +912,175 @@
       "ratingText": "4.7"
     },
     {
+      "rank": 76,
+      "id": "com.lavaflame.fortunemill",
+      "name": "Fortune Mill",
+      "artist": "LavaFlame2",
+      "icon": "https://play-lh.googleusercontent.com/yJczyCJqSR785kJihWlsX7ZASLHuHVh8mmrlhSBR-OhrilZhDsc_5Hrun8CS68xPrWzNU4mS-XrwlWvQF3qz",
+      "url": "https://play.google.com/store/apps/details?id=com.lavaflame.fortunemill",
+      "price": 8.99,
+      "priceLabel": "$8.99",
+      "rating": 3.8640776,
+      "ratingText": "3.9"
+    },
+    {
+      "rank": 77,
+      "id": "com.strayfawnstudio.gambonanza",
+      "name": "Gambonanza",
+      "artist": "Stray Fawn Studio",
+      "icon": "https://play-lh.googleusercontent.com/aPeUytf5y1c0YCwU-hh1G3vULaPCLnoi5BXrQZWNJ3BH0FqVLXU6AX5i7c8mFkTD5eeOwjzhDHOoj9T_T3UhcrE",
+      "url": "https://play.google.com/store/apps/details?id=com.strayfawnstudio.gambonanza",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 4.825175,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 78,
+      "id": "com.rockstar.gta3",
+      "name": "Grand Theft Auto III",
+      "artist": "Rockstar Games",
+      "icon": "https://play-lh.googleusercontent.com/Pn5l06VAjzIu47TlBYpVNubkgkwt6DBivr-0PzIQVnGJ7kkuWzBzzFWiszXHbsB9-Q1PtVmfBodQ_49tgO2Q8AI",
+      "url": "https://play.google.com/store/apps/details?id=com.rockstar.gta3",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 3.4328809,
+      "ratingText": "3.4"
+    },
+    {
+      "rank": 79,
+      "id": "org.hempuli.baba",
+      "name": "Baba Is You",
+      "artist": "Hempuli",
+      "icon": "https://play-lh.googleusercontent.com/GjPq8BQ9kZhsi81cWwsYWD2kOeaW-j1Cv8YcStd0Y4OhIpiCOzKREsFCIbUV4LUdLn1fpGpcx716K6OGYvt0Zg",
+      "url": "https://play.google.com/store/apps/details?id=org.hempuli.baba",
+      "price": 6.99,
+      "priceLabel": "$6.99",
+      "rating": 4.64,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 80,
+      "id": "com.pgp.bybb01",
+      "name": "Backyard Baseball '01",
+      "artist": "Playground Productions LLC",
+      "icon": "https://play-lh.googleusercontent.com/0QOYrryUnzm7o6oPUSrE2Y6w0EuLnltk1NlMg-GeFDKXrcrD3pdAMQmVyjy3U3U91ywrrnSyXpuBPY_8qaZ2GtY",
+      "url": "https://play.google.com/store/apps/details?id=com.pgp.bybb01",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 3.96,
+      "ratingText": "4.0"
+    },
+    {
+      "rank": 81,
+      "id": "com.playdigious.deadcells.mobile",
+      "name": "Dead Cells",
+      "artist": "Playdigious",
+      "icon": "https://play-lh.googleusercontent.com/n0bJeYsKsrAD7hByDv0OmdHuoYQ23kXFsu91iGSLwhVXwlb65xe47TKwdeRGu7vw5IZ25_SoN24wOrZOzrtt_QA",
+      "url": "https://play.google.com/store/apps/details?id=com.playdigious.deadcells.mobile",
+      "price": 8.99,
+      "priceLabel": "$8.99",
+      "rating": 4.8096333,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 82,
+      "id": "com.ustwo.monumentvalley",
+      "name": "Monument Valley",
+      "artist": "ustwo games",
+      "icon": "https://play-lh.googleusercontent.com/PSOC0jku9VwvqwGYQvYGmh9BcsCkc-raSp94t1CzOHi6v7MtC-CgqY0MJckRXX2uNCJ7S4p1eWs1d9uACuPfjw",
+      "url": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 4.8536305,
+      "ratingText": "4.9"
+    },
+    {
+      "rank": 83,
+      "id": "com.atari.mobile.rctclassic",
+      "name": "RollerCoaster Tycoon® Classic",
+      "artist": "Atari, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/4J2fj5s8Z6LHF2TCkLQPODMPl3Vps1JmCPYf09GPYh-giMbjX_7b_cHlw2g43pDfYNCfPmXo-Mi8ArMKx1yytA",
+      "url": "https://play.google.com/store/apps/details?id=com.atari.mobile.rctclassic",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 3.9160306,
+      "ratingText": "3.9"
+    },
+    {
+      "rank": 84,
+      "id": "com.quanticbit.megavoid",
+      "name": "MEGAVOID: Roguelike",
+      "artist": "Quantic Bit",
+      "icon": "https://play-lh.googleusercontent.com/SRVq6INTlPv0QqQ_cp7tAYEMZJz3FgWk5juyEYZtNwen7aPHEgATkWsT3gB3w79W-de3YltyaybCsAsA1ZZ7cw",
+      "url": "https://play.google.com/store/apps/details?id=com.quanticbit.megavoid",
+      "price": 0.05,
+      "priceLabel": "$0.05",
+      "rating": 3.6,
+      "ratingText": "3.6"
+    },
+    {
+      "rank": 85,
+      "id": "com.batomon.showdown",
+      "name": "Batomon Showdown",
+      "artist": "berrymint",
+      "icon": "https://play-lh.googleusercontent.com/aoHQJmD4R_vvS9dWjjloMSgwX5zulBeRf7JrKofCHZchJQVvN_zxR_oITVPjvdoSltkPambad60pkvj5TsDfXw",
+      "url": "https://play.google.com/store/apps/details?id=com.batomon.showdown",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 4.2156863,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 86,
+      "id": "com.rubberbandgames.wobblylifev2",
+      "name": "Wobbly Life",
+      "artist": "Curve Games",
+      "icon": "https://play-lh.googleusercontent.com/cH7yJARfE_wJ2lXnrsKiXnpAdJlv5VNKWthRQdQ4bnOnYYZJjmuoX7inCu7MKGU6r2unnNG6VIIe0z9EXE_3",
+      "url": "https://play.google.com/store/apps/details?id=com.rubberbandgames.wobblylifev2",
+      "price": 9.99,
+      "priceLabel": "$9.99",
+      "rating": 4.3762374,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 87,
+      "id": "com.clickteam.ultimatecustomnight",
+      "name": "Ultimate Custom Night",
+      "artist": "Clickteam USA LLC",
+      "icon": "https://play-lh.googleusercontent.com/HcvO9zOifBjdS5insyoZQ5VLqh5ScSW5XSKQW-u9d3imlwS4mp8FN5XfX_JUpBkSYmFo63giwi6QfhjDHjiqTg",
+      "url": "https://play.google.com/store/apps/details?id=com.clickteam.ultimatecustomnight",
+      "price": 2.99,
+      "priceLabel": "$2.99",
+      "rating": 4.6047745,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 88,
+      "id": "com.ellikurusapp",
+      "name": "50 Kuruş: A Mint Adventure",
+      "artist": "Arda Studio",
+      "icon": "https://play-lh.googleusercontent.com/8P7s8VWliGOIwOCuScUdDd8IO7V6_ACdroxPXBIRCrTVcN4vNyAactpgCxvDTKIpAq53Fm8bhMk_o0hurZ2a",
+      "url": "https://play.google.com/store/apps/details?id=com.ellikurusapp",
+      "price": 0.1,
+      "priceLabel": "$0.10",
+      "rating": 3.5294118,
+      "ratingText": "3.5"
+    },
+    {
       "rank": 89,
+      "id": "com.thunderful.replaced4mobile",
+      "name": "REPLACED",
+      "artist": "Atari, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaU7RdIQESsvsapwZsA4h_XN-Z0wYo41EDTlIVcClOWIFw2zwGotJZym7d_6FLKXeGqBrD9FstDhk6CTAXz_uns1Jd193mh",
+      "url": "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile",
+      "price": 17.99,
+      "priceLabel": "$17.99",
+      "rating": 4.076923,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 90,
       "id": "com.APThomson.TitaniumCourt",
       "name": "Titanium Court",
       "artist": "Fellow Traveller",
@@ -1080,7 +1092,7 @@
       "ratingText": "5.0"
     },
     {
-      "rank": 90,
+      "rank": 91,
       "id": "dev.farrigo.dotto",
       "name": "Dotto: Dot-Matrix Virtual Pet",
       "artist": "Farrigo Di Maggio",
@@ -1092,7 +1104,7 @@
       "ratingText": "4.9"
     },
     {
-      "rank": 91,
+      "rank": 92,
       "id": "com.direwolfdigital.root",
       "name": "Root Board Game",
       "artist": "Dire Wolf Digital",
@@ -1104,31 +1116,31 @@
       "ratingText": "4.9"
     },
     {
-      "rank": 92,
+      "rank": 93,
       "id": "com.doghowlgames.thronefall",
       "name": "Thronefall",
       "artist": "Doghowl Games Ltd",
       "icon": "https://play-lh.googleusercontent.com/ah06DAA9X7IYm6SMePf4vP_q5WymyoCYorBld4BmOwIMsXqCPyvyVZBokkfNJl2JxsUtu9j0E6ADJl4jyq4KDic",
       "url": "https://play.google.com/store/apps/details?id=com.doghowlgames.thronefall",
-      "price": 10.99,
-      "priceLabel": "$10.99",
+      "price": 7.49,
+      "priceLabel": "$7.49",
       "rating": 4.8754325,
       "ratingText": "4.9"
     },
     {
-      "rank": 93,
+      "rank": 94,
       "id": "com.NextEntry.WS",
       "name": "Warrior In Dungeon: Action RPG",
       "artist": "NextEntryCo",
       "icon": "https://play-lh.googleusercontent.com/G9Np8Dswfsb6bq6Q20ZBbM8MlgYC18p2q7lcBjGvllHS8OOauzzEFFnW_PIytfUqJ2qLg3vocNeIFG9oNimrWg",
       "url": "https://play.google.com/store/apps/details?id=com.NextEntry.WS",
-      "price": 0.49,
-      "priceLabel": "$0.49",
+      "price": 2.99,
+      "priceLabel": "$2.99",
       "rating": 4.42,
       "ratingText": "4.4"
     },
     {
-      "rank": 94,
+      "rank": 95,
       "id": "com.bethsoft.DOOM",
       "name": "DOOM",
       "artist": "Bethesda Softworks LLC",
@@ -1140,18 +1152,6 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 95,
-      "id": "com.ustwo.monumentvalley",
-      "name": "Monument Valley",
-      "artist": "ustwo games",
-      "icon": "https://play-lh.googleusercontent.com/PSOC0jku9VwvqwGYQvYGmh9BcsCkc-raSp94t1CzOHi6v7MtC-CgqY0MJckRXX2uNCJ7S4p1eWs1d9uACuPfjw",
-      "url": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.853547,
-      "ratingText": "4.9"
-    },
-    {
       "rank": 96,
       "id": "com.ironhidegames.android.kingdomrushfrontiers",
       "name": "Kingdom Rush Frontiers TD",
@@ -1160,7 +1160,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.ironhidegames.android.kingdomrushfrontiers",
       "price": 0.99,
       "priceLabel": "$0.99",
-      "rating": 4.796537,
+      "rating": 4.7962427,
       "ratingText": "4.8"
     },
     {
@@ -1177,6 +1177,18 @@
     },
     {
       "rank": 98,
+      "id": "com.notdoppler.earntodie",
+      "name": "Earn to Die",
+      "artist": "Not Doppler",
+      "icon": "https://play-lh.googleusercontent.com/yQTUFh_hZu2W4D74Vj9GMxe2Lyvm9wzBccQA3d2e4GhfuTSsCL5N9j4kgrWUSQzfR9e-VIhYV7UJLuTTlwgBpAk",
+      "url": "https://play.google.com/store/apps/details?id=com.notdoppler.earntodie",
+      "price": 1.49,
+      "priceLabel": "$1.49",
+      "rating": 4.7607527,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 99,
       "id": "com.mogdogblog.nnf",
       "name": "Nubby's Number Factory",
       "artist": "MogDogBlog Productions",
@@ -1188,7 +1200,7 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "id": "com.aladdinx.suikagame",
       "name": "Suika Game",
       "artist": "Aladdin X Inc.",
@@ -1198,18 +1210,6 @@
       "priceLabel": "$1.99",
       "rating": 3.56,
       "ratingText": "3.6"
-    },
-    {
-      "rank": 100,
-      "id": "com.psl.heavy.truck.driving.simulator.game3d",
-      "name": "American Truck Simulator",
-      "artist": "Prime Stone LTD",
-      "icon": "https://play-lh.googleusercontent.com/njgplEYuWdrwxPLns-arsIt9Hg9DrY-47zamI3CP4toEVpbl4QgY2yICucCRNROWNN7_4jJlYDdykh5V3Fdy",
-      "url": "https://play.google.com/store/apps/details?id=com.psl.heavy.truck.driving.simulator.game3d",
-      "price": 2.99,
-      "priceLabel": "$2.99",
-      "rating": 0,
-      "ratingText": ""
     }
   ]
 }
