@@ -8,7 +8,7 @@
   "chart": "paid",
   "chartLabel": "付费榜",
   "count": 100,
-  "fetchedAt": "2026-12-20T11:37:44.739Z",
+  "fetchedAt": "2026-12-20T16:48:42.890Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,7 +20,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tdr3.hs.android",
       "price": 2.99,
       "priceLabel": "$2.99",
-      "rating": 3.5625417,
+      "rating": 3.560829,
       "ratingText": "3.6"
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://play.google.com/store/apps/details?id=psplay.grill.com",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.7414,
+      "rating": 4.7417064,
       "ratingText": "4.7"
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://play.google.com/store/apps/details?id=org.readera.premium",
       "price": 10.49,
       "priceLabel": "$10.49",
-      "rating": 4.820817,
+      "rating": 4.8188977,
       "ratingText": "4.8"
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.per023pro",
       "price": 3.49,
       "priceLabel": "$3.49",
-      "rating": 4.3333335,
+      "rating": 4.32,
       "ratingText": "4.3"
     },
     {
@@ -440,8 +440,8 @@
       "url": "https://play.google.com/store/apps/details?id=a.A.A.A",
       "price": 1.99,
       "priceLabel": "$1.99",
-      "rating": 4.5833335,
-      "ratingText": "4.6"
+      "rating": 4.3076925,
+      "ratingText": "4.3"
     },
     {
       "rank": 37,
@@ -690,8 +690,8 @@
       "artist": "kerry",
       "icon": "https://play-lh.googleusercontent.com/aurkAE_39U5Uzk-qovgQfoMhOhS1kqVbmgBu0p7q2FtKRTYpHXRnwKXJf13KMmFDGWmnaFeOtl0zJC3G1e5DtA",
       "url": "https://play.google.com/store/apps/details?id=com.kerry.a3dmodelingcadcamstudio",
-      "price": 8.99,
-      "priceLabel": "$8.99",
+      "price": 9.99,
+      "priceLabel": "$9.99",
       "rating": 4.631579,
       "ratingText": "4.6"
     },
@@ -716,7 +716,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.appslab.galaxy.oneui.widgets",
       "price": 0.39,
       "priceLabel": "$0.39",
-      "rating": 4.4415584,
+      "rating": 4.448718,
       "ratingText": "4.4"
     },
     {
@@ -836,7 +836,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.full",
       "price": 0.99,
       "priceLabel": "$0.99",
-      "rating": 4.501299,
+      "rating": 4.511688,
       "ratingText": "4.5"
     },
     {
@@ -1124,7 +1124,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.booster.gfxpro",
       "price": 0.09,
       "priceLabel": "$0.09",
-      "rating": 4.43,
+      "rating": 4.44,
       "ratingText": "4.4"
     },
     {
@@ -1153,6 +1153,18 @@
     },
     {
       "rank": 96,
+      "id": "ryan.ccw",
+      "name": "CCW – Concealed Carry 50 State",
+      "artist": "Workman Consulting LLC",
+      "icon": "https://play-lh.googleusercontent.com/Ust1MY8zYMLGOZcx4k8LUPxxG0_lGM6VUSybKvPO8FRHWeo_CM7VEwz4xyaX9aTf5dl8BAcg6JkRLk-8yUGWA_I",
+      "url": "https://play.google.com/store/apps/details?id=ryan.ccw",
+      "price": 1.99,
+      "priceLabel": "$1.99",
+      "rating": 4.7268043,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 97,
       "id": "com.appslab.glass.widgets",
       "name": "Glass Widgets",
       "artist": "AppsLab Co.",
@@ -1164,7 +1176,7 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 97,
+      "rank": 98,
       "id": "com.nstudio.weatherhere",
       "name": "NOAA Weather Unofficial (Pro)",
       "artist": "Granite Apps",
@@ -1176,7 +1188,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 98,
+      "rank": 99,
       "id": "com.basevelocity.radarscope",
       "name": "RadarScope",
       "artist": "Telvent DTN, LLC",
@@ -1188,7 +1200,7 @@
       "ratingText": "4.0"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "id": "com.cateater.stopmotionstudiopro",
       "name": "Stop Motion Studio Pro",
       "artist": "Cateater",
@@ -1198,18 +1210,6 @@
       "priceLabel": "$5.99",
       "rating": 4.5466666,
       "ratingText": "4.5"
-    },
-    {
-      "rank": 100,
-      "id": "com.rhmsoft.edit.pro",
-      "name": "QuickEdit Text Editor Pro",
-      "artist": "Rhythm Software",
-      "icon": "https://play-lh.googleusercontent.com/TvrIoEJNbb3nB4_45U92VJ3JNk3V7tlPBCRpxcvS9DZ5JPhHYIjpbtoaOFdg2rGes5ue1MURbVhVBljUKZ9yiv8",
-      "url": "https://play.google.com/store/apps/details?id=com.rhmsoft.edit.pro",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.31,
-      "ratingText": "4.3"
     }
   ]
 }
