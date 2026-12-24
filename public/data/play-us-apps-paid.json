@@ -8,7 +8,7 @@
   "chart": "paid",
   "chartLabel": "付费榜",
   "count": 100,
-  "fetchedAt": "2026-12-24T09:49:33.809Z",
+  "fetchedAt": "2026-12-24T17:00:19.356Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,7 +20,7 @@
       "url": "https://play.google.com/store/apps/details?id=org.readera.premium",
       "price": 10.49,
       "priceLabel": "$10.49",
-      "rating": 4.8267717,
+      "rating": 4.8269987,
       "ratingText": "4.8"
     },
     {
@@ -224,7 +224,7 @@
       "url": "https://play.google.com/store/apps/details?id=idm.internet.download.manager.plus",
       "price": 2.39,
       "priceLabel": "$2.39",
-      "rating": 4.5825825,
+      "rating": 4.584337,
       "ratingText": "4.6"
     },
     {
@@ -368,7 +368,7 @@
       "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium",
       "price": 21.99,
       "priceLabel": "$21.99",
-      "rating": 4.724719,
+      "rating": 4.726257,
       "ratingText": "4.7"
     },
     {
@@ -448,7 +448,7 @@
       "id": "com.minimaa.minimal.detox.launcher",
       "name": "MINIMAA: Minimalist Launcher",
       "artist": "Bract Studio",
-      "icon": "https://play-lh.googleusercontent.com/fBKTExn-IwOCdHQ9zaJ5NUCHJwMkfEYtO0dxnLvxCKBHFE01CDQz6Qb10BxJjG0k8ktlMlYDeMZkUie5zYRH0g",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYsAU2dxA-BpjwIYodeoth54mXn318vTSrMNJK0dTqhxOmD5aDYu7zOu7im-8eaBnCFgY2U3SZ2xOVBsZYoGH2x-pFmHJk",
       "url": "https://play.google.com/store/apps/details?id=com.minimaa.minimal.detox.launcher",
       "price": 0.72,
       "priceLabel": "$0.72",
@@ -512,7 +512,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md307digital",
       "price": 2.49,
       "priceLabel": "$2.49",
-      "rating": 4.4301076,
+      "rating": 4.4270387,
       "ratingText": "4.4"
     },
     {
@@ -548,7 +548,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.digipom.easyvoicerecorder.pro",
       "price": 4.99,
       "priceLabel": "$4.99",
-      "rating": 4.697183,
+      "rating": 4.697609,
       "ratingText": "4.7"
     },
     {
@@ -608,8 +608,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.blueprint.pocket",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.7,
-      "ratingText": "4.7"
+      "rating": 4.5238094,
+      "ratingText": "4.5"
     },
     {
       "rank": 51,
@@ -637,6 +637,18 @@
     },
     {
       "rank": 53,
+      "id": "com.progdigy.cdisplay",
+      "name": "CDisplayEx Comic Reader",
+      "artist": "Progdigy Software",
+      "icon": "https://play-lh.googleusercontent.com/ILJof5HGPb9FYITJIbekgvyqz-YwUIgvMf_rg4_Rfd_pP1-FbXZIaz6R7ge2WVi-YtoBV9pmguO8_5zEV2_WyQ",
+      "url": "https://play.google.com/store/apps/details?id=com.progdigy.cdisplay",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 4.8461537,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 54,
       "id": "com.mvas.stb.emu.pro",
       "name": "StbEmu (Pro)",
       "artist": "M Vasilchuk",
@@ -648,7 +660,7 @@
       "ratingText": "3.3"
     },
     {
-      "rank": 54,
+      "rank": 55,
       "id": "net.esword.esword",
       "name": "e-Sword: Bible Study to Go",
       "artist": "Joshua Meyers",
@@ -660,7 +672,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 55,
+      "rank": 56,
       "id": "at.bitfire.davdroid",
       "name": "DAVx⁵ – CalDAV CardDAV WebDAV",
       "artist": "bitfire web engineering",
@@ -672,7 +684,7 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 56,
+      "rank": 57,
       "id": "com.eatos.onedarkpro",
       "name": "OnePro (Dark) - Icon Pack",
       "artist": "Eatos",
@@ -681,18 +693,6 @@
       "price": 1.49,
       "priceLabel": "$1.49",
       "rating": 4.75,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 57,
-      "id": "com.progdigy.cdisplay",
-      "name": "CDisplayEx Comic Reader",
-      "artist": "Progdigy Software",
-      "icon": "https://play-lh.googleusercontent.com/ILJof5HGPb9FYITJIbekgvyqz-YwUIgvMf_rg4_Rfd_pP1-FbXZIaz6R7ge2WVi-YtoBV9pmguO8_5zEV2_WyQ",
-      "url": "https://play.google.com/store/apps/details?id=com.progdigy.cdisplay",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 4.8461537,
       "ratingText": "4.8"
     },
     {
@@ -745,6 +745,18 @@
     },
     {
       "rank": 62,
+      "id": "com.flatearthsun",
+      "name": "Flat Earth Sun & Moon Clock",
+      "artist": "Blue Water Bay",
+      "icon": "https://play-lh.googleusercontent.com/lxFJ1SqGMmpODu5pLxmDs_M4Tp7VW5I7owQrxrDzIkKKx4O0Sg-GbntsSqVF4uNNTyGu8Nl-zNctqpd1hvim",
+      "url": "https://play.google.com/store/apps/details?id=com.flatearthsun",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 4.4766665,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 63,
       "id": "com.luma_touch.lumafusion",
       "name": "LumaFusion: Pro Video Editing",
       "artist": "LumaTouch",
@@ -756,7 +768,7 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 63,
+      "rank": 64,
       "id": "com.acmeaom.android.myradarpro",
       "name": "MyRadar Weather Radar Pro",
       "artist": "ACME AtronOmatic LLC",
@@ -768,7 +780,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 64,
+      "rank": 65,
       "id": "com.solocator",
       "name": "Solocator - GPS Field Camera",
       "artist": "Civi Corp",
@@ -780,7 +792,7 @@
       "ratingText": "3.6"
     },
     {
-      "rank": 65,
+      "rank": 66,
       "id": "com.riteshsahu.SMSBackupRestorePro",
       "name": "SMS Backup & Restore Pro",
       "artist": "SyncTech Pty Ltd",
@@ -792,7 +804,7 @@
       "ratingText": "4.4"
     },
     {
-      "rank": 66,
+      "rank": 67,
       "id": "net.liveatc.liveatc_app",
       "name": "LiveATC for Android",
       "artist": "LiveATC",
@@ -804,7 +816,7 @@
       "ratingText": "3.5"
     },
     {
-      "rank": 67,
+      "rank": 68,
       "id": "tech.ula.gimp",
       "name": "GIMP - Photo & Image Editor",
       "artist": "UserLAnd Technologies",
@@ -816,7 +828,7 @@
       "ratingText": "3.1"
     },
     {
-      "rank": 68,
+      "rank": 69,
       "id": "com.andrerinas.headunitrevived",
       "name": "Open Headunit",
       "artist": "André Rinas",
@@ -828,7 +840,7 @@
       "ratingText": "3.6"
     },
     {
-      "rank": 69,
+      "rank": 70,
       "id": "com.kerry.a3dmodelingcadcamstudio",
       "name": "CAD Studio : 3D CAD Modeling",
       "artist": "kerry",
@@ -840,7 +852,7 @@
       "ratingText": "4.6"
     },
     {
-      "rank": 70,
+      "rank": 71,
       "id": "com.steinberg.cubasis3",
       "name": "Cubasis 3 - DAW & Music Studio",
       "artist": "Steinberg Media Technologies GmbH",
@@ -852,7 +864,7 @@
       "ratingText": "4.2"
     },
     {
-      "rank": 71,
+      "rank": 72,
       "id": "org.aprsdroid.app",
       "name": "APRSdroid - APRS Client",
       "artist": "Georg Lukas",
@@ -864,7 +876,7 @@
       "ratingText": "3.8"
     },
     {
-      "rank": 72,
+      "rank": 73,
       "id": "com.spaceman.verticonspro",
       "name": "Verticons Icon Pack",
       "artist": "SpaceMan",
@@ -876,7 +888,7 @@
       "ratingText": "4.8"
     },
     {
-      "rank": 73,
+      "rank": 74,
       "id": "virtualdesktop.android",
       "name": "Virtual Desktop",
       "artist": "Virtual Desktop, Inc.",
@@ -888,7 +900,7 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 74,
+      "rank": 75,
       "id": "com.akustom15.glasswave",
       "name": "GlassWave Icons Pack",
       "artist": "AKustom15",
@@ -898,18 +910,6 @@
       "priceLabel": "$0.40",
       "rating": 4.9117646,
       "ratingText": "4.9"
-    },
-    {
-      "rank": 75,
-      "id": "com.flatearthsun",
-      "name": "Flat Earth Sun & Moon Clock",
-      "artist": "Blue Water Bay",
-      "icon": "https://play-lh.googleusercontent.com/lxFJ1SqGMmpODu5pLxmDs_M4Tp7VW5I7owQrxrDzIkKKx4O0Sg-GbntsSqVF4uNNTyGu8Nl-zNctqpd1hvim",
-      "url": "https://play.google.com/store/apps/details?id=com.flatearthsun",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 4.4766665,
-      "ratingText": "4.5"
     },
     {
       "rank": 76,
@@ -1004,7 +1004,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tmsoft.whitenoise.full",
       "price": 0.99,
       "priceLabel": "$0.99",
-      "rating": 4.5129533,
+      "rating": 4.511688,
       "ratingText": "4.5"
     },
     {
@@ -1196,7 +1196,7 @@
       "url": "https://play.google.com/store/apps/details?id=chat.dialex.launcher",
       "price": 1.99,
       "priceLabel": "$1.99",
-      "rating": 4.8170733,
+      "rating": 4.8192773,
       "ratingText": "4.8"
     },
     {
