@@ -8,7 +8,7 @@
   "chart": "paid",
   "chartLabel": "付费榜",
   "count": 100,
-  "fetchedAt": "2026-12-26T20:38:09.791Z",
+  "fetchedAt": "2026-12-27T00:21:15.373Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,8 +20,8 @@
       "url": "https://play.google.com/store/apps/details?id=psplay.grill.com",
       "price": 6.99,
       "priceLabel": "$6.99",
-      "rating": 4.7514725,
-      "ratingText": "4.8"
+      "rating": 4.7464623,
+      "ratingText": "4.7"
     },
     {
       "rank": 2,
@@ -32,7 +32,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.imageline.FLM",
       "price": 14.99,
       "priceLabel": "$14.99",
-      "rating": 4.020126,
+      "rating": 4.0226417,
       "ratingText": "4.0"
     },
     {
@@ -104,47 +104,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.per023pro",
       "price": 3.49,
       "priceLabel": "$3.49",
-      "rating": 4.45,
-      "ratingText": "4.4"
+      "rating": 4.4607844,
+      "ratingText": "4.5"
     },
     {
       "rank": 9,
-      "id": "com.wakdev.nfctools.pro",
-      "name": "NFC Tools - Pro Edition",
-      "artist": "wakdev",
-      "icon": "https://play-lh.googleusercontent.com/QtEWUam-ZB9nDfw_94Eko2-lnXw8y2b51fFilAfxtIAt54Zi5oQl5qp0RArgotoI1MG-1hVebMuFWaqMwECdo9o",
-      "url": "https://play.google.com/store/apps/details?id=com.wakdev.nfctools.pro",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.6943007,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 10,
-      "id": "ae.A.A10",
-      "name": "Nixie Digital - Wear OS Face",
-      "artist": "Inspire Watch",
-      "icon": "https://play-lh.googleusercontent.com/xayL3tPiRRhY5VXvv049U736GV6ecqWccNAqExVlS6EK8EbSM5mRjmYsBVifoUdQw-0JoThlze2ZB9tPRCpXHg",
-      "url": "https://play.google.com/store/apps/details?id=ae.A.A10",
-      "price": 1.99,
-      "priceLabel": "$1.99",
-      "rating": 4.277228,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 11,
-      "id": "cs14.pixelperfect.iconpack.vera",
-      "name": "Vera Icon Pack: shapeless icon",
-      "artist": "One4Studio",
-      "icon": "https://play-lh.googleusercontent.com/rbUI3EnTrJUsG7gDe4hBcA3RwQutUWpD64uPkKmELVkmJGDQ0BCl3p7e1H7A5EW7BCzc7_9w0I1-PfknCh5MpA",
-      "url": "https://play.google.com/store/apps/details?id=cs14.pixelperfect.iconpack.vera",
-      "price": 0.19,
-      "priceLabel": "$0.19",
-      "rating": 4.81,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 12,
       "id": "jp.ne.ibis.ibispaint.app",
       "name": "ibis Paint",
       "artist": "ibis inc.",
@@ -156,7 +120,19 @@
       "ratingText": "4.2"
     },
     {
-      "rank": 13,
+      "rank": 10,
+      "id": "com.wakdev.nfctools.pro",
+      "name": "NFC Tools - Pro Edition",
+      "artist": "wakdev",
+      "icon": "https://play-lh.googleusercontent.com/QtEWUam-ZB9nDfw_94Eko2-lnXw8y2b51fFilAfxtIAt54Zi5oQl5qp0RArgotoI1MG-1hVebMuFWaqMwECdo9o",
+      "url": "https://play.google.com/store/apps/details?id=com.wakdev.nfctools.pro",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 4.6943007,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 11,
       "id": "com.mayacrew.rolliescam",
       "name": "ROLLIE'S: 35mm Film Camera",
       "artist": "mayacrew",
@@ -168,7 +144,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 14,
+      "rank": 12,
       "id": "com.flyersoft.moonreaderp",
       "name": "Moon+ Reader Pro",
       "artist": "Moon+",
@@ -176,47 +152,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.flyersoft.moonreaderp",
       "price": 6,
       "priceLabel": "$6.00",
-      "rating": 4.186207,
+      "rating": 4.1770115,
       "ratingText": "4.2"
     },
     {
-      "rank": 15,
-      "id": "com.watchfacestudio.per27",
-      "name": "PER27 Digital Watch Face",
-      "artist": "Persona Watch Face",
-      "icon": "https://play-lh.googleusercontent.com/VBREa33Tk7yKdZXE8_AndM08q_H2WXqM34r4vKUFD5hNSfrCgws761O3ubWY3gO-cfOGNJPcMkCQbGO_kFqF",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.per27",
-      "price": 3.49,
-      "priceLabel": "$3.49",
-      "rating": 4.633663,
-      "ratingText": "4.6"
+      "rank": 13,
+      "id": "ae.A.A10",
+      "name": "Nixie Digital - Wear OS Face",
+      "artist": "Inspire Watch",
+      "icon": "https://play-lh.googleusercontent.com/xayL3tPiRRhY5VXvv049U736GV6ecqWccNAqExVlS6EK8EbSM5mRjmYsBVifoUdQw-0JoThlze2ZB9tPRCpXHg",
+      "url": "https://play.google.com/store/apps/details?id=ae.A.A10",
+      "price": 1.99,
+      "priceLabel": "$1.99",
+      "rating": 4.277228,
+      "ratingText": "4.3"
     },
     {
-      "rank": 16,
-      "id": "com.elf.koalasampler",
-      "name": "Koala Sampler • Beat Maker",
-      "artist": "elf audio",
-      "icon": "https://play-lh.googleusercontent.com/ypJT05FZXLfIsWTuryL4zt3yR7EfWLJArv_E04mG4m5N-jN9fBtaDu5Rh_rc4ptshCVpFfQyvy6p8106M87oSYg",
-      "url": "https://play.google.com/store/apps/details?id=com.elf.koalasampler",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 4.74,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 17,
-      "id": "com.AlfaOBD.AlfaOBD",
-      "name": "AlfaOBD",
-      "artist": "AlfaOBD Autodiag",
-      "icon": "https://play-lh.googleusercontent.com/nGlBLnQpYVBtAp1um1HJpzpmtxmFFHG1klzxUbjMa91Des3zP41428VUQEpm0IdDwvET7jmFTrX9RdKpL8MMyg",
-      "url": "https://play.google.com/store/apps/details?id=com.AlfaOBD.AlfaOBD",
-      "price": 49,
-      "priceLabel": "$49.00",
-      "rating": 3.47,
-      "ratingText": "3.5"
-    },
-    {
-      "rank": 18,
+      "rank": 14,
       "id": "com.watchfacestudio.md312analog",
       "name": "MD312 Hybrid watch face",
       "artist": "Matteo Dini MD ® Watch Faces",
@@ -228,7 +180,19 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 19,
+      "rank": 15,
+      "id": "com.elf.koalasampler",
+      "name": "Koala Sampler • Beat Maker",
+      "artist": "elf audio",
+      "icon": "https://play-lh.googleusercontent.com/ypJT05FZXLfIsWTuryL4zt3yR7EfWLJArv_E04mG4m5N-jN9fBtaDu5Rh_rc4ptshCVpFfQyvy6p8106M87oSYg",
+      "url": "https://play.google.com/store/apps/details?id=com.elf.koalasampler",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 4.74,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 16,
       "id": "com.watchfacestudio.lbclassic06",
       "name": "TAG HEUER CARRERA 3 Watch Face",
       "artist": "LIBERTY WATCH FACES™",
@@ -238,6 +202,42 @@
       "priceLabel": "$0.29",
       "rating": 4.106383,
       "ratingText": "4.1"
+    },
+    {
+      "rank": 17,
+      "id": "cs14.pixelperfect.iconpack.vera",
+      "name": "Vera Icon Pack: shapeless icon",
+      "artist": "One4Studio",
+      "icon": "https://play-lh.googleusercontent.com/rbUI3EnTrJUsG7gDe4hBcA3RwQutUWpD64uPkKmELVkmJGDQ0BCl3p7e1H7A5EW7BCzc7_9w0I1-PfknCh5MpA",
+      "url": "https://play.google.com/store/apps/details?id=cs14.pixelperfect.iconpack.vera",
+      "price": 0.19,
+      "priceLabel": "$0.19",
+      "rating": 4.81,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 18,
+      "id": "com.appslab.galaxy.oneui.widgets",
+      "name": "Galaxy Widgets : OneStyle",
+      "artist": "AppsLab Co.",
+      "icon": "https://play-lh.googleusercontent.com/fyiiaVjn-O7LzOCJB85cVw5f7jFwQdTsnX3e-pi7qO4N334ohiS1j0XzNdPIHwrei9rJGq8-NDu4rmXefRD4",
+      "url": "https://play.google.com/store/apps/details?id=com.appslab.galaxy.oneui.widgets",
+      "price": 0.39,
+      "priceLabel": "$0.39",
+      "rating": 4.45,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 19,
+      "id": "com.watchfacestudio.per27",
+      "name": "PER27 Digital Watch Face",
+      "artist": "Persona Watch Face",
+      "icon": "https://play-lh.googleusercontent.com/VBREa33Tk7yKdZXE8_AndM08q_H2WXqM34r4vKUFD5hNSfrCgws761O3ubWY3gO-cfOGNJPcMkCQbGO_kFqF",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.per27",
+      "price": 3.49,
+      "priceLabel": "$3.49",
+      "rating": 4.5784316,
+      "ratingText": "4.6"
     },
     {
       "rank": 20,
@@ -253,15 +253,15 @@
     },
     {
       "rank": 21,
-      "id": "com.appslab.galaxy.oneui.widgets",
-      "name": "Galaxy Widgets : OneStyle",
-      "artist": "AppsLab Co.",
-      "icon": "https://play-lh.googleusercontent.com/fyiiaVjn-O7LzOCJB85cVw5f7jFwQdTsnX3e-pi7qO4N334ohiS1j0XzNdPIHwrei9rJGq8-NDu4rmXefRD4",
-      "url": "https://play.google.com/store/apps/details?id=com.appslab.galaxy.oneui.widgets",
-      "price": 0.39,
-      "priceLabel": "$0.39",
-      "rating": 4.455696,
-      "ratingText": "4.5"
+      "id": "com.jndapp.material.expressive.widgets",
+      "name": "M3 Widgets : Material Widgets",
+      "artist": "JustNewDesigns",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZzvWi2JrLMjGli6J8xQqUlrzZpCf1wUPe4aB0UKsQywiypbijpHu-MebAxz0Jbkl9iA2dhkGSAcKtEpr0-zZj0mowszgE",
+      "url": "https://play.google.com/store/apps/details?id=com.jndapp.material.expressive.widgets",
+      "price": 0.21,
+      "priceLabel": "$0.21",
+      "rating": 0,
+      "ratingText": ""
     },
     {
       "rank": 22,
@@ -277,6 +277,18 @@
     },
     {
       "rank": 23,
+      "id": "com.AlfaOBD.AlfaOBD",
+      "name": "AlfaOBD",
+      "artist": "AlfaOBD Autodiag",
+      "icon": "https://play-lh.googleusercontent.com/nGlBLnQpYVBtAp1um1HJpzpmtxmFFHG1klzxUbjMa91Des3zP41428VUQEpm0IdDwvET7jmFTrX9RdKpL8MMyg",
+      "url": "https://play.google.com/store/apps/details?id=com.AlfaOBD.AlfaOBD",
+      "price": 49,
+      "priceLabel": "$49.00",
+      "rating": 3.47,
+      "ratingText": "3.5"
+    },
+    {
+      "rank": 24,
       "id": "OCTech.Mobile.Applications.TouchScan",
       "name": "OBD Fusion (Car Diagnostics)",
       "artist": "OCTech, LLC",
@@ -288,43 +300,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 24,
-      "id": "com.jndapp.material.expressive.widgets",
-      "name": "M3 Widgets : Material Widgets",
-      "artist": "JustNewDesigns",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZzvWi2JrLMjGli6J8xQqUlrzZpCf1wUPe4aB0UKsQywiypbijpHu-MebAxz0Jbkl9iA2dhkGSAcKtEpr0-zZj0mowszgE",
-      "url": "https://play.google.com/store/apps/details?id=com.jndapp.material.expressive.widgets",
-      "price": 0.21,
-      "priceLabel": "$0.21",
-      "rating": 0,
-      "ratingText": ""
-    },
-    {
       "rank": 25,
-      "id": "com.watchfacestudio.murtun_ws04",
-      "name": "Rolex The Watch Face",
-      "artist": "CyberLeek",
-      "icon": "https://play-lh.googleusercontent.com/m6UhmGpJdncKuiP3cI7IxZaFxNa5_P-QkggIMvARr_e_874S4KR2PN699ONLF0PHTeJhHlNK4aT91Cgy_zLTuA",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.murtun_ws04",
-      "price": 1.19,
-      "priceLabel": "$1.19",
-      "rating": 4.1666665,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 26,
-      "id": "com.grill.xbxplay",
-      "name": "XBXPlay: Remote Play",
-      "artist": "GF Frame Technologies (Streaming Dev)",
-      "icon": "https://play-lh.googleusercontent.com/NsfOtuoDiZzwo0qZ04whRBCMENMlHDhqHiXmi80UX4Qw__IQTiUMNRhj9vFWDzdNn5bvtgY16HjnE78MNyxu",
-      "url": "https://play.google.com/store/apps/details?id=com.grill.xbxplay",
-      "price": 6.99,
-      "priceLabel": "$6.99",
-      "rating": 4.712963,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 27,
       "id": "com.weirdhat.roughanimator",
       "name": "RoughAnimator - animation app",
       "artist": "WeirdHat",
@@ -332,71 +308,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.weirdhat.roughanimator",
       "price": 7.99,
       "priceLabel": "$7.99",
-      "rating": 4.5576925,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 28,
-      "id": "com.samruston.buzzkill",
-      "name": "BuzzKill Notification Manager",
-      "artist": "Sam Ruston",
-      "icon": "https://play-lh.googleusercontent.com/FSeYKZOma-z6B62Lld3ZUqs4OfCHwrgee7GNJblb_oHtm2XKzMSNGrAfBLSVnHvt6SDqq_pABuyaR9yPOHi7JIw",
-      "url": "https://play.google.com/store/apps/details?id=com.samruston.buzzkill",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.4561405,
+      "rating": 4.5288463,
       "ratingText": "4.5"
     },
     {
-      "rank": 29,
-      "id": "com.watchfacestudio.md326",
-      "name": "MD326 3D Modern Watch Face",
-      "artist": "Matteo Dini MD ® Watch Faces",
-      "icon": "https://play-lh.googleusercontent.com/KVNMG-XGM2Rmm7bRmVjzIBXwYvqt1dy88FVDVA5rLpL1Xdh4enpmglmzRnMPbR45eINXsE8Bpa543e5M5DJRRzA",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md326",
-      "price": 2.49,
-      "priceLabel": "$2.49",
-      "rating": 4.71,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 30,
-      "id": "com.balsoy.fatih.compass",
-      "name": "Compass",
-      "artist": "Fatih Balsoy",
-      "icon": "https://play-lh.googleusercontent.com/eLzeBdJo507PpUwWTEo_A1a3vy79QvdqWyhI5tMSgb7eIWxl87ig64uihqotlo_ILXTmjbcbDY_iCaUzG3bs",
-      "url": "https://play.google.com/store/apps/details?id=com.balsoy.fatih.compass",
-      "price": 0.29,
-      "priceLabel": "$0.29",
-      "rating": 4.81,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 31,
-      "id": "com.SpottedGhosts.SpiritTalker",
-      "name": "Spirit Talker ®",
-      "artist": "Spotted: Ghosts",
-      "icon": "https://play-lh.googleusercontent.com/Ewwr_UPIXaXNY2T2VYnZd_Qo8c-yDR1jbcayoKY00p6wUrMU4yO_yU6GXBbeq5jjgoDJPHZPf6zmBZyunsq2wVM",
-      "url": "https://play.google.com/store/apps/details?id=com.SpottedGhosts.SpiritTalker",
-      "price": 5.49,
-      "priceLabel": "$5.49",
-      "rating": 4.3248587,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 32,
-      "id": "com.watchfacestudio.md307digital",
-      "name": "MD307 Digital watch face",
-      "artist": "Matteo Dini MD ® Watch Faces",
-      "icon": "https://play-lh.googleusercontent.com/cG7Tif3zDSzmLFcxMMaXkZ5BfcZSA9I7v17p3oo3LTmLMVnPdGPHCP-bnr3BTZ1IbOgBvIXpR5OghM2xPOxU",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md307digital",
-      "price": 2.49,
-      "priceLabel": "$2.49",
-      "rating": 4.4209404,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 33,
+      "rank": 26,
       "id": "com.ekwatchfaces.paperoftime",
       "name": "Paper of Time - Watch Face",
       "artist": "EK Watch Faces ™",
@@ -408,19 +324,7 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 34,
-      "id": "de.twokit.video.tv.cast.browser.lg.pro",
-      "name": "TV Cast Pro for LG webOS",
-      "artist": "2kit consulting",
-      "icon": "https://play-lh.googleusercontent.com/JJO4VaJKp9aBCAnaxo46VpDdAGFhO_nX_xze3vVlUpYyfTPnqM1BZOoIsEJ8NrJIRkyGKAEzEl02aG-VcP1pITM",
-      "url": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.lg.pro",
-      "price": 6.99,
-      "priceLabel": "$6.99",
-      "rating": 4.3591547,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 35,
+      "rank": 27,
       "id": "com.appslab.nothing.widgetspro",
       "name": "NewThing Widgets Pro",
       "artist": "AppsLab Co.",
@@ -428,8 +332,104 @@
       "url": "https://play.google.com/store/apps/details?id=com.appslab.nothing.widgetspro",
       "price": 0.58,
       "priceLabel": "$0.58",
-      "rating": 4.4411764,
+      "rating": 4.43,
       "ratingText": "4.4"
+    },
+    {
+      "rank": 28,
+      "id": "com.watchfacestudio.murtun_ws04",
+      "name": "Rolex The Watch Face",
+      "artist": "CyberLeek",
+      "icon": "https://play-lh.googleusercontent.com/m6UhmGpJdncKuiP3cI7IxZaFxNa5_P-QkggIMvARr_e_874S4KR2PN699ONLF0PHTeJhHlNK4aT91Cgy_zLTuA",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.murtun_ws04",
+      "price": 1.19,
+      "priceLabel": "$1.19",
+      "rating": 4.1666665,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 29,
+      "id": "com.watchfacestudio.md307digital",
+      "name": "MD307 Digital watch face",
+      "artist": "Matteo Dini MD ® Watch Faces",
+      "icon": "https://play-lh.googleusercontent.com/cG7Tif3zDSzmLFcxMMaXkZ5BfcZSA9I7v17p3oo3LTmLMVnPdGPHCP-bnr3BTZ1IbOgBvIXpR5OghM2xPOxU",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md307digital",
+      "price": 2.49,
+      "priceLabel": "$2.49",
+      "rating": 4.4209404,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 30,
+      "id": "com.grill.xbxplay",
+      "name": "XBXPlay: Remote Play",
+      "artist": "GF Frame Technologies (Streaming Dev)",
+      "icon": "https://play-lh.googleusercontent.com/NsfOtuoDiZzwo0qZ04whRBCMENMlHDhqHiXmi80UX4Qw__IQTiUMNRhj9vFWDzdNn5bvtgY16HjnE78MNyxu",
+      "url": "https://play.google.com/store/apps/details?id=com.grill.xbxplay",
+      "price": 6.99,
+      "priceLabel": "$6.99",
+      "rating": 4.712963,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 31,
+      "id": "com.samruston.buzzkill",
+      "name": "BuzzKill Notification Manager",
+      "artist": "Sam Ruston",
+      "icon": "https://play-lh.googleusercontent.com/FSeYKZOma-z6B62Lld3ZUqs4OfCHwrgee7GNJblb_oHtm2XKzMSNGrAfBLSVnHvt6SDqq_pABuyaR9yPOHi7JIw",
+      "url": "https://play.google.com/store/apps/details?id=com.samruston.buzzkill",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 4.4561405,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 32,
+      "id": "com.watchfacestudio.md326",
+      "name": "MD326 3D Modern Watch Face",
+      "artist": "Matteo Dini MD ® Watch Faces",
+      "icon": "https://play-lh.googleusercontent.com/KVNMG-XGM2Rmm7bRmVjzIBXwYvqt1dy88FVDVA5rLpL1Xdh4enpmglmzRnMPbR45eINXsE8Bpa543e5M5DJRRzA",
+      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.md326",
+      "price": 2.49,
+      "priceLabel": "$2.49",
+      "rating": 4.71,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 33,
+      "id": "de.twokit.video.tv.cast.browser.lg.pro",
+      "name": "TV Cast Pro for LG webOS",
+      "artist": "2kit consulting",
+      "icon": "https://play-lh.googleusercontent.com/JJO4VaJKp9aBCAnaxo46VpDdAGFhO_nX_xze3vVlUpYyfTPnqM1BZOoIsEJ8NrJIRkyGKAEzEl02aG-VcP1pITM",
+      "url": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.lg.pro",
+      "price": 6.99,
+      "priceLabel": "$6.99",
+      "rating": 4.352113,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 34,
+      "id": "com.balsoy.fatih.compass",
+      "name": "Compass",
+      "artist": "Fatih Balsoy",
+      "icon": "https://play-lh.googleusercontent.com/eLzeBdJo507PpUwWTEo_A1a3vy79QvdqWyhI5tMSgb7eIWxl87ig64uihqotlo_ILXTmjbcbDY_iCaUzG3bs",
+      "url": "https://play.google.com/store/apps/details?id=com.balsoy.fatih.compass",
+      "price": 0.29,
+      "priceLabel": "$0.29",
+      "rating": 4.81,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 35,
+      "id": "com.SpottedGhosts.SpiritTalker",
+      "name": "Spirit Talker ®",
+      "artist": "Spotted: Ghosts",
+      "icon": "https://play-lh.googleusercontent.com/Ewwr_UPIXaXNY2T2VYnZd_Qo8c-yDR1jbcayoKY00p6wUrMU4yO_yU6GXBbeq5jjgoDJPHZPf6zmBZyunsq2wVM",
+      "url": "https://play.google.com/store/apps/details?id=com.SpottedGhosts.SpiritTalker",
+      "price": 5.49,
+      "priceLabel": "$5.49",
+      "rating": 4.3248587,
+      "ratingText": "4.3"
     },
     {
       "rank": 36,
@@ -445,18 +445,6 @@
     },
     {
       "rank": 37,
-      "id": "in.sunilpaulmathew.ashell",
-      "name": "aShell - Your Local ADB Shell",
-      "artist": "sunilpaulmathew",
-      "icon": "https://play-lh.googleusercontent.com/4nle_hMCiut2-mqi4lYB-rvs7rrcNoS5s0QaDpKtflfr0o7NRgWLcRt6JPoz2cmWQ-yleyElkFfKQy9IXwjx0ls",
-      "url": "https://play.google.com/store/apps/details?id=in.sunilpaulmathew.ashell",
-      "price": 0.99,
-      "priceLabel": "$0.99",
-      "rating": 4.135135,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 38,
       "id": "com.watchfacestudio.s4ufrost",
       "name": "S4U Frost - classic watch face",
       "artist": "styles4you",
@@ -468,19 +456,7 @@
       "ratingText": "4.4"
     },
     {
-      "rank": 39,
-      "id": "de.twokit.video.tv.cast.browser.samsung.pro",
-      "name": "TV Cast Pro for Samsung TV",
-      "artist": "2kit consulting",
-      "icon": "https://play-lh.googleusercontent.com/YcAMEh0hBSTxVVsA0ZQSmtleqSA9rrEYPbdXZbJ-MMYrvlsBbdg3HOSIBOHcfx2b7R86eZa-GPpKXGIZR0No",
-      "url": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.samsung.pro",
-      "price": 6.99,
-      "priceLabel": "$6.99",
-      "rating": 4.11,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 40,
+      "rank": 38,
       "id": "com.nerdykidapps21.carequalizermc",
       "name": "MCEqual Equalizer",
       "artist": "corelogiclabs",
@@ -492,7 +468,19 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 41,
+      "rank": 39,
+      "id": "de.twokit.video.tv.cast.browser.samsung.pro",
+      "name": "TV Cast Pro for Samsung TV",
+      "artist": "2kit consulting",
+      "icon": "https://play-lh.googleusercontent.com/YcAMEh0hBSTxVVsA0ZQSmtleqSA9rrEYPbdXZbJ-MMYrvlsBbdg3HOSIBOHcfx2b7R86eZa-GPpKXGIZR0No",
+      "url": "https://play.google.com/store/apps/details?id=de.twokit.video.tv.cast.browser.samsung.pro",
+      "price": 6.99,
+      "priceLabel": "$6.99",
+      "rating": 4.118812,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 40,
       "id": "com.appslab.materialyou.widgetspro",
       "name": "Material You Widgets",
       "artist": "AppsLab Co.",
@@ -504,7 +492,7 @@
       "ratingText": "4.6"
     },
     {
-      "rank": 42,
+      "rank": 41,
       "id": "de.twokit.screen.mirroring.app.pro",
       "name": "Screen Mirroring Pro App",
       "artist": "2kit consulting",
@@ -514,6 +502,18 @@
       "priceLabel": "$4.99",
       "rating": 3.9745224,
       "ratingText": "4.0"
+    },
+    {
+      "rank": 42,
+      "id": "net.esword.esword",
+      "name": "e-Sword: Bible Study to Go",
+      "artist": "Joshua Meyers",
+      "icon": "https://play-lh.googleusercontent.com/R4_k836Q-fAn-UuIJnABgWfvI8ozrCDDhv2HKAPLqdxcK5L_JnbCIpe8okvKXo5TZrgKUiR3BtdexTBx5GwGnrQ",
+      "url": "https://play.google.com/store/apps/details?id=net.esword.esword",
+      "price": 2.99,
+      "priceLabel": "$2.99",
+      "rating": 4.647059,
+      "ratingText": "4.6"
     },
     {
       "rank": 43,
@@ -565,18 +565,6 @@
     },
     {
       "rank": 47,
-      "id": "net.esword.esword",
-      "name": "e-Sword: Bible Study to Go",
-      "artist": "Joshua Meyers",
-      "icon": "https://play-lh.googleusercontent.com/R4_k836Q-fAn-UuIJnABgWfvI8ozrCDDhv2HKAPLqdxcK5L_JnbCIpe8okvKXo5TZrgKUiR3BtdexTBx5GwGnrQ",
-      "url": "https://play.google.com/store/apps/details?id=net.esword.esword",
-      "price": 2.99,
-      "priceLabel": "$2.99",
-      "rating": 4.647059,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 48,
       "id": "com.basevelocity.radarscope",
       "name": "RadarScope",
       "artist": "Telvent DTN, LLC",
@@ -588,151 +576,7 @@
       "ratingText": "4.0"
     },
     {
-      "rank": 49,
-      "id": "com.WagotabiLimited.Wagotabi",
-      "name": "Wagotabi: Learn Japanese",
-      "artist": "Wagotabi Ltd",
-      "icon": "https://play-lh.googleusercontent.com/uttjZkzil14ViroH2JynRSApRna-OYDM69NIZ4krKKifMxyarrmfZx5OEisd_8Go7T21Fzgc2BZPqvMOSVzTc2k",
-      "url": "https://play.google.com/store/apps/details?id=com.WagotabiLimited.Wagotabi",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 4.92,
-      "ratingText": "4.9"
-    },
-    {
-      "rank": 50,
-      "id": "com.photopills.android.photopills",
-      "name": "PhotoPills",
-      "artist": "PhotoPills, SL",
-      "icon": "https://play-lh.googleusercontent.com/grScZ_0EPa4RhFBT4IStbAmeuFTINgzPjND8amLstiv4xNYKEyAQErIEvuFHTTdAIm2Kvpgas_LYHzomXbtp",
-      "url": "https://play.google.com/store/apps/details?id=com.photopills.android.photopills",
-      "price": 10.99,
-      "priceLabel": "$10.99",
-      "rating": 4.8039217,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 51,
-      "id": "virtualdesktop.android",
-      "name": "Virtual Desktop",
-      "artist": "Virtual Desktop, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/LKqTTIsdfj2Oc5hamQqt3zLUjwNGsgTokhqexP3YGBvfrI_DuCVHvXIENtldPu9cfX9ZQpFCYI3gi4qxAwlrM68",
-      "url": "https://play.google.com/store/apps/details?id=virtualdesktop.android",
-      "price": 24.99,
-      "priceLabel": "$24.99",
-      "rating": 4.4714284,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 52,
-      "id": "com.eatos.onedarkpro",
-      "name": "OnePro (Dark) - Icon Pack",
-      "artist": "Eatos",
-      "icon": "https://play-lh.googleusercontent.com/PHDW2otfldMDo_GKIhLILar8_BoQgYqFSUBWtApmOe2NCv7uRzdE60yRF9lwSR8hn2TdJptufgMbC43V-QC7",
-      "url": "https://play.google.com/store/apps/details?id=com.eatos.onedarkpro",
-      "price": 1.49,
-      "priceLabel": "$1.49",
-      "rating": 4.75,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 53,
-      "id": "com.steinberg.cubasis3",
-      "name": "Cubasis 3 - DAW & Music Studio",
-      "artist": "Steinberg Media Technologies GmbH",
-      "icon": "https://play-lh.googleusercontent.com/bcdAJkCAG3c9SVyGHmf5KZvompGDNkRZmqO-YjreDykMDPZ55XclXO0SZZAjP2HPhLesu9oK0_ZoX1Dw1e_8",
-      "url": "https://play.google.com/store/apps/details?id=com.steinberg.cubasis3",
-      "price": 14.99,
-      "priceLabel": "$14.99",
-      "rating": 4.24,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 54,
-      "id": "ch.threema.app",
-      "name": "Threema. The Secure Messenger",
-      "artist": "Threema AG",
-      "icon": "https://play-lh.googleusercontent.com/BnguYBaEZnKqHvwDHEoJKn-k7FFYSXHyFlzM7e7YwmkalTG5IWVzWQbHgmOciqfIyiHqaeu7cYZofLtt5UdpMk4",
-      "url": "https://play.google.com/store/apps/details?id=ch.threema.app",
-      "price": 7.49,
-      "priceLabel": "$7.49",
-      "rating": 3.88,
-      "ratingText": "3.9"
-    },
-    {
-      "rank": 55,
-      "id": "us.flexswag.flexutilitypremium",
-      "name": "Flex Utility Premium",
-      "artist": "JW Dev;",
-      "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
-      "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium",
-      "price": 21.99,
-      "priceLabel": "$21.99",
-      "rating": 4.72549,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 56,
-      "id": "com.recreative.northpolechristmas",
-      "name": "Animated North Pole Christmas",
-      "artist": "RECREATIVE Watch Faces",
-      "icon": "https://play-lh.googleusercontent.com/cUBh8_zFZneRUp9TQJ-oDiehLa0775WwJVMQXO4wGA6lU1rVH9x4jQm0nW4QUa7D8tsIG4YzRspBQXwC1nSQ",
-      "url": "https://play.google.com/store/apps/details?id=com.recreative.northpolechristmas",
-      "price": 1.49,
-      "priceLabel": "$1.49",
-      "rating": 4.44,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 57,
-      "id": "com.alexvas.dvr.pro",
-      "name": "tinyCam Monitor PRO for IP Cam",
-      "artist": "Tiny Solutions LLC",
-      "icon": "https://play-lh.googleusercontent.com/lrTmAZS9OldYG4G1EbcRG22T7ST1-46fXC0aCKuiaH-dKZkUogViUTehqjVHIWUoI0R_OZaCMsS7u3rz4TxRRw",
-      "url": "https://play.google.com/store/apps/details?id=com.alexvas.dvr.pro",
-      "price": 4.99,
-      "priceLabel": "$4.99",
-      "rating": 3.9122202,
-      "ratingText": "3.9"
-    },
-    {
-      "rank": 58,
-      "id": "org.fortheloss.sticknodespro",
-      "name": "Stick Nodes Pro - Animator",
-      "artist": "ForTheLoss Games",
-      "icon": "https://play-lh.googleusercontent.com/696BTEmf1gsKLS9vMCRDzOnMdxFKUQtAO13b1k1aQMHCbxUOERjbtKcCynDWkbBY6855lkW-FJVNqbWd1CwrPaw",
-      "url": "https://play.google.com/store/apps/details?id=org.fortheloss.sticknodespro",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.870466,
-      "ratingText": "4.9"
-    },
-    {
-      "rank": 59,
-      "id": "net.liveatc.liveatc_app",
-      "name": "LiveATC for Android",
-      "artist": "LiveATC",
-      "icon": "https://play-lh.googleusercontent.com/YWqD_RLtyHtiH7tA114GMI3yex-d2uG4StvLP9UCNZQdOB9bB40mA1C_0a6-LV-5WIiU2xW1veAPIAIGI6pQ6g",
-      "url": "https://play.google.com/store/apps/details?id=net.liveatc.liveatc_app",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 3.54,
-      "ratingText": "3.5"
-    },
-    {
-      "rank": 60,
-      "id": "com.monashuniversity.fodmap",
-      "name": "Monash University FODMAP diet",
-      "artist": "Monash University Low FODMAP diet team",
-      "icon": "https://play-lh.googleusercontent.com/i9eBJSlsQqkAGbLuIyjdP1pD6ED9LGLlg-eMkK_dy3W-zR7XaQxJC6mFtkNQW6mxRJ9xQUPDcOt1WUTdO6xc",
-      "url": "https://play.google.com/store/apps/details?id=com.monashuniversity.fodmap",
-      "price": 9,
-      "priceLabel": "$9.00",
-      "rating": 4.2178216,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 61,
+      "rank": 48,
       "id": "org.hamstudy.mobile",
       "name": "HamStudy.org",
       "artist": "Signal Stuff",
@@ -744,7 +588,79 @@
       "ratingText": "5.0"
     },
     {
-      "rank": 62,
+      "rank": 49,
+      "id": "virtualdesktop.android",
+      "name": "Virtual Desktop",
+      "artist": "Virtual Desktop, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/LKqTTIsdfj2Oc5hamQqt3zLUjwNGsgTokhqexP3YGBvfrI_DuCVHvXIENtldPu9cfX9ZQpFCYI3gi4qxAwlrM68",
+      "url": "https://play.google.com/store/apps/details?id=virtualdesktop.android",
+      "price": 24.99,
+      "priceLabel": "$24.99",
+      "rating": 4.4714284,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 50,
+      "id": "ch.threema.app",
+      "name": "Threema. The Secure Messenger",
+      "artist": "Threema AG",
+      "icon": "https://play-lh.googleusercontent.com/BnguYBaEZnKqHvwDHEoJKn-k7FFYSXHyFlzM7e7YwmkalTG5IWVzWQbHgmOciqfIyiHqaeu7cYZofLtt5UdpMk4",
+      "url": "https://play.google.com/store/apps/details?id=ch.threema.app",
+      "price": 7.49,
+      "priceLabel": "$7.49",
+      "rating": 3.88,
+      "ratingText": "3.9"
+    },
+    {
+      "rank": 51,
+      "id": "us.flexswag.flexutilitypremium",
+      "name": "Flex Utility Premium",
+      "artist": "JW Dev;",
+      "icon": "https://play-lh.googleusercontent.com/QSiFVkAisdK_Qz2U4gReFvH6udawk_GBHBwqhU_AaBg-EFVPtf8KViKqKsnGPIElSxzb7-ZNPX8tMJNyM0qP",
+      "url": "https://play.google.com/store/apps/details?id=us.flexswag.flexutilitypremium",
+      "price": 21.99,
+      "priceLabel": "$21.99",
+      "rating": 4.72549,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 52,
+      "id": "in.sunilpaulmathew.ashell",
+      "name": "aShell - Your Local ADB Shell",
+      "artist": "sunilpaulmathew",
+      "icon": "https://play-lh.googleusercontent.com/4nle_hMCiut2-mqi4lYB-rvs7rrcNoS5s0QaDpKtflfr0o7NRgWLcRt6JPoz2cmWQ-yleyElkFfKQy9IXwjx0ls",
+      "url": "https://play.google.com/store/apps/details?id=in.sunilpaulmathew.ashell",
+      "price": 0.99,
+      "priceLabel": "$0.99",
+      "rating": 4.135135,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 53,
+      "id": "com.recreative.northpolechristmas",
+      "name": "Animated North Pole Christmas",
+      "artist": "RECREATIVE Watch Faces",
+      "icon": "https://play-lh.googleusercontent.com/cUBh8_zFZneRUp9TQJ-oDiehLa0775WwJVMQXO4wGA6lU1rVH9x4jQm0nW4QUa7D8tsIG4YzRspBQXwC1nSQ",
+      "url": "https://play.google.com/store/apps/details?id=com.recreative.northpolechristmas",
+      "price": 1.49,
+      "priceLabel": "$1.49",
+      "rating": 4.44,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 54,
+      "id": "com.alexvas.dvr.pro",
+      "name": "tinyCam Monitor PRO for IP Cam",
+      "artist": "Tiny Solutions LLC",
+      "icon": "https://play-lh.googleusercontent.com/lrTmAZS9OldYG4G1EbcRG22T7ST1-46fXC0aCKuiaH-dKZkUogViUTehqjVHIWUoI0R_OZaCMsS7u3rz4TxRRw",
+      "url": "https://play.google.com/store/apps/details?id=com.alexvas.dvr.pro",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 3.9122202,
+      "ratingText": "3.9"
+    },
+    {
+      "rank": 55,
       "id": "tech.ula.gimp",
       "name": "GIMP - Photo & Image Editor",
       "artist": "UserLAnd Technologies",
@@ -752,71 +668,59 @@
       "url": "https://play.google.com/store/apps/details?id=tech.ula.gimp",
       "price": 1.99,
       "priceLabel": "$1.99",
-      "rating": 3.09,
+      "rating": 3.12,
       "ratingText": "3.1"
     },
     {
-      "rank": 63,
-      "id": "dev.vodik7.tvquickactions",
-      "name": "tvQuickActions Pro",
-      "artist": "tvDev",
-      "icon": "https://play-lh.googleusercontent.com/L7HKgSuQZPQMSzTFhTJf7V7fNlfXy-mIWI-mUCShGyfSYrYgy1JCJ6ACJjJm2xDJqA7AV-IvH_GhEAUcgBNn1A",
-      "url": "https://play.google.com/store/apps/details?id=dev.vodik7.tvquickactions",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 4.27,
+      "rank": 56,
+      "id": "com.appslab.glass.widgets",
+      "name": "Glass Widgets",
+      "artist": "AppsLab Co.",
+      "icon": "https://play-lh.googleusercontent.com/f_ktwWDx_2bf16Lc74YLeTeJ21Ymej7uMHEQbNvSRj7DTDyS3_DMoIrAjQfhHxihwSm2m5yC1LyUR_RgfgcG",
+      "url": "https://play.google.com/store/apps/details?id=com.appslab.glass.widgets",
+      "price": 0.99,
+      "priceLabel": "$0.99",
+      "rating": 4.277228,
       "ratingText": "4.3"
     },
     {
-      "rank": 64,
-      "id": "cs14.pixelperfect.iconpack.novadark",
-      "name": "Nova Dark Icon Pack",
-      "artist": "One4Studio",
-      "icon": "https://play-lh.googleusercontent.com/dxZRO6JG64PmV3JyM1V9KwFfGBadMCSuPbGOsuVAoFrhOnJufSJYfbtjOHF7HUI66EiMA2b96AwmK2c4q1GLEiY",
-      "url": "https://play.google.com/store/apps/details?id=cs14.pixelperfect.iconpack.novadark",
-      "price": 0.19,
-      "priceLabel": "$0.19",
-      "rating": 4.66,
-      "ratingText": "4.7"
+      "rank": 57,
+      "id": "com.luma_touch.lumafusion",
+      "name": "LumaFusion: Pro Video Editing",
+      "artist": "LumaTouch",
+      "icon": "https://play-lh.googleusercontent.com/kAZrIaEEeoeryVj5Kdx1u8VO6siP9URqdh7FlqgvdSANz2QWTJRPNgCtcc3OuuK3wgxDCNDy5XdbNBjEadkQ",
+      "url": "https://play.google.com/store/apps/details?id=com.luma_touch.lumafusion",
+      "price": 19.99,
+      "priceLabel": "$19.99",
+      "rating": 4.34,
+      "ratingText": "4.3"
     },
     {
-      "rank": 65,
-      "id": "com.jndapp.oneui.widgets.pack",
-      "name": "OneX Widgets",
-      "artist": "JustNewDesigns",
-      "icon": "https://play-lh.googleusercontent.com/c5Hq-zmJjV8O58OEgES-kuc5VRkDKvyBW_q6NHH_GiBtOiSpGi88joFBYvAG_nL0flpNMOsyRvxbl-riB-jKLPI",
-      "url": "https://play.google.com/store/apps/details?id=com.jndapp.oneui.widgets.pack",
-      "price": 1.09,
-      "priceLabel": "$1.09",
-      "rating": 4.617647,
-      "ratingText": "4.6"
+      "rank": 58,
+      "id": "net.liveatc.liveatc_app",
+      "name": "LiveATC for Android",
+      "artist": "LiveATC",
+      "icon": "https://play-lh.googleusercontent.com/YWqD_RLtyHtiH7tA114GMI3yex-d2uG4StvLP9UCNZQdOB9bB40mA1C_0a6-LV-5WIiU2xW1veAPIAIGI6pQ6g",
+      "url": "https://play.google.com/store/apps/details?id=net.liveatc.liveatc_app",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 3.54,
+      "ratingText": "3.5"
     },
     {
-      "rank": 66,
-      "id": "com.andrerinas.headunitrevived",
-      "name": "Open Headunit",
-      "artist": "André Rinas",
-      "icon": "https://play-lh.googleusercontent.com/ydnR2dfy0lsUoLnH11TjO5noH8-GmQ9vpBaj8dCrrjJV9pdpMPzlBbyR2soO5g80OOfiSa6SjLD1b0HcbyE3ig",
-      "url": "https://play.google.com/store/apps/details?id=com.andrerinas.headunitrevived",
-      "price": 3.99,
-      "priceLabel": "$3.99",
-      "rating": 3.6470587,
-      "ratingText": "3.6"
+      "rank": 59,
+      "id": "com.monashuniversity.fodmap",
+      "name": "Monash University FODMAP diet",
+      "artist": "Monash University Low FODMAP diet team",
+      "icon": "https://play-lh.googleusercontent.com/i9eBJSlsQqkAGbLuIyjdP1pD6ED9LGLlg-eMkK_dy3W-zR7XaQxJC6mFtkNQW6mxRJ9xQUPDcOt1WUTdO6xc",
+      "url": "https://play.google.com/store/apps/details?id=com.monashuniversity.fodmap",
+      "price": 9,
+      "priceLabel": "$9.00",
+      "rating": 4.2178216,
+      "ratingText": "4.2"
     },
     {
-      "rank": 67,
-      "id": "one4studio.iconpack.lena",
-      "name": "Lena Icon Pack Shapeless Icons",
-      "artist": "One4Studio",
-      "icon": "https://play-lh.googleusercontent.com/rprPw70_9D0mqMXfCPqlbaSqKXq_h95-1tapKyX2EER3QOFiw221HuwubbS8ZkJiK2qQ4IJrdLp8IOTgRF7Q4sw",
-      "url": "https://play.google.com/store/apps/details?id=one4studio.iconpack.lena",
-      "price": 0.19,
-      "priceLabel": "$0.19",
-      "rating": 4.7216496,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 68,
+      "rank": 60,
       "id": "a.A.A.A",
       "name": "Elite Analog Hybrid Watch Face",
       "artist": "Inspire Watch",
@@ -828,16 +732,112 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 69,
-      "id": "com.luma_touch.lumafusion",
-      "name": "LumaFusion: Pro Video Editing",
-      "artist": "LumaTouch",
-      "icon": "https://play-lh.googleusercontent.com/kAZrIaEEeoeryVj5Kdx1u8VO6siP9URqdh7FlqgvdSANz2QWTJRPNgCtcc3OuuK3wgxDCNDy5XdbNBjEadkQ",
-      "url": "https://play.google.com/store/apps/details?id=com.luma_touch.lumafusion",
-      "price": 19.99,
-      "priceLabel": "$19.99",
-      "rating": 4.34,
+      "rank": 61,
+      "id": "dev.vodik7.tvquickactions",
+      "name": "tvQuickActions Pro",
+      "artist": "tvDev",
+      "icon": "https://play-lh.googleusercontent.com/L7HKgSuQZPQMSzTFhTJf7V7fNlfXy-mIWI-mUCShGyfSYrYgy1JCJ6ACJjJm2xDJqA7AV-IvH_GhEAUcgBNn1A",
+      "url": "https://play.google.com/store/apps/details?id=dev.vodik7.tvquickactions",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 4.27,
       "ratingText": "4.3"
+    },
+    {
+      "rank": 62,
+      "id": "cs14.pixelperfect.iconpack.novadark",
+      "name": "Nova Dark Icon Pack",
+      "artist": "One4Studio",
+      "icon": "https://play-lh.googleusercontent.com/dxZRO6JG64PmV3JyM1V9KwFfGBadMCSuPbGOsuVAoFrhOnJufSJYfbtjOHF7HUI66EiMA2b96AwmK2c4q1GLEiY",
+      "url": "https://play.google.com/store/apps/details?id=cs14.pixelperfect.iconpack.novadark",
+      "price": 0.19,
+      "priceLabel": "$0.19",
+      "rating": 4.66,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 63,
+      "id": "org.fortheloss.sticknodespro",
+      "name": "Stick Nodes Pro - Animator",
+      "artist": "ForTheLoss Games",
+      "icon": "https://play-lh.googleusercontent.com/696BTEmf1gsKLS9vMCRDzOnMdxFKUQtAO13b1k1aQMHCbxUOERjbtKcCynDWkbBY6855lkW-FJVNqbWd1CwrPaw",
+      "url": "https://play.google.com/store/apps/details?id=org.fortheloss.sticknodespro",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 4.870466,
+      "ratingText": "4.9"
+    },
+    {
+      "rank": 64,
+      "id": "com.jndapp.oneui.widgets.pack",
+      "name": "OneX Widgets",
+      "artist": "JustNewDesigns",
+      "icon": "https://play-lh.googleusercontent.com/c5Hq-zmJjV8O58OEgES-kuc5VRkDKvyBW_q6NHH_GiBtOiSpGi88joFBYvAG_nL0flpNMOsyRvxbl-riB-jKLPI",
+      "url": "https://play.google.com/store/apps/details?id=com.jndapp.oneui.widgets.pack",
+      "price": 1.09,
+      "priceLabel": "$1.09",
+      "rating": 4.617647,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 65,
+      "id": "com.andrerinas.headunitrevived",
+      "name": "Open Headunit",
+      "artist": "André Rinas",
+      "icon": "https://play-lh.googleusercontent.com/ydnR2dfy0lsUoLnH11TjO5noH8-GmQ9vpBaj8dCrrjJV9pdpMPzlBbyR2soO5g80OOfiSa6SjLD1b0HcbyE3ig",
+      "url": "https://play.google.com/store/apps/details?id=com.andrerinas.headunitrevived",
+      "price": 3.99,
+      "priceLabel": "$3.99",
+      "rating": 3.6470587,
+      "ratingText": "3.6"
+    },
+    {
+      "rank": 66,
+      "id": "one4studio.iconpack.lena",
+      "name": "Lena Icon Pack Shapeless Icons",
+      "artist": "One4Studio",
+      "icon": "https://play-lh.googleusercontent.com/rprPw70_9D0mqMXfCPqlbaSqKXq_h95-1tapKyX2EER3QOFiw221HuwubbS8ZkJiK2qQ4IJrdLp8IOTgRF7Q4sw",
+      "url": "https://play.google.com/store/apps/details?id=one4studio.iconpack.lena",
+      "price": 0.19,
+      "priceLabel": "$0.19",
+      "rating": 4.7216496,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 67,
+      "id": "com.eatos.onedarkpro",
+      "name": "OnePro (Dark) - Icon Pack",
+      "artist": "Eatos",
+      "icon": "https://play-lh.googleusercontent.com/PHDW2otfldMDo_GKIhLILar8_BoQgYqFSUBWtApmOe2NCv7uRzdE60yRF9lwSR8hn2TdJptufgMbC43V-QC7",
+      "url": "https://play.google.com/store/apps/details?id=com.eatos.onedarkpro",
+      "price": 1.49,
+      "priceLabel": "$1.49",
+      "rating": 4.75,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 68,
+      "id": "com.WagotabiLimited.Wagotabi",
+      "name": "Wagotabi: Learn Japanese",
+      "artist": "Wagotabi Ltd",
+      "icon": "https://play-lh.googleusercontent.com/uttjZkzil14ViroH2JynRSApRna-OYDM69NIZ4krKKifMxyarrmfZx5OEisd_8Go7T21Fzgc2BZPqvMOSVzTc2k",
+      "url": "https://play.google.com/store/apps/details?id=com.WagotabiLimited.Wagotabi",
+      "price": 4.99,
+      "priceLabel": "$4.99",
+      "rating": 4.9206347,
+      "ratingText": "4.9"
+    },
+    {
+      "rank": 69,
+      "id": "com.steinberg.cubasis3",
+      "name": "Cubasis 3 - DAW & Music Studio",
+      "artist": "Steinberg Media Technologies GmbH",
+      "icon": "https://play-lh.googleusercontent.com/bcdAJkCAG3c9SVyGHmf5KZvompGDNkRZmqO-YjreDykMDPZ55XclXO0SZZAjP2HPhLesu9oK0_ZoX1Dw1e_8",
+      "url": "https://play.google.com/store/apps/details?id=com.steinberg.cubasis3",
+      "price": 14.99,
+      "priceLabel": "$14.99",
+      "rating": 4.24,
+      "ratingText": "4.2"
     },
     {
       "rank": 70,
@@ -853,15 +853,15 @@
     },
     {
       "rank": 71,
-      "id": "com.watchfacestudio.voron_grinch",
-      "name": "GRINCH Christmas Watch Face",
-      "artist": "Voron Watch Design",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha5LDACCQw3ZFYKx28xjSWYDdJVSYyEM426UxXfhDRGz4EhOi6gxvlhQAdVaVulIv9KU9KBzOMCW5szqiTZNlJBinotGbU",
-      "url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.voron_grinch",
-      "price": 1.29,
-      "priceLabel": "$1.29",
-      "rating": 3.3283582,
-      "ratingText": "3.3"
+      "id": "com.photopills.android.photopills",
+      "name": "PhotoPills",
+      "artist": "PhotoPills, SL",
+      "icon": "https://play-lh.googleusercontent.com/grScZ_0EPa4RhFBT4IStbAmeuFTINgzPjND8amLstiv4xNYKEyAQErIEvuFHTTdAIm2Kvpgas_LYHzomXbtp",
+      "url": "https://play.google.com/store/apps/details?id=com.photopills.android.photopills",
+      "price": 10.99,
+      "priceLabel": "$10.99",
+      "rating": 4.8039217,
+      "ratingText": "4.8"
     },
     {
       "rank": 72,
@@ -877,15 +877,15 @@
     },
     {
       "rank": 73,
-      "id": "com.appslab.glass.widgets",
-      "name": "Glass Widgets",
-      "artist": "AppsLab Co.",
-      "icon": "https://play-lh.googleusercontent.com/f_ktwWDx_2bf16Lc74YLeTeJ21Ymej7uMHEQbNvSRj7DTDyS3_DMoIrAjQfhHxihwSm2m5yC1LyUR_RgfgcG",
-      "url": "https://play.google.com/store/apps/details?id=com.appslab.glass.widgets",
-      "price": 0.99,
-      "priceLabel": "$0.99",
-      "rating": 4.277228,
-      "ratingText": "4.3"
+      "id": "com.jndapp.nothing.widgets.pack",
+      "name": "Everything Widgets",
+      "artist": "JustNewDesigns",
+      "icon": "https://play-lh.googleusercontent.com/FHWMaZZDktGCK6ylBfiY3yBPEZUyla9AMlN-pHgRg09gomfoP0uVwsTxbmKIAs31JcK9MJsWJNKvAm43wp0xwnk",
+      "url": "https://play.google.com/store/apps/details?id=com.jndapp.nothing.widgets.pack",
+      "price": 1.09,
+      "priceLabel": "$1.09",
+      "rating": 4.52,
+      "ratingText": "4.5"
     },
     {
       "rank": 74,
@@ -925,18 +925,6 @@
     },
     {
       "rank": 77,
-      "id": "com.layla",
-      "name": "Layla",
-      "artist": "Layla Network.AI",
-      "icon": "https://play-lh.googleusercontent.com/q0WFyn5U_IR_UqMgiHyaDHUGrP61GG94bNELm5aoEN-940C59ZAj-5qRHYBLQYcOD9lSSCaj8RpovibrxfkY2w",
-      "url": "https://play.google.com/store/apps/details?id=com.layla",
-      "price": 19.99,
-      "priceLabel": "$19.99",
-      "rating": 3.8316832,
-      "ratingText": "3.8"
-    },
-    {
-      "rank": 78,
       "id": "com.fmapp.findmyapp",
       "name": "Find my app",
       "artist": "Gannon Developments Software",
@@ -948,7 +936,7 @@
       "ratingText": "2.1"
     },
     {
-      "rank": 79,
+      "rank": 78,
       "id": "com.extreamsd.usbaudioplayerpro",
       "name": "USB Audio Player PRO",
       "artist": "eXtream Software Development",
@@ -960,7 +948,7 @@
       "ratingText": "4.0"
     },
     {
-      "rank": 80,
+      "rank": 79,
       "id": "com.kerry.a3dmodelingcadcamstudio",
       "name": "CAD Studio : 3D CAD Modeling",
       "artist": "kerry",
@@ -972,7 +960,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 81,
+      "rank": 80,
       "id": "org.aprsdroid.app",
       "name": "APRSdroid - APRS Client",
       "artist": "Georg Lukas",
@@ -984,7 +972,7 @@
       "ratingText": "3.8"
     },
     {
-      "rank": 82,
+      "rank": 81,
       "id": "com.progdigy.cdisplay",
       "name": "CDisplayEx Comic Reader",
       "artist": "Progdigy Software",
@@ -996,19 +984,7 @@
       "ratingText": "4.8"
     },
     {
-      "rank": 83,
-      "id": "com.jndapp.nothing.widgets.pack",
-      "name": "Everything Widgets",
-      "artist": "JustNewDesigns",
-      "icon": "https://play-lh.googleusercontent.com/FHWMaZZDktGCK6ylBfiY3yBPEZUyla9AMlN-pHgRg09gomfoP0uVwsTxbmKIAs31JcK9MJsWJNKvAm43wp0xwnk",
-      "url": "https://play.google.com/store/apps/details?id=com.jndapp.nothing.widgets.pack",
-      "price": 1.09,
-      "priceLabel": "$1.09",
-      "rating": 4.52,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 84,
+      "rank": 82,
       "id": "com.mvas.stb.emu.pro",
       "name": "StbEmu (Pro)",
       "artist": "M Vasilchuk",
@@ -1020,7 +996,7 @@
       "ratingText": "3.3"
     },
     {
-      "rank": 85,
+      "rank": 83,
       "id": "com.blueprint.pocket",
       "name": "Blueprint 4-Track",
       "artist": "Max Helgemo",
@@ -1032,7 +1008,19 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 86,
+      "rank": 84,
+      "id": "com.projectfluffy.icons",
+      "name": "Fluffy Icons - Soft Icon Pack",
+      "artist": "Project Fluffy",
+      "icon": "https://play-lh.googleusercontent.com/P6FHIW43ZllA9PrC4n9pq9fKbL7PNjbyfaaNlJLS-E-RqoNXmpn0saI5xY-_oRZW3pyaQtQcoeEImqjGKlN2ig",
+      "url": "https://play.google.com/store/apps/details?id=com.projectfluffy.icons",
+      "price": 1.99,
+      "priceLabel": "$1.99",
+      "rating": 4.486842,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 85,
       "id": "com.extreamsd.aemobile",
       "name": "Audio Evolution Mobile Studio",
       "artist": "eXtream Software Development",
@@ -1044,7 +1032,7 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 87,
+      "rank": 86,
       "id": "com.riteshsahu.SMSBackupRestorePro",
       "name": "SMS Backup & Restore Pro",
       "artist": "SyncTech Pty Ltd",
@@ -1056,7 +1044,7 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 88,
+      "rank": 87,
       "id": "at.bitfire.davdroid",
       "name": "DAVx⁵ – CalDAV CardDAV WebDAV",
       "artist": "bitfire web engineering",
@@ -1068,19 +1056,7 @@
       "ratingText": "4.3"
     },
     {
-      "rank": 89,
-      "id": "com.flatearthsun",
-      "name": "Flat Earth Sun & Moon Clock",
-      "artist": "Blue Water Bay",
-      "icon": "https://play-lh.googleusercontent.com/lxFJ1SqGMmpODu5pLxmDs_M4Tp7VW5I7owQrxrDzIkKKx4O0Sg-GbntsSqVF4uNNTyGu8Nl-zNctqpd1hvim",
-      "url": "https://play.google.com/store/apps/details?id=com.flatearthsun",
-      "price": 5.99,
-      "priceLabel": "$5.99",
-      "rating": 4.488294,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 90,
+      "rank": 88,
       "id": "com.cateater.stopmotionstudiopro",
       "name": "Stop Motion Studio Pro",
       "artist": "Cateater",
@@ -1090,6 +1066,30 @@
       "priceLabel": "$5.99",
       "rating": 4.5466666,
       "ratingText": "4.5"
+    },
+    {
+      "rank": 89,
+      "id": "com.layla",
+      "name": "Layla",
+      "artist": "Layla Network.AI",
+      "icon": "https://play-lh.googleusercontent.com/q0WFyn5U_IR_UqMgiHyaDHUGrP61GG94bNELm5aoEN-940C59ZAj-5qRHYBLQYcOD9lSSCaj8RpovibrxfkY2w",
+      "url": "https://play.google.com/store/apps/details?id=com.layla",
+      "price": 19.99,
+      "priceLabel": "$19.99",
+      "rating": 3.8316832,
+      "ratingText": "3.8"
+    },
+    {
+      "rank": 90,
+      "id": "aaa.a.christmas_village_tree_lights_digital_watchface",
+      "name": "Animated Christmas Village",
+      "artist": "RECREATIVE Watch Faces",
+      "icon": "https://play-lh.googleusercontent.com/taLZC7b2s24a4qiNRbaAh7tiDoGZqod4xc11QUYxwRh6PiV3uLk5oJKG0QxHdXqRRVjQWxjpNSI4PDMOyr7O4w",
+      "url": "https://play.google.com/store/apps/details?id=aaa.a.christmas_village_tree_lights_digital_watchface",
+      "price": 1.89,
+      "priceLabel": "$1.89",
+      "rating": 0,
+      "ratingText": ""
     },
     {
       "rank": 91,
@@ -1105,18 +1105,6 @@
     },
     {
       "rank": 92,
-      "id": "com.utorrent.client.pro",
-      "name": "µTorrent® Pro - Torrent App",
-      "artist": "bittorrent.com",
-      "icon": "https://play-lh.googleusercontent.com/OQy_UK8b0K_Nu8Eva3zPzNud88UkDcE0JQBtceLzLJK5xw1sh86xnaFUT3M4OlrrSn3RanknAHiaJwEyVF8yjw",
-      "url": "https://play.google.com/store/apps/details?id=com.utorrent.client.pro",
-      "price": 2.99,
-      "priceLabel": "$2.99",
-      "rating": 4.742248,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 93,
       "id": "com.jndapp.line.x.iconpack",
       "name": "LineX Icon Pack",
       "artist": "JustNewDesigns",
@@ -1128,19 +1116,7 @@
       "ratingText": "4.4"
     },
     {
-      "rank": 94,
-      "id": "aaa.a.christmas_village_tree_lights_digital_watchface",
-      "name": "Animated Christmas Village",
-      "artist": "RECREATIVE Watch Faces",
-      "icon": "https://play-lh.googleusercontent.com/taLZC7b2s24a4qiNRbaAh7tiDoGZqod4xc11QUYxwRh6PiV3uLk5oJKG0QxHdXqRRVjQWxjpNSI4PDMOyr7O4w",
-      "url": "https://play.google.com/store/apps/details?id=aaa.a.christmas_village_tree_lights_digital_watchface",
-      "price": 1.89,
-      "priceLabel": "$1.89",
-      "rating": 0,
-      "ratingText": ""
-    },
-    {
-      "rank": 95,
+      "rank": 93,
       "id": "app.airmusic.pro",
       "name": "AirMusic Pro",
       "artist": "IsSend Communications",
@@ -1152,7 +1128,7 @@
       "ratingText": "4.2"
     },
     {
-      "rank": 96,
+      "rank": 94,
       "id": "com.digipom.easyvoicerecorder.pro",
       "name": "Easy Voice Recorder Pro",
       "artist": "Digipom",
@@ -1164,7 +1140,7 @@
       "ratingText": "4.7"
     },
     {
-      "rank": 97,
+      "rank": 95,
       "id": "com.riseupgames.proshot2",
       "name": "ProShot",
       "artist": "Rise Up Games",
@@ -1172,11 +1148,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.riseupgames.proshot2",
       "price": 9.99,
       "priceLabel": "$9.99",
-      "rating": 4.5,
+      "rating": 4.5026455,
       "ratingText": "4.5"
     },
     {
-      "rank": 98,
+      "rank": 96,
       "id": "com.fulldive.extension.fullroid.pro",
       "name": "Pro Emulator for Game Consoles",
       "artist": "Browser by Fulldive Co.",
@@ -1188,7 +1164,7 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 99,
+      "rank": 97,
       "id": "com.tmsoft.whitenoise.full",
       "name": "White Noise",
       "artist": "TMSOFT",
@@ -1200,7 +1176,7 @@
       "ratingText": "4.5"
     },
     {
-      "rank": 100,
+      "rank": 98,
       "id": "com.spaceman.verticonspro",
       "name": "Verticons Icon Pack",
       "artist": "SpaceMan",
@@ -1210,6 +1186,30 @@
       "priceLabel": "$1.79",
       "rating": 4.7821784,
       "ratingText": "4.8"
+    },
+    {
+      "rank": 99,
+      "id": "com.utorrent.client.pro",
+      "name": "µTorrent® Pro - Torrent App",
+      "artist": "bittorrent.com",
+      "icon": "https://play-lh.googleusercontent.com/OQy_UK8b0K_Nu8Eva3zPzNud88UkDcE0JQBtceLzLJK5xw1sh86xnaFUT3M4OlrrSn3RanknAHiaJwEyVF8yjw",
+      "url": "https://play.google.com/store/apps/details?id=com.utorrent.client.pro",
+      "price": 2.99,
+      "priceLabel": "$2.99",
+      "rating": 4.742248,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 100,
+      "id": "com.flatearthsun",
+      "name": "Flat Earth Sun & Moon Clock",
+      "artist": "Blue Water Bay",
+      "icon": "https://play-lh.googleusercontent.com/lxFJ1SqGMmpODu5pLxmDs_M4Tp7VW5I7owQrxrDzIkKKx4O0Sg-GbntsSqVF4uNNTyGu8Nl-zNctqpd1hvim",
+      "url": "https://play.google.com/store/apps/details?id=com.flatearthsun",
+      "price": 5.99,
+      "priceLabel": "$5.99",
+      "rating": 4.488294,
+      "ratingText": "4.5"
     }
   ]
 }
