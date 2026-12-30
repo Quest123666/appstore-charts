@@ -8,7 +8,7 @@
   "chart": "grossing",
   "chartLabel": "畅销榜",
   "count": 100,
-  "fetchedAt": "2026-12-29T21:43:56.662Z",
+  "fetchedAt": "2026-12-30T02:25:12.131Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,7 +20,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.duolingo",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7473345,
+      "rating": 4.747355,
       "ratingText": "4.7"
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.tinder",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.519628,
+      "rating": 4.5196543,
       "ratingText": "4.5"
     },
     {
@@ -44,7 +44,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6219015,
+      "rating": 4.622085,
       "ratingText": "4.6"
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.0128026,
+      "rating": 4.0128655,
       "ratingText": "4.0"
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.instagram.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.344231,
+      "rating": 4.344209,
       "ratingText": "4.3"
     },
     {
@@ -80,23 +80,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.linkedin.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.1513762,
+      "rating": 4.151368,
       "ratingText": "4.2"
     },
     {
       "rank": 7,
-      "id": "com.discord",
-      "name": "Discord - 聊天，游戏，消磨时光",
-      "artist": "Discord Inc.",
-      "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
-      "url": "https://play.google.com/store/apps/details?id=com.discord",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.407388,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 8,
       "id": "tv.twitch.android.app",
       "name": "Twitch：实况直播",
       "artist": "Twitch Interactive, Inc.",
@@ -104,8 +92,20 @@
       "url": "https://play.google.com/store/apps/details?id=tv.twitch.android.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.1300144,
+      "rating": 4.1300087,
       "ratingText": "4.1"
+    },
+    {
+      "rank": 8,
+      "id": "com.discord",
+      "name": "Discord - 聊天，游戏，消磨时光",
+      "artist": "Discord Inc.",
+      "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
+      "url": "https://play.google.com/store/apps/details?id=com.discord",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4073377,
+      "ratingText": "4.4"
     },
     {
       "rank": 9,
@@ -116,7 +116,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.snapchat.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.2326884,
+      "rating": 4.2327075,
       "ratingText": "4.2"
     },
     {
@@ -128,7 +128,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.canva.editor",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7065682,
+      "rating": 4.7065864,
       "ratingText": "4.7"
     },
     {
@@ -140,7 +140,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.bumble.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.1725698,
+      "rating": 4.1726227,
       "ratingText": "4.2"
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.audible.application",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.541769,
+      "rating": 4.5417023,
       "ratingText": "4.5"
     },
     {
@@ -164,23 +164,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.suno.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.749115,
+      "rating": 4.7492385,
       "ratingText": "4.7"
     },
     {
       "rank": 14,
-      "id": "com.storage.androidcleaner",
-      "name": "Cleanup：手机存储清理大师",
-      "artist": "Codeway Technologies",
-      "icon": "https://play-lh.googleusercontent.com/ch_hRY59cDYlQrI-Utveqytsnu3rsMbhWeZWnX8AFLj4nW-CqA0BGl8EFxkk4Lz8DzEorfag343uFRgVPWCQ",
-      "url": "https://play.google.com/store/apps/details?id=com.storage.androidcleaner",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.56687,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 15,
       "id": "com.twitter.android",
       "name": "X（前身为Twitter）",
       "artist": "X Corp.",
@@ -188,11 +176,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.twitter.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7839136,
+      "rating": 4.7840023,
       "ratingText": "4.8"
     },
     {
-      "rank": 16,
+      "rank": 15,
       "id": "com.nhn.android.webtoon",
       "name": "네이버 웹툰 - Naver Webtoon",
       "artist": "NAVER WEBTOON",
@@ -200,8 +188,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.nhn.android.webtoon",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4604974,
+      "rating": 4.460557,
       "ratingText": "4.5"
+    },
+    {
+      "rank": 16,
+      "id": "com.storage.androidcleaner",
+      "name": "Cleanup：手机存储清理大师",
+      "artist": "Codeway Technologies",
+      "icon": "https://play-lh.googleusercontent.com/ch_hRY59cDYlQrI-Utveqytsnu3rsMbhWeZWnX8AFLj4nW-CqA0BGl8EFxkk4Lz8DzEorfag343uFRgVPWCQ",
+      "url": "https://play.google.com/store/apps/details?id=com.storage.androidcleaner",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.56747,
+      "ratingText": "4.6"
     },
     {
       "rank": 17,
@@ -212,7 +212,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.nordvpn.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5456405,
+      "rating": 4.545693,
       "ratingText": "4.5"
     },
     {
@@ -224,7 +224,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.badoo.mobile",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.184424,
+      "rating": 4.184494,
       "ratingText": "4.2"
     },
     {
@@ -236,7 +236,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.fitbit.FitbitMobile",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.6608424,
+      "rating": 3.6612294,
       "ratingText": "3.7"
     },
     {
@@ -248,7 +248,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.whatsapp.w4b",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.511923,
+      "rating": 4.511957,
       "ratingText": "4.5"
     },
     {
@@ -260,7 +260,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.microsoft.office.outlook",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.564846,
+      "rating": 4.5647907,
       "ratingText": "4.6"
     },
     {
@@ -272,7 +272,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.hualai",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.440311,
+      "rating": 4.440353,
       "ratingText": "4.4"
     },
     {
@@ -284,7 +284,7 @@
       "url": "https://play.google.com/store/apps/details?id=cn.wps.moffice_eng",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5701365,
+      "rating": 4.570204,
       "ratingText": "4.6"
     },
     {
@@ -296,7 +296,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.Beauchamp.Messenger.external",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 2.3221176,
+      "rating": 2.3216732,
       "ratingText": "2.3"
     },
     {
@@ -308,7 +308,7 @@
       "url": "https://play.google.com/store/apps/details?id=live.shorttv.apps",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.54986,
+      "rating": 4.5499115,
       "ratingText": "4.5"
     },
     {
@@ -320,20 +320,20 @@
       "url": "https://play.google.com/store/apps/details?id=net.mbc.shahid",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.000353,
+      "rating": 4.0003176,
       "ratingText": "4.0"
     },
     {
       "rank": 27,
-      "id": "com.nhn.android.nbooks",
-      "name": "SERIES",
-      "artist": "NAVER WEBTOON",
-      "icon": "https://play-lh.googleusercontent.com/-KE54AzUv_OWj0A1k0b67YQPyuXSBIsnj2CqDrD-y5eYzPzLNkjpW_mMueU65Ghu-RVfEmI6c6IqTVeQgyj3Tdg",
-      "url": "https://play.google.com/store/apps/details?id=com.nhn.android.nbooks",
+      "id": "org.iggymedia.periodtracker",
+      "name": "大姨妈经期助手 Flo - 更懂女性的经期应用程序",
+      "artist": "Flo Health Inc.",
+      "icon": "https://play-lh.googleusercontent.com/OvzRuefx4NHjHu5YIcWsuIbmSL4Oam6-G7QsvWg4RBmkv4h5g76z98IJ-A1QFW5A0KdySfQ-gEkByDqSTU8DyXI",
+      "url": "https://play.google.com/store/apps/details?id=org.iggymedia.periodtracker",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.306639,
-      "ratingText": "4.3"
+      "rating": 4.8248105,
+      "ratingText": "4.8"
     },
     {
       "rank": 28,
@@ -344,23 +344,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.intsig.camscanner",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6621246,
+      "rating": 4.662087,
       "ratingText": "4.7"
     },
     {
       "rank": 29,
-      "id": "org.iggymedia.periodtracker",
-      "name": "大姨妈经期助手 Flo - 更懂女性的经期应用程序",
-      "artist": "Flo Health Inc.",
-      "icon": "https://play-lh.googleusercontent.com/OvzRuefx4NHjHu5YIcWsuIbmSL4Oam6-G7QsvWg4RBmkv4h5g76z98IJ-A1QFW5A0KdySfQ-gEkByDqSTU8DyXI",
-      "url": "https://play.google.com/store/apps/details?id=org.iggymedia.periodtracker",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.824779,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 30,
       "id": "com.vidangel.thechosen",
       "name": "Angel: Watch Movies & TV Shows",
       "artist": "Angel Studios, Inc.",
@@ -368,11 +356,47 @@
       "url": "https://play.google.com/store/apps/details?id=com.vidangel.thechosen",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.614871,
+      "rating": 4.614942,
       "ratingText": "4.6"
     },
     {
+      "rank": 30,
+      "id": "com.nhn.android.nbooks",
+      "name": "SERIES",
+      "artist": "NAVER WEBTOON",
+      "icon": "https://play-lh.googleusercontent.com/-KE54AzUv_OWj0A1k0b67YQPyuXSBIsnj2CqDrD-y5eYzPzLNkjpW_mMueU65Ghu-RVfEmI6c6IqTVeQgyj3Tdg",
+      "url": "https://play.google.com/store/apps/details?id=com.nhn.android.nbooks",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.306723,
+      "ratingText": "4.3"
+    },
+    {
       "rank": 31,
+      "id": "ai.perplexity.app.android",
+      "name": "Perplexity - Ask Anything",
+      "artist": "PerplexityAI",
+      "icon": "https://play-lh.googleusercontent.com/vg7sPhgWiPr0L2cK_NLLcCl0mrkEmNNv7C-aUkBdIUEa-9uSnCi5x4z_3Mw0vNYWKoSVWHfgri7THMOsOZKQuA",
+      "url": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5963287,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 32,
+      "id": "com.truecaller",
+      "name": "Truecaller：来电显示，防骚扰，通话历史",
+      "artist": "Truecaller",
+      "icon": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg",
+      "url": "https://play.google.com/store/apps/details?id=com.truecaller",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.498177,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 33,
       "id": "com.cricut.designspace",
       "name": "Cricut Design Space",
       "artist": "Cricut",
@@ -382,30 +406,6 @@
       "priceLabel": "免费",
       "rating": 3.799563,
       "ratingText": "3.8"
-    },
-    {
-      "rank": 32,
-      "id": "ai.perplexity.app.android",
-      "name": "Perplexity - Ask Anything",
-      "artist": "PerplexityAI",
-      "icon": "https://play-lh.googleusercontent.com/vg7sPhgWiPr0L2cK_NLLcCl0mrkEmNNv7C-aUkBdIUEa-9uSnCi5x4z_3Mw0vNYWKoSVWHfgri7THMOsOZKQuA",
-      "url": "https://play.google.com/store/apps/details?id=ai.perplexity.app.android",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.596277,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 33,
-      "id": "com.truecaller",
-      "name": "Truecaller：来电显示，防骚扰，通话历史",
-      "artist": "Truecaller",
-      "icon": "https://play-lh.googleusercontent.com/kVMxXC3fV4cyG56MZunYS2-HYaHh3eM3YTWoDbYaN5-G9xIU2k235hHVQmRrm79tzBSzt0cZ6GsBbzGzGbbMwg",
-      "url": "https://play.google.com/store/apps/details?id=com.truecaller",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.498292,
-      "ratingText": "4.5"
     },
     {
       "rank": 34,
@@ -421,18 +421,6 @@
     },
     {
       "rank": 35,
-      "id": "so.novelaplay",
-      "name": "NovelaPlay: Romance Drama & TV",
-      "artist": "Novela Studio Co., Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/iet4JVeWw0oYRWlSwJSqmQLK1ZFkqa693Tq2i5vzK_Gb7sMom8W7Kkdrckvg5E9zkBhNyUNzP2jo-nQwrZeLGA",
-      "url": "https://play.google.com/store/apps/details?id=so.novelaplay",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6477275,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 36,
       "id": "com.my.muse",
       "name": "My Muse: Stream AI Short Drama",
       "artist": "Zereli Limited",
@@ -440,71 +428,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.my.muse",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.510062,
+      "rating": 4.510185,
       "ratingText": "4.5"
     },
     {
-      "rank": 37,
-      "id": "com.xstudios.cleanx",
-      "name": "CleanX：清理手机空间",
-      "artist": "TapSuite",
-      "icon": "https://play-lh.googleusercontent.com/vFmbE4JajN90jKYwm1Pi1C4xinFDtRedl2Q7qmUEkReZrlXYEHt3DMANsz90XRmGy90vPoeAoUeHjVNksNI-",
-      "url": "https://play.google.com/store/apps/details?id=com.xstudios.cleanx",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5307007,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 38,
-      "id": "ch.protonvpn.android",
-      "name": "Proton VPN：快速、安全的 VPN",
-      "artist": "Proton AG",
-      "icon": "https://play-lh.googleusercontent.com/sNzvGfn-_S8SLmWYHxLjCn04oy53n1bzfkhxCV9Pp_qhEsQ8biu3D0XoAsUdwD-qfPvzMqZPcx-pjYIHSbp4wg",
-      "url": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.604041,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 39,
-      "id": "grit.storytel.app",
-      "name": "Storytel - 有声书与电子书",
-      "artist": "Storytel Sweden AB",
-      "icon": "https://play-lh.googleusercontent.com/dmtoP_DzDZoHM5KuiCstl6hf7__s3laylEf7PPL1x7TGLcrZ6whwfhLDec9vlRunzcKt3mrGUzJGDwbDPmllRw",
-      "url": "https://play.google.com/store/apps/details?id=grit.storytel.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5841107,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 40,
-      "id": "com.whatsapp",
-      "name": "WhatsApp Messenger",
-      "artist": "WhatsApp LLC",
-      "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
-      "url": "https://play.google.com/store/apps/details?id=com.whatsapp",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.496719,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 41,
-      "id": "com.codeway.aitutor",
-      "name": "Learna AI 家教：学习英语、法语和西班牙语",
-      "artist": "Codeway Technologies",
-      "icon": "https://play-lh.googleusercontent.com/XNk6uQwmWG9XJuLpYfPICi_blcfTIxkuWSEZDvr9PxbKRvym_oNMjaqf0mWYeOKT8GEcPZ1ijifQgP-lhcvh1hQ",
-      "url": "https://play.google.com/store/apps/details?id=com.codeway.aitutor",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.490368,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 42,
+      "rank": 36,
       "id": "com.yazio.android",
       "name": "Yazio (雅卓)：AI热量追踪工具",
       "artist": "Yazio",
@@ -512,47 +440,59 @@
       "url": "https://play.google.com/store/apps/details?id=com.yazio.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5435705,
+      "rating": 4.5436788,
       "ratingText": "4.5"
     },
     {
-      "rank": 43,
-      "id": "com.adobe.lrmobile",
-      "name": "Lightroom 照片与视频编辑器",
-      "artist": "Adobe",
-      "icon": "https://play-lh.googleusercontent.com/ALv_YzwUQTXc17qvu2oy7JTl8Qn-zm22M4FoZKVv2Ru541nDa2EltKPSlv_KyQGacLdpHLotR9Z98bamyEd9rKc",
-      "url": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+      "rank": 37,
+      "id": "so.novelaplay",
+      "name": "NovelaPlay: Romance Drama & TV",
+      "artist": "Novela Studio Co., Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/iet4JVeWw0oYRWlSwJSqmQLK1ZFkqa693Tq2i5vzK_Gb7sMom8W7Kkdrckvg5E9zkBhNyUNzP2jo-nQwrZeLGA",
+      "url": "https://play.google.com/store/apps/details?id=so.novelaplay",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.497897,
+      "rating": 4.648876,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 38,
+      "id": "com.xstudios.cleanx",
+      "name": "CleanX：清理手机空间",
+      "artist": "TapSuite",
+      "icon": "https://play-lh.googleusercontent.com/vFmbE4JajN90jKYwm1Pi1C4xinFDtRedl2Q7qmUEkReZrlXYEHt3DMANsz90XRmGy90vPoeAoUeHjVNksNI-",
+      "url": "https://play.google.com/store/apps/details?id=com.xstudios.cleanx",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.540177,
       "ratingText": "4.5"
     },
     {
-      "rank": 44,
-      "id": "com.ultimateguitar.tabs",
-      "name": "Ultimate Guitar: Chords & Tabs",
-      "artist": "Ultimate Guitar USA LLC",
-      "icon": "https://play-lh.googleusercontent.com/H-HOKybOnWDJaGleTjN7YTiPpp1uy-UrbR8pmMlVwbeE0QtmbKQWUcKjb6ufeIRsZbPVKcDlRC2ZfQso_VLY3Q",
-      "url": "https://play.google.com/store/apps/details?id=com.ultimateguitar.tabs",
+      "rank": 39,
+      "id": "ch.protonvpn.android",
+      "name": "Proton VPN：快速、安全的 VPN",
+      "artist": "Proton AG",
+      "icon": "https://play-lh.googleusercontent.com/sNzvGfn-_S8SLmWYHxLjCn04oy53n1bzfkhxCV9Pp_qhEsQ8biu3D0XoAsUdwD-qfPvzMqZPcx-pjYIHSbp4wg",
+      "url": "https://play.google.com/store/apps/details?id=ch.protonvpn.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.243267,
-      "ratingText": "4.2"
+      "rating": 4.6043205,
+      "ratingText": "4.6"
     },
     {
-      "rank": 45,
-      "id": "com.superlive.liveapp",
-      "name": "SuperLive- Live Stream & Chat",
-      "artist": "Superlive Tech",
-      "icon": "https://play-lh.googleusercontent.com/DsCVCVlfaa5etBV-tIty6enchb1NGCif0Q9RnY3koCm3mc86LVWnNh8JHX-3unrmVUDboUeB4R1yULbVM3nq",
-      "url": "https://play.google.com/store/apps/details?id=com.superlive.liveapp",
+      "rank": 40,
+      "id": "grit.storytel.app",
+      "name": "Storytel - 有声书与电子书",
+      "artist": "Storytel Sweden AB",
+      "icon": "https://play-lh.googleusercontent.com/dmtoP_DzDZoHM5KuiCstl6hf7__s3laylEf7PPL1x7TGLcrZ6whwfhLDec9vlRunzcKt3mrGUzJGDwbDPmllRw",
+      "url": "https://play.google.com/store/apps/details?id=grit.storytel.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.453851,
-      "ratingText": "4.5"
+      "rating": 4.584037,
+      "ratingText": "4.6"
     },
     {
-      "rank": 46,
+      "rank": 41,
       "id": "io.foodvisor.foodvisor",
       "name": "Foodvisor - 热量计算器",
       "artist": "Foodvisor",
@@ -560,8 +500,68 @@
       "url": "https://play.google.com/store/apps/details?id=io.foodvisor.foodvisor",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6998563,
+      "rating": 4.7001085,
       "ratingText": "4.7"
+    },
+    {
+      "rank": 42,
+      "id": "com.whatsapp",
+      "name": "WhatsApp Messenger",
+      "artist": "WhatsApp LLC",
+      "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
+      "url": "https://play.google.com/store/apps/details?id=com.whatsapp",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.496738,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 43,
+      "id": "com.codeway.aitutor",
+      "name": "Learna AI 家教：学习英语、法语和西班牙语",
+      "artist": "Codeway Technologies",
+      "icon": "https://play-lh.googleusercontent.com/XNk6uQwmWG9XJuLpYfPICi_blcfTIxkuWSEZDvr9PxbKRvym_oNMjaqf0mWYeOKT8GEcPZ1ijifQgP-lhcvh1hQ",
+      "url": "https://play.google.com/store/apps/details?id=com.codeway.aitutor",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4904165,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 44,
+      "id": "com.adobe.lrmobile",
+      "name": "Lightroom 照片与视频编辑器",
+      "artist": "Adobe",
+      "icon": "https://play-lh.googleusercontent.com/ALv_YzwUQTXc17qvu2oy7JTl8Qn-zm22M4FoZKVv2Ru541nDa2EltKPSlv_KyQGacLdpHLotR9Z98bamyEd9rKc",
+      "url": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4979143,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 45,
+      "id": "com.ultimateguitar.tabs",
+      "name": "Ultimate Guitar: Chords & Tabs",
+      "artist": "Ultimate Guitar USA LLC",
+      "icon": "https://play-lh.googleusercontent.com/H-HOKybOnWDJaGleTjN7YTiPpp1uy-UrbR8pmMlVwbeE0QtmbKQWUcKjb6ufeIRsZbPVKcDlRC2ZfQso_VLY3Q",
+      "url": "https://play.google.com/store/apps/details?id=com.ultimateguitar.tabs",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.2434635,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 46,
+      "id": "com.superlive.liveapp",
+      "name": "SuperLive- Live Stream & Chat",
+      "artist": "Superlive Tech",
+      "icon": "https://play-lh.googleusercontent.com/DsCVCVlfaa5etBV-tIty6enchb1NGCif0Q9RnY3koCm3mc86LVWnNh8JHX-3unrmVUDboUeB4R1yULbVM3nq",
+      "url": "https://play.google.com/store/apps/details?id=com.superlive.liveapp",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4537354,
+      "ratingText": "4.5"
     },
     {
       "rank": 47,
@@ -572,23 +572,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.tradingview.tradingviewapp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.50493,
+      "rating": 4.5044985,
       "ratingText": "4.5"
     },
     {
       "rank": 48,
-      "id": "com.hily.app",
-      "name": "海莉(Hily) - 喜欢，聊天，交友！",
-      "artist": "Hily Corp.",
-      "icon": "https://play-lh.googleusercontent.com/5gti-T3m7QvGLbncPRJ_YPSWvF6GXr-8pI_7Sy4HVCSrykydj7XlCteNE3XPNkkesas5ttRoCvykUcHC9rSL_Q",
-      "url": "https://play.google.com/store/apps/details?id=com.hily.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.4036646,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 49,
       "id": "com.pixverseai.pixverse",
       "name": "PixVerse: AI Video Generator",
       "artist": "PixVerse",
@@ -596,8 +584,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.pixverseai.pixverse",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.465948,
+      "rating": 4.4659324,
       "ratingText": "4.5"
+    },
+    {
+      "rank": 49,
+      "id": "com.hily.app",
+      "name": "海莉(Hily) - 喜欢，聊天，交友！",
+      "artist": "Hily Corp.",
+      "icon": "https://play-lh.googleusercontent.com/5gti-T3m7QvGLbncPRJ_YPSWvF6GXr-8pI_7Sy4HVCSrykydj7XlCteNE3XPNkkesas5ttRoCvykUcHC9rSL_Q",
+      "url": "https://play.google.com/store/apps/details?id=com.hily.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4045405,
+      "ratingText": "4.4"
     },
     {
       "rank": 50,
@@ -608,23 +608,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.affiny.ai.chat.character",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.62233,
+      "rating": 4.617661,
       "ratingText": "4.6"
     },
     {
       "rank": 51,
-      "id": "com.changdu.mobovideo",
-      "name": "MoboReels-全网热门短剧悬疑甜宠全集随心看追剧神器",
-      "artist": "MOBOREADER TECHNOLOGY USA CO LTD",
-      "icon": "https://play-lh.googleusercontent.com/ddOvSpN--bMJGQ7ZBPLneDDYR7AjSQNPXyYyvMW9rucIK2i-wYS3VKkJkAEEOWRH_ZLKnQb7PscTE_sKzy0H",
-      "url": "https://play.google.com/store/apps/details?id=com.changdu.mobovideo",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.505994,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 52,
       "id": "org.findmykids.app",
       "name": "Find my kids: 儿童 GPS 手表手机跟踪器",
       "artist": "LETEM LTD",
@@ -632,8 +620,20 @@
       "url": "https://play.google.com/store/apps/details?id=org.findmykids.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7122617,
+      "rating": 4.712328,
       "ratingText": "4.7"
+    },
+    {
+      "rank": 52,
+      "id": "com.changdu.mobovideo",
+      "name": "MoboReels-全网热门短剧悬疑甜宠全集随心看追剧神器",
+      "artist": "MOBOREADER TECHNOLOGY USA CO LTD",
+      "icon": "https://play-lh.googleusercontent.com/ddOvSpN--bMJGQ7ZBPLneDDYR7AjSQNPXyYyvMW9rucIK2i-wYS3VKkJkAEEOWRH_ZLKnQb7PscTE_sKzy0H",
+      "url": "https://play.google.com/store/apps/details?id=com.changdu.mobovideo",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5060797,
+      "ratingText": "4.5"
     },
     {
       "rank": 53,
@@ -644,23 +644,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.heartmuse.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4717765,
+      "rating": 4.4779115,
       "ratingText": "4.5"
     },
     {
       "rank": 54,
-      "id": "com.mt.mtxx.mtxx",
-      "name": "美图秀秀-人像精修工具",
-      "artist": "Meitu (China) Limited",
-      "icon": "https://play-lh.googleusercontent.com/pTGi7U5o9Q2uwhkMZO3PEsmYGCix9WVQN3QM-CQsdCU9L2bO2kYt0x1qEzA6-DAvKLbpHID0ed64vvwP-BWx4P4",
-      "url": "https://play.google.com/store/apps/details?id=com.mt.mtxx.mtxx",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.660164,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 55,
       "id": "us.zoom.videomeetings",
       "name": "Zoom Workplace",
       "artist": "zoom.com",
@@ -668,8 +656,20 @@
       "url": "https://play.google.com/store/apps/details?id=us.zoom.videomeetings",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.1548595,
+      "rating": 4.1548605,
       "ratingText": "4.2"
+    },
+    {
+      "rank": 55,
+      "id": "com.mt.mtxx.mtxx",
+      "name": "美图秀秀-人像精修工具",
+      "artist": "Meitu (China) Limited",
+      "icon": "https://play-lh.googleusercontent.com/pTGi7U5o9Q2uwhkMZO3PEsmYGCix9WVQN3QM-CQsdCU9L2bO2kYt0x1qEzA6-DAvKLbpHID0ed64vvwP-BWx4P4",
+      "url": "https://play.google.com/store/apps/details?id=com.mt.mtxx.mtxx",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6601763,
+      "ratingText": "4.7"
     },
     {
       "rank": 56,
@@ -680,7 +680,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.initialcoms.ridi",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.12263,
+      "rating": 4.122898,
       "ratingText": "4.1"
     },
     {
@@ -692,7 +692,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.takimi.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.080964,
+      "rating": 4.0822935,
       "ratingText": "4.1"
     },
     {
@@ -704,23 +704,11 @@
       "url": "https://play.google.com/store/apps/details?id=ai.app.ai",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.2423987,
+      "rating": 4.2425494,
       "ratingText": "4.2"
     },
     {
       "rank": 59,
-      "id": "com.espn.score_center",
-      "name": "ESPN",
-      "artist": "Disney",
-      "icon": "https://play-lh.googleusercontent.com/XIEJt2LPHOV3O2cSEw7vbPGY0phcSY9CNeBj9GI8LvvlQoATs6iC6t7bU5tMk9nBduJXaNIp-J39j0D51fJw",
-      "url": "https://play.google.com/store/apps/details?id=com.espn.score_center",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.432298,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 60,
       "id": "ai.praktika.android",
       "name": "Praktika: 实时AI语言对话练习",
       "artist": "Praktika.ai Company",
@@ -728,23 +716,23 @@
       "url": "https://play.google.com/store/apps/details?id=ai.praktika.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.700456,
+      "rating": 4.7006345,
       "ratingText": "4.7"
     },
     {
-      "rank": 61,
-      "id": "com.sgiggle.production",
-      "name": "Tango: Live Stream, Video Chat",
-      "artist": "Tango",
-      "icon": "https://play-lh.googleusercontent.com/uGapR43a7sPXD70CxL9CYebeouaPoQ32mdO4Nl1ng_DEfnwgRl3LKHp28XSmlIU-1OZ595BJTeZ0VnU4Ne-j",
-      "url": "https://play.google.com/store/apps/details?id=com.sgiggle.production",
+      "rank": 60,
+      "id": "com.espn.score_center",
+      "name": "ESPN",
+      "artist": "Disney",
+      "icon": "https://play-lh.googleusercontent.com/XIEJt2LPHOV3O2cSEw7vbPGY0phcSY9CNeBj9GI8LvvlQoATs6iC6t7bU5tMk9nBduJXaNIp-J39j0D51fJw",
+      "url": "https://play.google.com/store/apps/details?id=com.espn.score_center",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.484955,
-      "ratingText": "4.5"
+      "rating": 4.432224,
+      "ratingText": "4.4"
     },
     {
-      "rank": 62,
+      "rank": 61,
       "id": "com.scaleup.chatai",
       "name": "AI 聊天助手 - Nova",
       "artist": "ScaleUp",
@@ -752,11 +740,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.scaleup.chatai",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.020852,
+      "rating": 4.0210047,
       "ratingText": "4.0"
     },
     {
-      "rank": 63,
+      "rank": 62,
       "id": "pdf.tap.scanner",
       "name": "相机扫描仪 PDF -TapScanner",
       "artist": "Tap AI",
@@ -764,11 +752,107 @@
       "url": "https://play.google.com/store/apps/details?id=pdf.tap.scanner",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.668837,
+      "rating": 4.6688576,
       "ratingText": "4.7"
     },
     {
+      "rank": 63,
+      "id": "com.dashdramas",
+      "name": "My Drama - Short Dramas Stream",
+      "artist": "Holy Water Limited",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZkbkJNl8oh83l4zLdTuW2UzCpZRsTGhqSqwFJhYYf3WZdpdmKqh_Lou7yZyD0IP4fGg4_txaPu5S5eIipZiz9vn3kokQ",
+      "url": "https://play.google.com/store/apps/details?id=com.dashdramas",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3356347,
+      "ratingText": "4.3"
+    },
+    {
       "rank": 64,
+      "id": "com.sgiggle.production",
+      "name": "Tango: Live Stream, Video Chat",
+      "artist": "Tango",
+      "icon": "https://play-lh.googleusercontent.com/uGapR43a7sPXD70CxL9CYebeouaPoQ32mdO4Nl1ng_DEfnwgRl3LKHp28XSmlIU-1OZ595BJTeZ0VnU4Ne-j",
+      "url": "https://play.google.com/store/apps/details?id=com.sgiggle.production",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.484875,
+      "ratingText": "4.5"
+    },
+    {
+      "rank": 65,
+      "id": "com.qidian.Int.reader",
+      "name": "WebNovel",
+      "artist": "Cloudary",
+      "icon": "https://play-lh.googleusercontent.com/ppMqrO1KUSxO3VDoIxOp2RZboAdjk5Ql5zgVsL9hbCZC-ggT5y1XLbitSTwGD01LPVJtSEDugKad0IGPkfQZWec",
+      "url": "https://play.google.com/store/apps/details?id=com.qidian.Int.reader",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3323083,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 66,
+      "id": "com.hellosimply.simplydraw",
+      "name": "Simply Draw: Learn to Draw",
+      "artist": "Simply Ltd",
+      "icon": "https://play-lh.googleusercontent.com/RuQeWU_LnBVvAzjLp2xpAd40nthXg0-QvlP9gtS0SjHFfgvCWv_ly4ev9D_vNzzEKFiWNCRuOhGrnMaOiV9gRQ",
+      "url": "https://play.google.com/store/apps/details?id=com.hellosimply.simplydraw",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5693607,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 67,
+      "id": "com.kismia.app",
+      "name": "Kismia: Dating App & Chat",
+      "artist": "Kismia Group",
+      "icon": "https://play-lh.googleusercontent.com/vPYzTnXMAUeHTVYXNDVQj6ZgzeU_MwnthZxsJi26-Z9LZp663XXu6-qLgJdIW2ix67pElovwRC_fGL03WYLf",
+      "url": "https://play.google.com/store/apps/details?id=com.kismia.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3141217,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 68,
+      "id": "chat.melting.apppp",
+      "name": "Melting - AI角色扮演·陪伴聊天",
+      "artist": "Watnee Inc.",
+      "icon": "https://play-lh.googleusercontent.com/C1MUGj6q7p4AZBuxWgjMVcn9GheEBc7hf76IMscYz4QTRyNwlHuEhn1SUNzU7jOhOafdsSt2Q6rCX34RaCx0HA",
+      "url": "https://play.google.com/store/apps/details?id=chat.melting.apppp",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3235803,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 69,
+      "id": "com.webtoon.marvelcomics",
+      "name": "Marvel Comics",
+      "artist": "WEBTOON Entertainment",
+      "icon": "https://play-lh.googleusercontent.com/jZ94cuJsxzjdMp-73PMxWsx5fhvJBa0ZgF12JhviBL4mtioXj01TXt7Bp-0ISpdFDzN60gLfv6VU6Z6OOhkMBA",
+      "url": "https://play.google.com/store/apps/details?id=com.webtoon.marvelcomics",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 2.9357798,
+      "ratingText": "2.9"
+    },
+    {
+      "rank": 70,
+      "id": "com.loora.app",
+      "name": "Speak English with Loora AI",
+      "artist": "Loora AI",
+      "icon": "https://play-lh.googleusercontent.com/Q4eHFeQ1agfwsdsr-VtmToYVFWVollW04wtIIgzriNU9dXqjJP3wyCXcCotfyLDGxwc3EwiulLQPDYFV3uGjVQ",
+      "url": "https://play.google.com/store/apps/details?id=com.loora.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.8719788,
+      "ratingText": "4.9"
+    },
+    {
+      "rank": 71,
       "id": "com.lemonde.androidapp",
       "name": "Le Monde, Actualités en direct",
       "artist": "Le Monde",
@@ -780,103 +864,7 @@
       "ratingText": "3.9"
     },
     {
-      "rank": 65,
-      "id": "com.loora.app",
-      "name": "Speak English with Loora AI",
-      "artist": "Loora AI",
-      "icon": "https://play-lh.googleusercontent.com/Q4eHFeQ1agfwsdsr-VtmToYVFWVollW04wtIIgzriNU9dXqjJP3wyCXcCotfyLDGxwc3EwiulLQPDYFV3uGjVQ",
-      "url": "https://play.google.com/store/apps/details?id=com.loora.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.8719077,
-      "ratingText": "4.9"
-    },
-    {
-      "rank": 66,
-      "id": "com.dashdramas",
-      "name": "My Drama - Short Dramas Stream",
-      "artist": "Holy Water Limited",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZkbkJNl8oh83l4zLdTuW2UzCpZRsTGhqSqwFJhYYf3WZdpdmKqh_Lou7yZyD0IP4fGg4_txaPu5S5eIipZiz9vn3kokQ",
-      "url": "https://play.google.com/store/apps/details?id=com.dashdramas",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3350596,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 67,
-      "id": "com.kismia.app",
-      "name": "Kismia: Dating App & Chat",
-      "artist": "Kismia Group",
-      "icon": "https://play-lh.googleusercontent.com/vPYzTnXMAUeHTVYXNDVQj6ZgzeU_MwnthZxsJi26-Z9LZp663XXu6-qLgJdIW2ix67pElovwRC_fGL03WYLf",
-      "url": "https://play.google.com/store/apps/details?id=com.kismia.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3141155,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 68,
-      "id": "com.webtoon.marvelcomics",
-      "name": "Marvel Comics",
-      "artist": "WEBTOON Entertainment",
-      "icon": "https://play-lh.googleusercontent.com/jZ94cuJsxzjdMp-73PMxWsx5fhvJBa0ZgF12JhviBL4mtioXj01TXt7Bp-0ISpdFDzN60gLfv6VU6Z6OOhkMBA",
-      "url": "https://play.google.com/store/apps/details?id=com.webtoon.marvelcomics",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 2.9351852,
-      "ratingText": "2.9"
-    },
-    {
-      "rank": 69,
-      "id": "com.qidian.Int.reader",
-      "name": "WebNovel",
-      "artist": "Cloudary",
-      "icon": "https://play-lh.googleusercontent.com/ppMqrO1KUSxO3VDoIxOp2RZboAdjk5Ql5zgVsL9hbCZC-ggT5y1XLbitSTwGD01LPVJtSEDugKad0IGPkfQZWec",
-      "url": "https://play.google.com/store/apps/details?id=com.qidian.Int.reader",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3324327,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 70,
-      "id": "chat.melting.apppp",
-      "name": "Melting - AI角色扮演·陪伴聊天",
-      "artist": "Watnee Inc.",
-      "icon": "https://play-lh.googleusercontent.com/C1MUGj6q7p4AZBuxWgjMVcn9GheEBc7hf76IMscYz4QTRyNwlHuEhn1SUNzU7jOhOafdsSt2Q6rCX34RaCx0HA",
-      "url": "https://play.google.com/store/apps/details?id=chat.melting.apppp",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.327055,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 71,
-      "id": "com.hellosimply.simplydraw",
-      "name": "Simply Draw: Learn to Draw",
-      "artist": "Simply Ltd",
-      "icon": "https://play-lh.googleusercontent.com/RuQeWU_LnBVvAzjLp2xpAd40nthXg0-QvlP9gtS0SjHFfgvCWv_ly4ev9D_vNzzEKFiWNCRuOhGrnMaOiV9gRQ",
-      "url": "https://play.google.com/store/apps/details?id=com.hellosimply.simplydraw",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5686007,
-      "ratingText": "4.6"
-    },
-    {
       "rank": 72,
-      "id": "com.xingin.xhs",
-      "name": "小红书 — 你的生活兴趣社区",
-      "artist": "行吟信息科技(上海)有限公司",
-      "icon": "https://play-lh.googleusercontent.com/c6Ipks61J7b4qgJMxo965UqsSo0M7ZwTDzQrmLKeBNneCk2gub-RitqSC-fnrmLGXTk3mNEceiBN5N3i26BmYHc",
-      "url": "https://play.google.com/store/apps/details?id=com.xingin.xhs",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.440051,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 73,
       "id": "com.deepix.animefypic",
       "name": "Shots - AI Photo & Video Maker",
       "artist": "DeePix AI Apps",
@@ -884,8 +872,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.deepix.animefypic",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.764722,
+      "rating": 4.76689,
       "ratingText": "4.8"
+    },
+    {
+      "rank": 73,
+      "id": "com.xingin.xhs",
+      "name": "小红书 — 你的生活兴趣社区",
+      "artist": "行吟信息科技(上海)有限公司",
+      "icon": "https://play-lh.googleusercontent.com/c6Ipks61J7b4qgJMxo965UqsSo0M7ZwTDzQrmLKeBNneCk2gub-RitqSC-fnrmLGXTk3mNEceiBN5N3i26BmYHc",
+      "url": "https://play.google.com/store/apps/details?id=com.xingin.xhs",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4404726,
+      "ratingText": "4.4"
     },
     {
       "rank": 74,
@@ -896,7 +896,7 @@
       "url": "https://play.google.com/store/apps/details?id=app.bumpy.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.441143,
+      "rating": 4.4409394,
       "ratingText": "4.4"
     },
     {
@@ -908,11 +908,23 @@
       "url": "https://play.google.com/store/apps/details?id=co.yellw.yellowapp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.3314404,
+      "rating": 4.3315496,
       "ratingText": "4.3"
     },
     {
       "rank": 76,
+      "id": "com.colt",
+      "name": "Inkitt Galatea: Audio & eBooks",
+      "artist": "Inkitt Inc",
+      "icon": "https://play-lh.googleusercontent.com/5RopjE65d_yuxlbybs8VvGNJVp77ON_qqtsIHk-xm-orWJb1JXd-4U8DrSEjBjl8rjFUlT2IQulsRN-qF04F",
+      "url": "https://play.google.com/store/apps/details?id=com.colt",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.670086,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 77,
       "id": "com.underwood.route_optimiser",
       "name": "Spoke Route Planner",
       "artist": "Circuit Routing Limited",
@@ -920,11 +932,47 @@
       "url": "https://play.google.com/store/apps/details?id=com.underwood.route_optimiser",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7027493,
+      "rating": 4.7028155,
       "ratingText": "4.7"
     },
     {
-      "rank": 77,
+      "rank": 78,
+      "id": "com.camerasideas.instashot",
+      "name": "InShot - 视频制作 & 视频剪辑 & 视频编辑",
+      "artist": "InShot Video Editor",
+      "icon": "https://play-lh.googleusercontent.com/SwG0XbEyZC-fh5codVCcC1c-Vw6G-Ap7BDLPO5LYgeGPaYYBzPFcGgfIllbo-uS63gB2hPbFCFEb-YB4bW5OEg",
+      "url": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.78319,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 79,
+      "id": "com.viber.voip",
+      "name": "Rakuten Viber Messenger",
+      "artist": "Viber Media",
+      "icon": "https://play-lh.googleusercontent.com/iGHZEkEJBBcOyMEETvYrwCXk-eYQ_TaEgBHPKVptKSon4QQHqhD3Zs-tdeINPZucc1sokQ5FJ4ig-YOGh1Lm",
+      "url": "https://play.google.com/store/apps/details?id=com.viber.voip",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.145436,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 80,
+      "id": "so.nymph.android",
+      "name": "nymph: open-minded dating app",
+      "artist": "nymph.so",
+      "icon": "https://play-lh.googleusercontent.com/SWb1VZsGUzTv1xr6tow2uJizfz9zvy373J-OliRioEo4S5dybtlv2kBYdlmSHTikxv_XbXXKLpMd-9PVIOK_szk",
+      "url": "https://play.google.com/store/apps/details?id=so.nymph.android",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.294626,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 81,
       "id": "com.navercorp.game.android.community",
       "name": "치지직 – CHZZK",
       "artist": "NAVER Corp.",
@@ -936,43 +984,7 @@
       "ratingText": "2.6"
     },
     {
-      "rank": 78,
-      "id": "com.colt",
-      "name": "Inkitt Galatea: Audio & eBooks",
-      "artist": "Inkitt Inc",
-      "icon": "https://play-lh.googleusercontent.com/5RopjE65d_yuxlbybs8VvGNJVp77ON_qqtsIHk-xm-orWJb1JXd-4U8DrSEjBjl8rjFUlT2IQulsRN-qF04F",
-      "url": "https://play.google.com/store/apps/details?id=com.colt",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6697307,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 79,
-      "id": "com.viber.voip",
-      "name": "Rakuten Viber Messenger",
-      "artist": "Viber Media",
-      "icon": "https://play-lh.googleusercontent.com/iGHZEkEJBBcOyMEETvYrwCXk-eYQ_TaEgBHPKVptKSon4QQHqhD3Zs-tdeINPZucc1sokQ5FJ4ig-YOGh1Lm",
-      "url": "https://play.google.com/store/apps/details?id=com.viber.voip",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.1454406,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 80,
-      "id": "com.camerasideas.instashot",
-      "name": "InShot - 视频制作 & 视频剪辑 & 视频编辑",
-      "artist": "InShot Video Editor",
-      "icon": "https://play-lh.googleusercontent.com/SwG0XbEyZC-fh5codVCcC1c-Vw6G-Ap7BDLPO5LYgeGPaYYBzPFcGgfIllbo-uS63gB2hPbFCFEb-YB4bW5OEg",
-      "url": "https://play.google.com/store/apps/details?id=com.camerasideas.instashot",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.783192,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 81,
+      "rank": 82,
       "id": "com.vigloo",
       "name": "Vigloo - Premier Short Dramas",
       "artist": "SpoonLabs",
@@ -980,83 +992,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.vigloo",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5240564,
+      "rating": 4.5238094,
       "ratingText": "4.5"
     },
     {
-      "rank": 82,
-      "id": "so.nymph.android",
-      "name": "nymph: open-minded dating app",
-      "artist": "nymph.so",
-      "icon": "https://play-lh.googleusercontent.com/SWb1VZsGUzTv1xr6tow2uJizfz9zvy373J-OliRioEo4S5dybtlv2kBYdlmSHTikxv_XbXXKLpMd-9PVIOK_szk",
-      "url": "https://play.google.com/store/apps/details?id=so.nymph.android",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.294725,
-      "ratingText": "4.3"
-    },
-    {
       "rank": 83,
-      "id": "com.yousician.yousician",
-      "name": "斩获殊荣的音乐教育应用程序Yousician",
-      "artist": "Yousician Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/VuLvc8QwJs4NDqTaFcDDoEKtXmk-_Z57HXyMR8Gsnh6_elf-nhR4VafUxbNz1LxL7q7x2loHuBy-bzYKHtNz",
-      "url": "https://play.google.com/store/apps/details?id=com.yousician.yousician",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.44849,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 84,
-      "id": "tech.kma.smart.printer",
-      "name": "Smart Printer: Print Documents",
-      "artist": "Rhythmix OU",
-      "icon": "https://play-lh.googleusercontent.com/Qlja1J6qoXYArXgKXu6EjGLszrhJdkf0ZyprIlfYvhno6ttaarKCjPot7isLfuTHDy8wCGeVXckNBY2Jhzf2",
-      "url": "https://play.google.com/store/apps/details?id=tech.kma.smart.printer",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.308169,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 85,
-      "id": "com.selabs.speak",
-      "name": "Speak - 英文口说智慧学习",
-      "artist": "Speakeasy Labs",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbqyPpahEAfIM2pTE8VDgQKLAQUzobVdwplD5y9tZjDUYYoeqmsQF56_frSSW-71yHXiVyUOSUES_2Q3VnLuS_CEyN-05U",
-      "url": "https://play.google.com/store/apps/details?id=com.selabs.speak",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.701228,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 86,
-      "id": "mega.privacy.android.app",
-      "name": "MEGA",
-      "artist": "Mega Networks LLC",
-      "icon": "https://play-lh.googleusercontent.com/4IDzX-5oH2pR3xvhtV7U0q2_3hPFd7KHmcK9Jj5oN0ISJfIBuctADot0Z1kQK1OFLX87nWxmPUzUU6TdymGdIw",
-      "url": "https://play.google.com/store/apps/details?id=mega.privacy.android.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5956235,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 87,
-      "id": "com.kick.mobile",
-      "name": "KICK: Live Streaming",
-      "artist": "KICK - Live Streaming",
-      "icon": "https://play-lh.googleusercontent.com/zEMwKW77990UYUC6aJrJhJmnKdHpr_56Y4W1n7C9xrk2a2gSTT62_Lk1uaLek-cYH4UBl12pc8Au4444oYQK",
-      "url": "https://play.google.com/store/apps/details?id=com.kick.mobile",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.0950685,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 88,
       "id": "app.hallow.android",
       "name": "Hallow: Prayer & Meditation",
       "artist": "Hallow, Inc.",
@@ -1064,11 +1004,203 @@
       "url": "https://play.google.com/store/apps/details?id=app.hallow.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5799937,
+      "rating": 4.57958,
       "ratingText": "4.6"
     },
     {
+      "rank": 84,
+      "id": "com.yousician.yousician",
+      "name": "斩获殊荣的音乐教育应用程序Yousician",
+      "artist": "Yousician Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/VuLvc8QwJs4NDqTaFcDDoEKtXmk-_Z57HXyMR8Gsnh6_elf-nhR4VafUxbNz1LxL7q7x2loHuBy-bzYKHtNz",
+      "url": "https://play.google.com/store/apps/details?id=com.yousician.yousician",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4486046,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 85,
+      "id": "tech.kma.smart.printer",
+      "name": "Smart Printer: Print Documents",
+      "artist": "Rhythmix OU",
+      "icon": "https://play-lh.googleusercontent.com/Qlja1J6qoXYArXgKXu6EjGLszrhJdkf0ZyprIlfYvhno6ttaarKCjPot7isLfuTHDy8wCGeVXckNBY2Jhzf2",
+      "url": "https://play.google.com/store/apps/details?id=tech.kma.smart.printer",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3087215,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 86,
+      "id": "com.kick.mobile",
+      "name": "KICK: Live Streaming",
+      "artist": "KICK - Live Streaming",
+      "icon": "https://play-lh.googleusercontent.com/zEMwKW77990UYUC6aJrJhJmnKdHpr_56Y4W1n7C9xrk2a2gSTT62_Lk1uaLek-cYH4UBl12pc8Au4444oYQK",
+      "url": "https://play.google.com/store/apps/details?id=com.kick.mobile",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.0980377,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 87,
+      "id": "mega.privacy.android.app",
+      "name": "MEGA",
+      "artist": "Mega Networks LLC",
+      "icon": "https://play-lh.googleusercontent.com/4IDzX-5oH2pR3xvhtV7U0q2_3hPFd7KHmcK9Jj5oN0ISJfIBuctADot0Z1kQK1OFLX87nWxmPUzUU6TdymGdIw",
+      "url": "https://play.google.com/store/apps/details?id=mega.privacy.android.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5956693,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 88,
+      "id": "com.selabs.speak",
+      "name": "Speak - 英文口说智慧学习",
+      "artist": "Speakeasy Labs",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbqyPpahEAfIM2pTE8VDgQKLAQUzobVdwplD5y9tZjDUYYoeqmsQF56_frSSW-71yHXiVyUOSUES_2Q3VnLuS_CEyN-05U",
+      "url": "https://play.google.com/store/apps/details?id=com.selabs.speak",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.701173,
+      "ratingText": "4.7"
+    },
+    {
       "rank": 89,
+      "id": "com.photoroom.app",
+      "name": "Photoroom：AI照片与视频",
+      "artist": "Photoroom AI Photo Editor",
+      "icon": "https://play-lh.googleusercontent.com/oVnT6rDrRJKToWHtyjzoJcuR48XQjbA54QkGwNZQw995TrlY25GLkGJgnwBb9W_ve0cCMukIKnQZ3r84-omSPA",
+      "url": "https://play.google.com/store/apps/details?id=com.photoroom.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.691574,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 90,
+      "id": "com.runwayml.prod",
+      "name": "Runway: AI Image & Video",
+      "artist": "Runway AI Inc",
+      "icon": "https://play-lh.googleusercontent.com/1zhtkTPjCV0I1PRktZoDp9z0VJ7TBVxySTFwQsiObtFRxtUMKNqvl8v16BLDfhD_TrRDf2Jz8RD3yTc-jsMP9A",
+      "url": "https://play.google.com/store/apps/details?id=com.runwayml.prod",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3095975,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 91,
+      "id": "com.formulaone.production",
+      "name": "F1 TV: Stream F1® Live",
+      "artist": "Formula One Digital Media Limited",
+      "icon": "https://play-lh.googleusercontent.com/Kg4W4Y8LIvMnqxu_JiNdxJmvWZ7DkZCxZ4QdCnmHATsLfD-fhUfvJLxgcUIzEcSIgBmkUVMbzf7o9BmfxtosRiU",
+      "url": "https://play.google.com/store/apps/details?id=com.formulaone.production",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.307012,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 92,
+      "id": "com.flightradar24free",
+      "name": "Flightradar24 航班追踪",
+      "artist": "Flightradar24 AB",
+      "icon": "https://play-lh.googleusercontent.com/8KtIuiRHYtY0XJigXIl-iN6X6-ht85ELWXFiynenpCW40b6zNUnLFGKwIN0iITV_1L3sN3G53PaiNiWsn5RSIv8",
+      "url": "https://play.google.com/store/apps/details?id=com.flightradar24free",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.62864,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 93,
+      "id": "com.arashivision.insta360akiko",
+      "name": "Insta360",
+      "artist": "Insta360",
+      "icon": "https://play-lh.googleusercontent.com/K5DlYpR43XP4W9vk4OHd-qIvpnUiji5l2Pc7Xx1QYu_DAnfvcS7AXEmzUSdNKZEu3skCGHnK6CicwsktOG0zo_U",
+      "url": "https://play.google.com/store/apps/details?id=com.arashivision.insta360akiko",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3599453,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 94,
+      "id": "com.didit.salt.flicker",
+      "name": "Flicker",
+      "artist": "WARMCLOUD",
+      "icon": "https://play-lh.googleusercontent.com/5SeYMR45QUbwCvAW7U-9se5n_dNmAiubSbT8P0oMk21cGUDGZcPdlvI3ZPywQxHyCXqV8eVv-FEvpC3ggQLm",
+      "url": "https://play.google.com/store/apps/details?id=com.didit.salt.flicker",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.68,
+      "ratingText": "3.7"
+    },
+    {
+      "rank": 95,
+      "id": "ai.storage.cleaner.app",
+      "name": "AI Cleaner - 手机清理器",
+      "artist": "GRIMLAX TRADE, S.L.",
+      "icon": "https://play-lh.googleusercontent.com/20KFyo9Pts-tRCHVO617Mfs-MvB29uFgngYvzXI22VgBHg6b4uUnARJmfBQptIA268PfcKMAYMzcD9l6rwVs",
+      "url": "https://play.google.com/store/apps/details?id=ai.storage.cleaner.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3418365,
+      "ratingText": "4.3"
+    },
+    {
+      "rank": 96,
+      "id": "com.xiaomi.smarthome",
+      "name": "米家",
+      "artist": "Beijing Xiaomi Mobile Software Co.,Ltd",
+      "icon": "https://play-lh.googleusercontent.com/c0B5Rrg5pxwCH08jt7JlyW11eGLbERV_soQtDaHu4_FL97Xtl1SjWUyQyNFTZE_SQVBAz7qDRvKqdiUkGMlneA",
+      "url": "https://play.google.com/store/apps/details?id=com.xiaomi.smarthome",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6344123,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 97,
+      "id": "omegle.tv",
+      "name": "OmeTV - 视频聊天的替代",
+      "artist": "Video Chat Alternative",
+      "icon": "https://play-lh.googleusercontent.com/wKHibL8GcGM3vwlUwAEBDP27UJw9DCCrcKW2Bugc09x6xDDISqLqkC2WxfOAigZulpJoHn3oq899xlpE3NhuBg",
+      "url": "https://play.google.com/store/apps/details?id=omegle.tv",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.0908585,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 98,
+      "id": "jp.bookwalker.kreader.android.epub",
+      "name": "BOOK WALKER - 人気の漫画や小説が続々登場",
+      "artist": "BOOK WALKER",
+      "icon": "https://play-lh.googleusercontent.com/KFbZRjY07b1P45keLophfmvQI1cy49dxHdlPaKJSDl18-o7WJX5S3FQDQsJviDA0pELLEZDu-HTAeGPskTSB",
+      "url": "https://play.google.com/store/apps/details?id=jp.bookwalker.kreader.android.epub",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.9983647,
+      "ratingText": "4.0"
+    },
+    {
+      "rank": 99,
+      "id": "com.vialsoft.radarbot_free",
+      "name": "Radarbot 交通雷达: 探测雷达，交通状况和测速仪",
+      "artist": "Radarbot Company",
+      "icon": "https://play-lh.googleusercontent.com/Jp2NpweSrh91mxtOM9cKw_-Q9KVvi7I-Fg9MRcYP_tMTkeboZTW80vsy2Yx1p6sp_7SIf77dEwfIhUDSTnuMrPo",
+      "url": "https://play.google.com/store/apps/details?id=com.vialsoft.radarbot_free",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.681296,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 100,
       "id": "com.gc.teammanager",
       "name": "GameChanger",
       "artist": "GameChanger Media",
@@ -1078,138 +1210,6 @@
       "priceLabel": "免费",
       "rating": 4.4164743,
       "ratingText": "4.4"
-    },
-    {
-      "rank": 90,
-      "id": "de.gmx.mobile.android.mail",
-      "name": "GMX - Mail, Cloud & News",
-      "artist": "GMX",
-      "icon": "https://play-lh.googleusercontent.com/Jsup6nEx4CAAcBLKlPryyoYa9LLx0OOVxbesw7FP-mr4YrW1ZMS1wI86rrYFG_-ODarLjD1bZmULs3BMLuy1",
-      "url": "https://play.google.com/store/apps/details?id=de.gmx.mobile.android.mail",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.424918,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 91,
-      "id": "com.photoroom.app",
-      "name": "Photoroom：AI照片与视频",
-      "artist": "Photoroom AI Photo Editor",
-      "icon": "https://play-lh.googleusercontent.com/oVnT6rDrRJKToWHtyjzoJcuR48XQjbA54QkGwNZQw995TrlY25GLkGJgnwBb9W_ve0cCMukIKnQZ3r84-omSPA",
-      "url": "https://play.google.com/store/apps/details?id=com.photoroom.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6915812,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 92,
-      "id": "com.arashivision.insta360akiko",
-      "name": "Insta360",
-      "artist": "Insta360",
-      "icon": "https://play-lh.googleusercontent.com/K5DlYpR43XP4W9vk4OHd-qIvpnUiji5l2Pc7Xx1QYu_DAnfvcS7AXEmzUSdNKZEu3skCGHnK6CicwsktOG0zo_U",
-      "url": "https://play.google.com/store/apps/details?id=com.arashivision.insta360akiko",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.360704,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 93,
-      "id": "com.runwayml.prod",
-      "name": "Runway: AI Image & Video",
-      "artist": "Runway AI Inc",
-      "icon": "https://play-lh.googleusercontent.com/1zhtkTPjCV0I1PRktZoDp9z0VJ7TBVxySTFwQsiObtFRxtUMKNqvl8v16BLDfhD_TrRDf2Jz8RD3yTc-jsMP9A",
-      "url": "https://play.google.com/store/apps/details?id=com.runwayml.prod",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3077884,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 94,
-      "id": "com.formulaone.production",
-      "name": "F1 TV: Stream F1® Live",
-      "artist": "Formula One Digital Media Limited",
-      "icon": "https://play-lh.googleusercontent.com/Kg4W4Y8LIvMnqxu_JiNdxJmvWZ7DkZCxZ4QdCnmHATsLfD-fhUfvJLxgcUIzEcSIgBmkUVMbzf7o9BmfxtosRiU",
-      "url": "https://play.google.com/store/apps/details?id=com.formulaone.production",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3072944,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 95,
-      "id": "jp.bookwalker.kreader.android.epub",
-      "name": "BOOK WALKER - 人気の漫画や小説が続々登場",
-      "artist": "BOOK WALKER",
-      "icon": "https://play-lh.googleusercontent.com/KFbZRjY07b1P45keLophfmvQI1cy49dxHdlPaKJSDl18-o7WJX5S3FQDQsJviDA0pELLEZDu-HTAeGPskTSB",
-      "url": "https://play.google.com/store/apps/details?id=jp.bookwalker.kreader.android.epub",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.9983673,
-      "ratingText": "4.0"
-    },
-    {
-      "rank": 96,
-      "id": "com.scorp.who",
-      "name": "Who - Live Video Chat",
-      "artist": "Media Republic Apps",
-      "icon": "https://play-lh.googleusercontent.com/fqFmKCbQI7O-R3nsFtEkgfiK_q2gwgU4yU_aOdWzgOzPvPM3rKwY4JuMzgsMl4BPzNJ_KEZPlG-C3QX8rsT5",
-      "url": "https://play.google.com/store/apps/details?id=com.scorp.who",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.314115,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 97,
-      "id": "com.flightradar24free",
-      "name": "Flightradar24 航班追踪",
-      "artist": "Flightradar24 AB",
-      "icon": "https://play-lh.googleusercontent.com/8KtIuiRHYtY0XJigXIl-iN6X6-ht85ELWXFiynenpCW40b6zNUnLFGKwIN0iITV_1L3sN3G53PaiNiWsn5RSIv8",
-      "url": "https://play.google.com/store/apps/details?id=com.flightradar24free",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6286497,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 98,
-      "id": "com.didit.salt.flicker",
-      "name": "Flicker",
-      "artist": "WARMCLOUD",
-      "icon": "https://play-lh.googleusercontent.com/5SeYMR45QUbwCvAW7U-9se5n_dNmAiubSbT8P0oMk21cGUDGZcPdlvI3ZPywQxHyCXqV8eVv-FEvpC3ggQLm",
-      "url": "https://play.google.com/store/apps/details?id=com.didit.salt.flicker",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.6982758,
-      "ratingText": "3.7"
-    },
-    {
-      "rank": 99,
-      "id": "com.xiaomi.smarthome",
-      "name": "米家",
-      "artist": "Beijing Xiaomi Mobile Software Co.,Ltd",
-      "icon": "https://play-lh.googleusercontent.com/c0B5Rrg5pxwCH08jt7JlyW11eGLbERV_soQtDaHu4_FL97Xtl1SjWUyQyNFTZE_SQVBAz7qDRvKqdiUkGMlneA",
-      "url": "https://play.google.com/store/apps/details?id=com.xiaomi.smarthome",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6343784,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 100,
-      "id": "omegle.tv",
-      "name": "OmeTV - 视频聊天的替代",
-      "artist": "Video Chat Alternative",
-      "icon": "https://play-lh.googleusercontent.com/wKHibL8GcGM3vwlUwAEBDP27UJw9DCCrcKW2Bugc09x6xDDISqLqkC2WxfOAigZulpJoHn3oq899xlpE3NhuBg",
-      "url": "https://play.google.com/store/apps/details?id=omegle.tv",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.090806,
-      "ratingText": "4.1"
     }
   ]
 }
