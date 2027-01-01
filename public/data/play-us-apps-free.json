@@ -8,7 +8,7 @@
   "chart": "free",
   "chartLabel": "免费榜",
   "count": 100,
-  "fetchedAt": "2027-01-01T02:25:55.426Z",
+  "fetchedAt": "2027-01-01T10:40:35.034Z",
   "source": "google-play-scraper",
   "results": [
     {
@@ -20,7 +20,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.facebook.aura",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.844474,
+      "rating": 4.843547,
       "ratingText": "4.8"
     },
     {
@@ -32,7 +32,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.openai.chatgpt",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.787901,
+      "rating": 4.78799,
       "ratingText": "4.8"
     },
     {
@@ -44,23 +44,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.ss.android.ugc.tiktok.pro",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.417506,
+      "rating": 4.41641,
       "ratingText": "4.4"
     },
     {
       "rank": 4,
-      "id": "com.eet.settings.launcher",
-      "name": "Settings Home",
-      "artist": "Utility Apps Home",
-      "icon": "https://play-lh.googleusercontent.com/H-wlWWzGUh4WwunfCJ_ZQuI6AnY6wThH5i_7pUuuxamwG9EJf9QQ8TT_LR_11yWJEuyT_rchwvfy73HmZ_L0Aw",
-      "url": "https://play.google.com/store/apps/details?id=com.eet.settings.launcher",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.256886,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 5,
       "id": "gov.trumpaccounts.goldeneagle",
       "name": "Trump Accounts: Official App",
       "artist": "Department of the Treasury",
@@ -68,8 +56,20 @@
       "url": "https://play.google.com/store/apps/details?id=gov.trumpaccounts.goldeneagle",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.874762,
+      "rating": 4.87153,
       "ratingText": "4.9"
+    },
+    {
+      "rank": 5,
+      "id": "com.eet.settings.launcher",
+      "name": "Settings Home",
+      "artist": "Utility Apps Home",
+      "icon": "https://play-lh.googleusercontent.com/H-wlWWzGUh4WwunfCJ_ZQuI6AnY6wThH5i_7pUuuxamwG9EJf9QQ8TT_LR_11yWJEuyT_rchwvfy73HmZ_L0Aw",
+      "url": "https://play.google.com/store/apps/details?id=com.eet.settings.launcher",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.2648177,
+      "ratingText": "4.3"
     },
     {
       "rank": 6,
@@ -80,7 +80,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.zhiliaoapp.musically",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.9359758,
+      "rating": 3.9359343,
       "ratingText": "3.9"
     },
     {
@@ -92,7 +92,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.drama.free",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5999227,
+      "rating": 4.601646,
       "ratingText": "4.6"
     },
     {
@@ -104,23 +104,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.whatsapp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6385217,
+      "rating": 4.6385474,
       "ratingText": "4.6"
     },
     {
       "rank": 9,
-      "id": "com.ss.android.ttmd.video",
-      "name": "PineDrama - Short Dramas",
-      "artist": "TikTok Pte. Ltd.",
-      "icon": "https://play-lh.googleusercontent.com/pfc2SBr-JiF9y5d47tVq2hreXASR0MOZV2SA0CHk0GGyPpmf2e47GtkOJi3_pL9PDYVh1dG6vxqRFzpBOHzN",
-      "url": "https://play.google.com/store/apps/details?id=com.ss.android.ttmd.video",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6138177,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 10,
       "id": "com.lemon.lvoverseas",
       "name": "CapCut - Video Editor",
       "artist": "Bytedance Pte. Ltd.",
@@ -128,8 +116,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.lemon.lvoverseas",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.529489,
+      "rating": 3.530323,
       "ratingText": "3.5"
+    },
+    {
+      "rank": 10,
+      "id": "com.ss.android.ttmd.video",
+      "name": "PineDrama - Short Dramas",
+      "artist": "TikTok Pte. Ltd.",
+      "icon": "https://play-lh.googleusercontent.com/pfc2SBr-JiF9y5d47tVq2hreXASR0MOZV2SA0CHk0GGyPpmf2e47GtkOJi3_pL9PDYVh1dG6vxqRFzpBOHzN",
+      "url": "https://play.google.com/store/apps/details?id=com.ss.android.ttmd.video",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.614068,
+      "ratingText": "4.6"
     },
     {
       "rank": 11,
@@ -140,7 +140,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.storymatrix.drama",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.54323,
+      "rating": 4.541778,
       "ratingText": "4.5"
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.anthropic.claude",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6990013,
+      "rating": 4.6951714,
       "ratingText": "4.7"
     },
     {
@@ -164,7 +164,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.instagram.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.9798915,
+      "rating": 3.9798577,
       "ratingText": "4.0"
     },
     {
@@ -176,7 +176,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.twitter.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.8421836,
+      "rating": 4.8422337,
       "ratingText": "4.8"
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://play.google.com/store/apps/details?id=fr.vinted",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.2118387,
+      "rating": 4.209257,
       "ratingText": "4.2"
     },
     {
@@ -200,23 +200,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.facebook.katana",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5638905,
+      "rating": 4.5639477,
       "ratingText": "4.6"
     },
     {
       "rank": 17,
-      "id": "com.netshort.abroad",
-      "name": "NetShort - Popular Dramas & TV",
-      "artist": "NETSTORY PTE. LTD.",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZAe4EayqYMAhxoqQZJH2MGB7d1Jw8gaNdsWF8WNd7YXABtjV6qPIRzUu4AEzFFmZG9CB4TMTYNlnBEBeBPmUAEjIxQUa4E",
-      "url": "https://play.google.com/store/apps/details?id=com.netshort.abroad",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5479884,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 18,
       "id": "com.blink.drama.player",
       "name": "BlinkDrama - HD Short Dramas",
       "artist": "Atlas Ventures Culture & Technology Limited",
@@ -224,7 +212,19 @@
       "url": "https://play.google.com/store/apps/details?id=com.blink.drama.player",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4507675,
+      "rating": 4.4473047,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 18,
+      "id": "com.netshort.abroad",
+      "name": "NetShort - Popular Dramas & TV",
+      "artist": "NETSTORY PTE. LTD.",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZAe4EayqYMAhxoqQZJH2MGB7d1Jw8gaNdsWF8WNd7YXABtjV6qPIRzUu4AEzFFmZG9CB4TMTYNlnBEBeBPmUAEjIxQUa4E",
+      "url": "https://play.google.com/store/apps/details?id=com.netshort.abroad",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.54613,
       "ratingText": "4.5"
     },
     {
@@ -236,7 +236,7 @@
       "url": "https://play.google.com/store/apps/details?id=io.playout",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4260263,
+      "rating": 4.4243674,
       "ratingText": "4.4"
     },
     {
@@ -248,7 +248,7 @@
       "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.8347578,
+      "rating": 3.8352215,
       "ratingText": "3.8"
     },
     {
@@ -260,7 +260,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.netflix.mediaclient",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.805209,
+      "rating": 4.805202,
       "ratingText": "4.8"
     },
     {
@@ -272,7 +272,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.snapchat.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.1379347,
+      "rating": 4.137423,
       "ratingText": "4.1"
     },
     {
@@ -284,23 +284,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.storage.androidcleaner",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.451464,
-      "ratingText": "4.5"
+      "rating": 4.4497313,
+      "ratingText": "4.4"
     },
     {
       "rank": 24,
-      "id": "com.life360.android.safetymapd",
-      "name": "Life360: Family Safety & GPS",
-      "artist": "Life360",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbF3ng5pZO67_yCF8g_ZLOmolMGzQNAlA3P8CM6a0xQGXUUYMXE1eohYn1mfhmX3AAIScOVMwVh-Eiyzs1ik1BuW3OZD5s",
-      "url": "https://play.google.com/store/apps/details?id=com.life360.android.safetymapd",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.7520847,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 25,
       "id": "com.squareup.cash",
       "name": "Cash App",
       "artist": "Block, Inc.",
@@ -308,35 +296,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.squareup.cash",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.705878,
+      "rating": 4.7058377,
       "ratingText": "4.7"
     },
     {
-      "rank": 26,
-      "id": "com.wbd.stream",
-      "name": "HBO Max: Stream TV & Movies",
-      "artist": "WarnerMedia Global Digital Services, LLC",
-      "icon": "https://play-lh.googleusercontent.com/wKJ5hN5CmSBWXPBVYYuRENzcEVb7FB6NyibjKqPT4SB0eoZ7Fww2jq-OhUDCxEPGALrSekQaazrHLSBwVb6T4A",
-      "url": "https://play.google.com/store/apps/details?id=com.wbd.stream",
+      "rank": 25,
+      "id": "com.life360.android.safetymapd",
+      "name": "Life360: Family Safety & GPS",
+      "artist": "Life360",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbF3ng5pZO67_yCF8g_ZLOmolMGzQNAlA3P8CM6a0xQGXUUYMXE1eohYn1mfhmX3AAIScOVMwVh-Eiyzs1ik1BuW3OZD5s",
+      "url": "https://play.google.com/store/apps/details?id=com.life360.android.safetymapd",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.804409,
+      "rating": 4.7520757,
       "ratingText": "4.8"
     },
     {
-      "rank": 27,
-      "id": "com.tubitv",
-      "name": "Tubi: Free Movies & Live TV",
-      "artist": "Tubi TV",
-      "icon": "https://play-lh.googleusercontent.com/JcI8o5IHBMbNZ3tNE88Xnw8nwZYMZghNRTJ8JaiU_jXA4J2ShN1kybxOColfQW5UeRyykv3AFL6TcrmHGTRL9g",
-      "url": "https://play.google.com/store/apps/details?id=com.tubitv",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.864773,
-      "ratingText": "4.9"
-    },
-    {
-      "rank": 28,
+      "rank": 26,
       "id": "com.einnovation.temu",
       "name": "Temu: Shop Like a Billionaire",
       "artist": "Temu",
@@ -344,11 +320,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.einnovation.temu",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.478046,
+      "rating": 4.4779005,
       "ratingText": "4.5"
     },
     {
-      "rank": 29,
+      "rank": 27,
+      "id": "com.wbd.stream",
+      "name": "HBO Max: Stream TV & Movies",
+      "artist": "WarnerMedia Global Digital Services, LLC",
+      "icon": "https://play-lh.googleusercontent.com/wKJ5hN5CmSBWXPBVYYuRENzcEVb7FB6NyibjKqPT4SB0eoZ7Fww2jq-OhUDCxEPGALrSekQaazrHLSBwVb6T4A",
+      "url": "https://play.google.com/store/apps/details?id=com.wbd.stream",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.8045387,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 28,
       "id": "com.tiktok.lite.go",
       "name": "TikTok Lite - Faster TikTok",
       "artist": "TikTok Pte. Ltd.",
@@ -356,8 +344,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.tiktok.lite.go",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.197425,
+      "rating": 4.192217,
       "ratingText": "4.2"
+    },
+    {
+      "rank": 29,
+      "id": "com.tubitv",
+      "name": "Tubi: Free Movies & Live TV",
+      "artist": "Tubi TV",
+      "icon": "https://play-lh.googleusercontent.com/JcI8o5IHBMbNZ3tNE88Xnw8nwZYMZghNRTJ8JaiU_jXA4J2ShN1kybxOColfQW5UeRyykv3AFL6TcrmHGTRL9g",
+      "url": "https://play.google.com/store/apps/details?id=com.tubitv",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.864821,
+      "ratingText": "4.9"
     },
     {
       "rank": 30,
@@ -368,23 +368,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.72235,
+      "rating": 4.7223206,
       "ratingText": "4.7"
     },
     {
       "rank": 31,
-      "id": "com.wendys.nutritiontool",
-      "name": "Wendy’s",
-      "artist": "Wendy's Int'l., LLC",
-      "icon": "https://play-lh.googleusercontent.com/bpNY8LIFST6GTTrv_pVA72_otqzOkK4NoBo4UT5zL1f6jKmfX34ddlIjSgmv6GDg5OuoIFtsxboZHOd44DuS8g",
-      "url": "https://play.google.com/store/apps/details?id=com.wendys.nutritiontool",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.707069,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 32,
       "id": "com.whatnot_mobile",
       "name": "Whatnot: Shop, Sell, Connect",
       "artist": "Whatnot Inc.",
@@ -392,23 +380,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.whatnot_mobile",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7595654,
+      "rating": 4.759418,
       "ratingText": "4.8"
     },
     {
-      "rank": 33,
-      "id": "com.newleaf.app.android.victor",
-      "name": "ReelShort - Stream Drama & TV",
-      "artist": "NewLeaf Publishing",
-      "icon": "https://play-lh.googleusercontent.com/mzo4PnyNudAfdPmD7kPGoX0-OWqPgngejYRmiEkva1WCPvLfnA5n7CQWYJErwFGnGw-cg4zBXf8JOVVtrKM0HmI",
-      "url": "https://play.google.com/store/apps/details?id=com.newleaf.app.android.victor",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.7141654,
-      "ratingText": "3.7"
-    },
-    {
-      "rank": 34,
+      "rank": 32,
       "id": "com.walmart.android",
       "name": "Walmart: Shopping & Savings",
       "artist": "Walmart",
@@ -416,23 +392,35 @@
       "url": "https://play.google.com/store/apps/details?id=com.walmart.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.709417,
+      "rating": 4.7095094,
       "ratingText": "4.7"
     },
     {
-      "rank": 35,
-      "id": "com.reddit.frontpage",
-      "name": "Reddit",
-      "artist": "reddit Inc.",
-      "icon": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY",
-      "url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+      "rank": 33,
+      "id": "com.wendys.nutritiontool",
+      "name": "Wendy’s",
+      "artist": "Wendy's Int'l., LLC",
+      "icon": "https://play-lh.googleusercontent.com/bpNY8LIFST6GTTrv_pVA72_otqzOkK4NoBo4UT5zL1f6jKmfX34ddlIjSgmv6GDg5OuoIFtsxboZHOd44DuS8g",
+      "url": "https://play.google.com/store/apps/details?id=com.wendys.nutritiontool",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.5177145,
-      "ratingText": "4.5"
+      "rating": 4.706895,
+      "ratingText": "4.7"
     },
     {
-      "rank": 36,
+      "rank": 34,
+      "id": "com.newleaf.app.android.victor",
+      "name": "ReelShort - Stream Drama & TV",
+      "artist": "NewLeaf Publishing",
+      "icon": "https://play-lh.googleusercontent.com/mzo4PnyNudAfdPmD7kPGoX0-OWqPgngejYRmiEkva1WCPvLfnA5n7CQWYJErwFGnGw-cg4zBXf8JOVVtrKM0HmI",
+      "url": "https://play.google.com/store/apps/details?id=com.newleaf.app.android.victor",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.713694,
+      "ratingText": "3.7"
+    },
+    {
+      "rank": 35,
       "id": "com.fuego.theloadedteashop",
       "name": "The Loaded Tea Shop",
       "artist": "The Loaded Tea Shop",
@@ -440,8 +428,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.fuego.theloadedteashop",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.9578314,
+      "rating": 4.9613333,
       "ratingText": "5.0"
+    },
+    {
+      "rank": 36,
+      "id": "com.reddit.frontpage",
+      "name": "Reddit",
+      "artist": "reddit Inc.",
+      "icon": "https://play-lh.googleusercontent.com/8FVS0kvM60JwqZWRNzBIlwrZZxJa8vpli8IWaaTo8QXRe1PHmCNJ8UpWoXkGPV3jKEaTY2OVAeYoisOnGJXY",
+      "url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5175915,
+      "ratingText": "4.5"
     },
     {
       "rank": 37,
@@ -452,23 +452,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.dramawave.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4638586,
+      "rating": 4.4597673,
       "ratingText": "4.5"
     },
     {
       "rank": 38,
-      "id": "com.spotify.music",
-      "name": "Spotify: Music and Podcasts",
-      "artist": "Spotify AB",
-      "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA",
-      "url": "https://play.google.com/store/apps/details?id=com.spotify.music",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3492827,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 39,
       "id": "com.vibeshort.visualnovel.android",
       "name": "VibeShort: AI Short Dramas",
       "artist": "AGILE QUADRANT MEDIA LIMITED",
@@ -476,23 +464,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.vibeshort.visualnovel.android",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.48218,
+      "rating": 4.4802384,
       "ratingText": "4.5"
     },
     {
-      "rank": 40,
-      "id": "com.shopify.arrive",
-      "name": "Shop: Track, Pay, Discover",
-      "artist": "Shopify Inc.",
-      "icon": "https://play-lh.googleusercontent.com/Xz6JkG6gOYyB_Clk--dFNZa2eyu3T1bD8T1DQU7fe7jfBTpClPgjhBdrGe7MVFWTUBVaouhqzsHtYUEfOo4n",
-      "url": "https://play.google.com/store/apps/details?id=com.shopify.arrive",
+      "rank": 39,
+      "id": "com.spotify.music",
+      "name": "Spotify: Music and Podcasts",
+      "artist": "Spotify AB",
+      "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA",
+      "url": "https://play.google.com/store/apps/details?id=com.spotify.music",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.3756557,
-      "ratingText": "4.4"
+      "rating": 4.3492107,
+      "ratingText": "4.3"
     },
     {
-      "rank": 41,
+      "rank": 40,
       "id": "com.tmobile.tuesdays",
       "name": "T-Life",
       "artist": "T-Mobile USA",
@@ -500,20 +488,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.tmobile.tuesdays",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.593608,
+      "rating": 4.5938993,
       "ratingText": "4.6"
     },
     {
-      "rank": 42,
-      "id": "com.discord",
-      "name": "Discord - Talk, Play, Hang Out",
-      "artist": "Discord Inc.",
-      "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
-      "url": "https://play.google.com/store/apps/details?id=com.discord",
+      "rank": 41,
+      "id": "com.shopify.arrive",
+      "name": "Shop: Track, Pay, Discover",
+      "artist": "Shopify Inc.",
+      "icon": "https://play-lh.googleusercontent.com/Xz6JkG6gOYyB_Clk--dFNZa2eyu3T1bD8T1DQU7fe7jfBTpClPgjhBdrGe7MVFWTUBVaouhqzsHtYUEfOo4n",
+      "url": "https://play.google.com/store/apps/details?id=com.shopify.arrive",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.270837,
-      "ratingText": "4.3"
+      "rating": 4.374489,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 42,
+      "id": "com.identify.track.coinscope",
+      "name": "CoinScope: AI Identifier",
+      "artist": "speakapps.net",
+      "icon": "https://play-lh.googleusercontent.com/aC0Nd44SaG8s0DtmWDp48JWm8dOtLhD39mbuURnfF4mNTzIrlkZEuIvNWt16G-GKy8Ci7ufktZcpgkqyuomZXA",
+      "url": "https://play.google.com/store/apps/details?id=com.identify.track.coinscope",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.8137255,
+      "ratingText": "3.8"
     },
     {
       "rank": 43,
@@ -524,32 +524,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.enflick.android.TextNow",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6152124,
+      "rating": 4.6152053,
       "ratingText": "4.6"
     },
     {
       "rank": 44,
-      "id": "com.identify.track.coinscope",
-      "name": "CoinScope: AI Identifier",
-      "artist": "speakapps.net",
-      "icon": "https://play-lh.googleusercontent.com/aC0Nd44SaG8s0DtmWDp48JWm8dOtLhD39mbuURnfF4mNTzIrlkZEuIvNWt16G-GKy8Ci7ufktZcpgkqyuomZXA",
-      "url": "https://play.google.com/store/apps/details?id=com.identify.track.coinscope",
+      "id": "com.discord",
+      "name": "Discord - Talk, Play, Hang Out",
+      "artist": "Discord Inc.",
+      "icon": "https://play-lh.googleusercontent.com/w2DdjDHGSj3DQElQQM0_J3PsNsALS-WD3CBeH0aXOYceR-F3aT02gFonhoFzz-Tc9ec8Dx9cLqh48-tzIFcP",
+      "url": "https://play.google.com/store/apps/details?id=com.discord",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.8,
-      "ratingText": "3.8"
+      "rating": 4.2709928,
+      "ratingText": "4.3"
     },
     {
       "rank": 45,
-      "id": "com.freereels.app",
-      "name": "FreeReels - Dramas & Reels",
-      "artist": "SKYWORK AI PTE.LTD.",
-      "icon": "https://play-lh.googleusercontent.com/1ybMEp7xw4kTY-K7ocih3vcbTEyCEqaxerVB6tDT8WcE3k5zCRR-jhKwS6Ct0UXIorczCIat3wTV0QLiuoLPdbY",
-      "url": "https://play.google.com/store/apps/details?id=com.freereels.app",
+      "id": "com.dd.doordash",
+      "name": "DoorDash: Food, Grocery, More",
+      "artist": "DoorDash",
+      "icon": "https://play-lh.googleusercontent.com/daqnb5FdirTUewbv81mzwbnhD6_d1ITPYjM-XBFykk3QXRebKeaZLwWjyIbFKzLaEm6c12_wqVEHQhVrX3kO",
+      "url": "https://play.google.com/store/apps/details?id=com.dd.doordash",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.649674,
-      "ratingText": "4.6"
+      "rating": 4.6590996,
+      "ratingText": "4.7"
     },
     {
       "rank": 46,
@@ -560,35 +560,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.disney.disneyplus",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.42693,
+      "rating": 4.427193,
       "ratingText": "4.4"
     },
     {
       "rank": 47,
-      "id": "com.dd.doordash",
-      "name": "DoorDash: Food, Grocery, More",
-      "artist": "DoorDash",
-      "icon": "https://play-lh.googleusercontent.com/daqnb5FdirTUewbv81mzwbnhD6_d1ITPYjM-XBFykk3QXRebKeaZLwWjyIbFKzLaEm6c12_wqVEHQhVrX3kO",
-      "url": "https://play.google.com/store/apps/details?id=com.dd.doordash",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.659097,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 48,
-      "id": "com.pinterest",
-      "name": "Pinterest",
-      "artist": "Pinterest",
-      "icon": "https://play-lh.googleusercontent.com/VExMwhu9Fe5kz72YnPWP6mHrNA5WfgZ-PJMnBnQmXFpLncTAOaaHtK4b8w7b2xxGxtqycDatYslVyNSLucl9QA",
-      "url": "https://play.google.com/store/apps/details?id=com.pinterest",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.196625,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 49,
       "id": "com.doordash.driverapp",
       "name": "DoorDash - Dasher",
       "artist": "DoorDash",
@@ -596,8 +572,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.doordash.driverapp",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.544964,
+      "rating": 4.545143,
       "ratingText": "4.5"
+    },
+    {
+      "rank": 48,
+      "id": "com.freereels.app",
+      "name": "FreeReels - Dramas & Reels",
+      "artist": "SKYWORK AI PTE.LTD.",
+      "icon": "https://play-lh.googleusercontent.com/1ybMEp7xw4kTY-K7ocih3vcbTEyCEqaxerVB6tDT8WcE3k5zCRR-jhKwS6Ct0UXIorczCIat3wTV0QLiuoLPdbY",
+      "url": "https://play.google.com/store/apps/details?id=com.freereels.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6496363,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 49,
+      "id": "com.pinterest",
+      "name": "Pinterest",
+      "artist": "Pinterest",
+      "icon": "https://play-lh.googleusercontent.com/VExMwhu9Fe5kz72YnPWP6mHrNA5WfgZ-PJMnBnQmXFpLncTAOaaHtK4b8w7b2xxGxtqycDatYslVyNSLucl9QA",
+      "url": "https://play.google.com/store/apps/details?id=com.pinterest",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.1964664,
+      "ratingText": "4.2"
     },
     {
       "rank": 50,
@@ -608,23 +608,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.609956,
+      "rating": 4.610856,
       "ratingText": "4.6"
     },
     {
       "rank": 51,
-      "id": "com.zyhwplatform.shortplay",
-      "name": "FlickReels - Short Drama",
-      "artist": "FARSUNPTE.LTD.",
-      "icon": "https://play-lh.googleusercontent.com/CmQ5EeRcDO_gIzXMTCcgdleypz8fJtQFX2q4rE5P_cmP5cTzV58rFoZy9m0VJueR9uME098gvcW3GBw6wFS-",
-      "url": "https://play.google.com/store/apps/details?id=com.zyhwplatform.shortplay",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.476438,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 52,
       "id": "gov.dhs.tsa.mytsa",
       "name": "MyTSA",
       "artist": "TSA Mobile Team",
@@ -632,20 +620,32 @@
       "url": "https://play.google.com/store/apps/details?id=gov.dhs.tsa.mytsa",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.8044076,
+      "rating": 3.8021977,
       "ratingText": "3.8"
     },
     {
-      "rank": 53,
-      "id": "com.justplay.app",
-      "name": "JustPlay: Earn Money or Donate",
-      "artist": "JustPlay GmbH",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYeOAXIChEwSmeEyb3SDu7uLGBOtyKTXymwo0EjP4lpQgTQ2pNurZ6hofXRu14iWjMsc04auFdLuR4VKgS6G2wgiPm0ANg",
-      "url": "https://play.google.com/store/apps/details?id=com.justplay.app",
+      "rank": 52,
+      "id": "com.health100.launchers",
+      "name": "Health100",
+      "artist": "Health100",
+      "icon": "https://play-lh.googleusercontent.com/dvSVxnj5ZzgnWKtgBGvVjfC2d1-jHeDWiLQxollWe3ORksh0O0IEUmc60QjqmEPJqmNB3UVDQKPcbgHmxHCPp8w",
+      "url": "https://play.google.com/store/apps/details?id=com.health100.launchers",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.386065,
-      "ratingText": "4.4"
+      "rating": 4.5754476,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 53,
+      "id": "com.zyhwplatform.shortplay",
+      "name": "FlickReels - Short Drama",
+      "artist": "FARSUNPTE.LTD.",
+      "icon": "https://play-lh.googleusercontent.com/CmQ5EeRcDO_gIzXMTCcgdleypz8fJtQFX2q4rE5P_cmP5cTzV58rFoZy9m0VJueR9uME098gvcW3GBw6wFS-",
+      "url": "https://play.google.com/store/apps/details?id=com.zyhwplatform.shortplay",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.475115,
+      "ratingText": "4.5"
     },
     {
       "rank": 54,
@@ -656,11 +656,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.newreading.goodreels",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6637235,
+      "rating": 4.6634703,
       "ratingText": "4.7"
     },
     {
       "rank": 55,
+      "id": "com.justplay.app",
+      "name": "JustPlay: Earn Money or Donate",
+      "artist": "JustPlay GmbH",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYeOAXIChEwSmeEyb3SDu7uLGBOtyKTXymwo0EjP4lpQgTQ2pNurZ6hofXRu14iWjMsc04auFdLuR4VKgS6G2wgiPm0ANg",
+      "url": "https://play.google.com/store/apps/details?id=com.justplay.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3863854,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 56,
       "id": "com.freecash.app2",
       "name": "Freecash: Get Rewarded",
       "artist": "Freecash",
@@ -668,19 +680,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.freecash.app2",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6002483,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 56,
-      "id": "com.health100.launchers",
-      "name": "Health100",
-      "artist": "Health100",
-      "icon": "https://play-lh.googleusercontent.com/dvSVxnj5ZzgnWKtgBGvVjfC2d1-jHeDWiLQxollWe3ORksh0O0IEUmc60QjqmEPJqmNB3UVDQKPcbgHmxHCPp8w",
-      "url": "https://play.google.com/store/apps/details?id=com.health100.launchers",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5528455,
+      "rating": 4.599944,
       "ratingText": "4.6"
     },
     {
@@ -692,7 +692,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.paypal.android.p2pmobile",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.168096,
+      "rating": 4.1674705,
       "ratingText": "4.2"
     },
     {
@@ -704,7 +704,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4344506,
+      "rating": 4.4341917,
       "ratingText": "4.4"
     },
     {
@@ -716,59 +716,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.deepstash",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6579943,
+      "rating": 4.6566534,
       "ratingText": "4.7"
     },
     {
       "rank": 60,
-      "id": "com.heyreels.shortdrama.tv",
-      "name": "HeyReels: Short Drama TV",
-      "artist": "NamNH",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaGor10k1xVTgEZMcSh_NAtZO0YJQnbRrBa3fZgw_JG_D_abNgUqwPzQRxvX8xdTvuBfnSHE9if44UoMe_gPQguGORtM0o",
-      "url": "https://play.google.com/store/apps/details?id=com.heyreels.shortdrama.tv",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.096774,
-      "ratingText": "4.1"
-    },
-    {
-      "rank": 61,
-      "id": "com.roku.remote",
-      "name": "Roku Remote (Official)",
-      "artist": "Roku, Inc. & its affiliates",
-      "icon": "https://play-lh.googleusercontent.com/21eJBS-mRlwcH6hT_rcem2J4zCUX8KsJXmCTHHb616N3wxdTsAo47wwimNBpcm173MqF0ejJKXC1Z5QxDtb51L8",
-      "url": "https://play.google.com/store/apps/details?id=com.roku.remote",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.7107763,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 62,
-      "id": "tv.pluto.android",
-      "name": "Pluto TV: Watch Free Movies/TV",
-      "artist": "Pluto, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/O6MtMEvYNmr-I_cntqWT2Lq8L5Y5bG01V5udGLT8-8LcpNzeeOCDjgaX-mQEushfwrLjT74nVJMlmSgeIxtP",
-      "url": "https://play.google.com/store/apps/details?id=tv.pluto.android",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.7830465,
-      "ratingText": "3.8"
-    },
-    {
-      "rank": 63,
-      "id": "com.indeed.android.jobsearch",
-      "name": "Indeed Job Search",
-      "artist": "Indeed Jobs",
-      "icon": "https://play-lh.googleusercontent.com/w6ltLlZlgLQYlmaMvbVyyttJAI3rXLjoz0i2pW9lltNTxRk9bQF7HmwkelKPWjVk_s6Et-VCFKhJzsyeC9xNNA",
-      "url": "https://play.google.com/store/apps/details?id=com.indeed.android.jobsearch",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.697885,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 64,
       "id": "com.kalshi.mobile",
       "name": "Kalshi: Trade Sports & Events",
       "artist": "KalshiEX LLC",
@@ -776,11 +728,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.kalshi.mobile",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7172685,
+      "rating": 4.7176447,
       "ratingText": "4.7"
     },
     {
-      "rank": 65,
+      "rank": 61,
       "id": "com.onefinance.one",
       "name": "OnePay – Mobile Banking",
       "artist": "ONE Finance, Inc.",
@@ -788,11 +740,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.onefinance.one",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7659335,
+      "rating": 4.7660065,
       "ratingText": "4.8"
     },
     {
-      "rank": 66,
+      "rank": 62,
+      "id": "com.indeed.android.jobsearch",
+      "name": "Indeed Job Search",
+      "artist": "Indeed Jobs",
+      "icon": "https://play-lh.googleusercontent.com/w6ltLlZlgLQYlmaMvbVyyttJAI3rXLjoz0i2pW9lltNTxRk9bQF7HmwkelKPWjVk_s6Et-VCFKhJzsyeC9xNNA",
+      "url": "https://play.google.com/store/apps/details?id=com.indeed.android.jobsearch",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6978707,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 63,
       "id": "com.venmo",
       "name": "Venmo",
       "artist": "PayPal Mobile",
@@ -800,11 +764,35 @@
       "url": "https://play.google.com/store/apps/details?id=com.venmo",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.950997,
+      "rating": 3.9509256,
       "ratingText": "4.0"
     },
     {
-      "rank": 67,
+      "rank": 64,
+      "id": "com.roku.remote",
+      "name": "Roku Remote (Official)",
+      "artist": "Roku, Inc. & its affiliates",
+      "icon": "https://play-lh.googleusercontent.com/21eJBS-mRlwcH6hT_rcem2J4zCUX8KsJXmCTHHb616N3wxdTsAo47wwimNBpcm173MqF0ejJKXC1Z5QxDtb51L8",
+      "url": "https://play.google.com/store/apps/details?id=com.roku.remote",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.710852,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 65,
+      "id": "tv.pluto.android",
+      "name": "Pluto TV: Watch Free Movies/TV",
+      "artist": "Pluto, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/O6MtMEvYNmr-I_cntqWT2Lq8L5Y5bG01V5udGLT8-8LcpNzeeOCDjgaX-mQEushfwrLjT74nVJMlmSgeIxtP",
+      "url": "https://play.google.com/store/apps/details?id=tv.pluto.android",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.7832835,
+      "ratingText": "3.8"
+    },
+    {
+      "rank": 66,
       "id": "com.mcdonalds.app",
       "name": "McDonald's",
       "artist": "McDonalds USA, LLC",
@@ -812,20 +800,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.mcdonalds.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.9126174,
+      "rating": 3.9126105,
       "ratingText": "3.9"
     },
     {
-      "rank": 68,
-      "id": "com.newsbreak.crimeradar",
-      "name": "CrimeRadar by TownTalk",
-      "artist": "TownTalk Labs LLC",
-      "icon": "https://play-lh.googleusercontent.com/3b7_a7m50wFj68Afd6q0bhq2HPTWQlgeViv9B9tEbhChS3h4nVTo-HotZF4OmShKwT2_zhNAr3alwYRWBjiC_g",
-      "url": "https://play.google.com/store/apps/details?id=com.newsbreak.crimeradar",
+      "rank": 67,
+      "id": "com.heyreels.shortdrama.tv",
+      "name": "HeyReels: Short Drama TV",
+      "artist": "NamNH",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaGor10k1xVTgEZMcSh_NAtZO0YJQnbRrBa3fZgw_JG_D_abNgUqwPzQRxvX8xdTvuBfnSHE9if44UoMe_gPQguGORtM0o",
+      "url": "https://play.google.com/store/apps/details?id=com.heyreels.shortdrama.tv",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.803143,
-      "ratingText": "4.8"
+      "rating": 4.064516,
+      "ratingText": "4.1"
+    },
+    {
+      "rank": 68,
+      "id": "com.vizio.vue.launcher",
+      "name": "VIZIO",
+      "artist": "VIZIO",
+      "icon": "https://play-lh.googleusercontent.com/FRrQ-rFa8f_QaVl7qRnSdf087QspcJtuxaw6SV8jk0mW66n8602kCjkWIACLvL9fpXHFDPURajkE0mpBXamZkA",
+      "url": "https://play.google.com/store/apps/details?id=com.vizio.vue.launcher",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.1568904,
+      "ratingText": "4.2"
     },
     {
       "rank": 69,
@@ -836,35 +836,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.amazon.avod.thirdpartyclient",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.676502,
+      "rating": 4.6762295,
       "ratingText": "4.7"
     },
     {
       "rank": 70,
-      "id": "com.vizio.vue.launcher",
-      "name": "VIZIO",
-      "artist": "VIZIO",
-      "icon": "https://play-lh.googleusercontent.com/FRrQ-rFa8f_QaVl7qRnSdf087QspcJtuxaw6SV8jk0mW66n8602kCjkWIACLvL9fpXHFDPURajkE0mpBXamZkA",
-      "url": "https://play.google.com/store/apps/details?id=com.vizio.vue.launcher",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.155892,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 71,
-      "id": "com.roku.web.trc",
-      "name": "Roku App (Official)",
-      "artist": "Roku, Inc. & its affiliates",
-      "icon": "https://play-lh.googleusercontent.com/PKk4XUqPzxMnRdngQQcgzTKNvqPA4B93LgmwVICzvzJlX2ZRlCix41UIxCQEniAnBeneaexNyKmHKe2DazQEGA",
-      "url": "https://play.google.com/store/apps/details?id=com.roku.web.trc",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.572621,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 72,
       "id": "com.onedebit.chime",
       "name": "Chime – Fee-Free Banking",
       "artist": "Chime",
@@ -872,8 +848,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.onedebit.chime",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7480984,
+      "rating": 4.7481356,
       "ratingText": "4.7"
+    },
+    {
+      "rank": 71,
+      "id": "com.newsbreak.crimeradar",
+      "name": "CrimeRadar by TownTalk",
+      "artist": "TownTalk Labs LLC",
+      "icon": "https://play-lh.googleusercontent.com/3b7_a7m50wFj68Afd6q0bhq2HPTWQlgeViv9B9tEbhChS3h4nVTo-HotZF4OmShKwT2_zhNAr3alwYRWBjiC_g",
+      "url": "https://play.google.com/store/apps/details?id=com.newsbreak.crimeradar",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.802835,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 72,
+      "id": "com.roku.web.trc",
+      "name": "Roku App (Official)",
+      "artist": "Roku, Inc. & its affiliates",
+      "icon": "https://play-lh.googleusercontent.com/PKk4XUqPzxMnRdngQQcgzTKNvqPA4B93LgmwVICzvzJlX2ZRlCix41UIxCQEniAnBeneaexNyKmHKe2DazQEGA",
+      "url": "https://play.google.com/store/apps/details?id=com.roku.web.trc",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.5577235,
+      "ratingText": "4.6"
     },
     {
       "rank": 73,
@@ -884,20 +884,20 @@
       "url": "https://play.google.com/store/apps/details?id=com.particlenews.newsbreak",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6188498,
+      "rating": 4.618767,
       "ratingText": "4.6"
     },
     {
       "rank": 74,
-      "id": "com.scatterlab.messenger",
-      "name": "zeta: AI Chat, Story, Play",
-      "artist": "Scatter Lab, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/7BHCCDafgblr3UBNNx-ELJ_Ni1mA_iesxlPnyAQXXR1AeHtjwgNLmSRqWXlJg7EhKuE5__EvkoRmycKTQ3X_",
-      "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger",
+      "id": "com.konylabs.capitalone",
+      "name": "Capital One Mobile",
+      "artist": "Capital One Services, LLC",
+      "icon": "https://play-lh.googleusercontent.com/FhU7kvb6c-GS7x4wXOR-Cfkx7q6nzwgOAhdNJgByxTg6nPOd7QgB6wSxaqtLaP8u8akLSCW_HLtaFX-I_wsFaqk",
+      "url": "https://play.google.com/store/apps/details?id=com.konylabs.capitalone",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.0899296,
-      "ratingText": "4.1"
+      "rating": 4.5207877,
+      "ratingText": "4.5"
     },
     {
       "rank": 75,
@@ -908,23 +908,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.kids",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.2103977,
+      "rating": 4.210372,
       "ratingText": "4.2"
     },
     {
       "rank": 76,
-      "id": "com.localaiapp.scoops",
-      "name": "Scoopz: Real Life, Real Videos",
-      "artist": "Local AI, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/Lm1Lyl9fN-E0QCmqzMvYOGfnEJ2zK6jGRlquVxY35QBVspVr1LkY6Qb4hpuAchXpQ3harkLmIN12nmnbQ0F15g",
-      "url": "https://play.google.com/store/apps/details?id=com.localaiapp.scoops",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6423697,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 77,
       "id": "com.google.android.apps.antigravity",
       "name": "Google Antigravity",
       "artist": "Google LLC",
@@ -932,83 +920,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.antigravity",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.2436976,
+      "rating": 4.21,
       "ratingText": "4.2"
+    },
+    {
+      "rank": 77,
+      "id": "com.scatterlab.messenger",
+      "name": "zeta: AI Chat, Story, Play",
+      "artist": "Scatter Lab, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/7BHCCDafgblr3UBNNx-ELJ_Ni1mA_iesxlPnyAQXXR1AeHtjwgNLmSRqWXlJg7EhKuE5__EvkoRmycKTQ3X_",
+      "url": "https://play.google.com/store/apps/details?id=com.scatterlab.messenger",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.077246,
+      "ratingText": "4.1"
     },
     {
       "rank": 78,
-      "id": "com.alibaba.aliexpresshd",
-      "name": "AliExpress - Shopping App",
-      "artist": "Alibaba Mobile",
-      "icon": "https://play-lh.googleusercontent.com/-26EaFSeFE-GPfgjA98H_ukuK2AEN0ZlMNB9lECGJDxUSG7G20emcnXaHrM5fL2d7mCi3O825iShQvn2J0ZY",
-      "url": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.2053294,
-      "ratingText": "4.2"
-    },
-    {
-      "rank": 79,
-      "id": "com.google.android.youtube",
-      "name": "YouTube",
-      "artist": "Google LLC",
-      "icon": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg",
-      "url": "https://play.google.com/store/apps/details?id=com.google.android.youtube",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.8061585,
-      "ratingText": "3.8"
-    },
-    {
-      "rank": 80,
-      "id": "com.konylabs.capitalone",
-      "name": "Capital One Mobile",
-      "artist": "Capital One Services, LLC",
-      "icon": "https://play-lh.googleusercontent.com/FhU7kvb6c-GS7x4wXOR-Cfkx7q6nzwgOAhdNJgByxTg6nPOd7QgB6wSxaqtLaP8u8akLSCW_HLtaFX-I_wsFaqk",
-      "url": "https://play.google.com/store/apps/details?id=com.konylabs.capitalone",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.5207305,
-      "ratingText": "4.5"
-    },
-    {
-      "rank": 81,
-      "id": "jbl.stc.com",
-      "name": "JBL Headphones",
-      "artist": "Harman Consumer, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/e7xTF33yOM_GwVYdV5CXPvZv-pQvlFnon2dNQ8HOH951G7zxiGjclt4UcmlX6jBPOv5YMu1NjY8uNPfy6GUMiVo",
-      "url": "https://play.google.com/store/apps/details?id=jbl.stc.com",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.6131063,
-      "ratingText": "4.6"
-    },
-    {
-      "rank": 82,
-      "id": "com.depop",
-      "name": "Depop - Buy & Sell Clothes",
-      "artist": "Depop",
-      "icon": "https://play-lh.googleusercontent.com/HYpeXeDKSG0RDTvrjalnl7u10iGq6HssOpKtTaAKcJ_k3VXvVTgouVBvusUBzXWHDyiEXVoGNx3adVROGXjC8MU",
-      "url": "https://play.google.com/store/apps/details?id=com.depop",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.7879457,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 83,
-      "id": "com.google.android.apps.authenticator2",
-      "name": "Google Authenticator",
-      "artist": "Google LLC",
-      "icon": "https://play-lh.googleusercontent.com/4qyuLCJkVpVfoIeu6b0ld6LkKzPHHby9ZilLbxhUZLK4f64o65oHGW-ZsuVe3LAWDVuIZpkQISmmVvA4-qnofw",
-      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 3.8857195,
-      "ratingText": "3.9"
-    },
-    {
-      "rank": 84,
       "id": "com.apple.movetoios",
       "name": "Move to iOS",
       "artist": "Apple",
@@ -1016,59 +944,83 @@
       "url": "https://play.google.com/store/apps/details?id=com.apple.movetoios",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.5652378,
+      "rating": 3.5640302,
       "ratingText": "3.6"
     },
     {
-      "rank": 85,
-      "id": "com.dealseekorg.dealseek",
-      "name": "DealSeek: Coupons & Discounts",
-      "artist": "DealSeek LLC",
-      "icon": "https://play-lh.googleusercontent.com/-BloZ64DbcUpLcfM6c9mHB_WvgynNPrT0Oe2Mbh6h82K5YermHsnB_CL0H4lNDTNXpz_shjM9XzrYgT1TRij",
-      "url": "https://play.google.com/store/apps/details?id=com.dealseekorg.dealseek",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.83,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 86,
-      "id": "co.vybs.app",
-      "name": "VYBS: Play & Earn Rewards",
-      "artist": "VYBS ENTERTAINMENT",
-      "icon": "https://play-lh.googleusercontent.com/xR5d-PcoKz73zT90VP2SiPPsFSCRJFHKZ-NXqABdXZEtdYcd5U2ImPcX2oBMnVnqG7U71KJAVhCXOVh97Xb7yQ",
-      "url": "https://play.google.com/store/apps/details?id=co.vybs.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.728026,
-      "ratingText": "4.7"
-    },
-    {
-      "rank": 87,
-      "id": "com.duolingo",
-      "name": "Duolingo: Learn Languages",
-      "artist": "Duolingo",
-      "icon": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg",
-      "url": "https://play.google.com/store/apps/details?id=com.duolingo",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.7513905,
-      "ratingText": "4.8"
-    },
-    {
-      "rank": 88,
-      "id": "com.alibaba.intl.android.apps.poseidon",
-      "name": "Alibaba.com - B2B marketplace",
+      "rank": 79,
+      "id": "com.alibaba.aliexpresshd",
+      "name": "AliExpress - Shopping App",
       "artist": "Alibaba Mobile",
-      "icon": "https://play-lh.googleusercontent.com/eSZC2nLJakBYTgk02Sh9VBmkn8TRaiGe9ZHnzkct_hFz55ev1aY0PKafk711JtfmCMP6leqx0O-UmyU_DvRuRQ",
-      "url": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon",
+      "icon": "https://play-lh.googleusercontent.com/-26EaFSeFE-GPfgjA98H_ukuK2AEN0ZlMNB9lECGJDxUSG7G20emcnXaHrM5fL2d7mCi3O825iShQvn2J0ZY",
+      "url": "https://play.google.com/store/apps/details?id=com.alibaba.aliexpresshd",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.356047,
-      "ratingText": "4.4"
+      "rating": 4.2052245,
+      "ratingText": "4.2"
     },
     {
-      "rank": 89,
+      "rank": 80,
+      "id": "com.localaiapp.scoops",
+      "name": "Scoopz: Real Life, Real Videos",
+      "artist": "Local AI, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/Lm1Lyl9fN-E0QCmqzMvYOGfnEJ2zK6jGRlquVxY35QBVspVr1LkY6Qb4hpuAchXpQ3harkLmIN12nmnbQ0F15g",
+      "url": "https://play.google.com/store/apps/details?id=com.localaiapp.scoops",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6423764,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 81,
+      "id": "com.google.android.youtube",
+      "name": "YouTube",
+      "artist": "Google LLC",
+      "icon": "https://play-lh.googleusercontent.com/QNmuZQc9I6Zbe3mWnSr0hycnENqGFCI5p3yE29Hkxtf22T0IWS6zTrpxULLyyjWpB7ONAXDsDQXnXcVWokl3eg",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.youtube",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.8061113,
+      "ratingText": "3.8"
+    },
+    {
+      "rank": 82,
+      "id": "com.google.android.apps.authenticator2",
+      "name": "Google Authenticator",
+      "artist": "Google LLC",
+      "icon": "https://play-lh.googleusercontent.com/4qyuLCJkVpVfoIeu6b0ld6LkKzPHHby9ZilLbxhUZLK4f64o65oHGW-ZsuVe3LAWDVuIZpkQISmmVvA4-qnofw",
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.8854167,
+      "ratingText": "3.9"
+    },
+    {
+      "rank": 83,
+      "id": "jbl.stc.com",
+      "name": "JBL Headphones",
+      "artist": "Harman Consumer, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/e7xTF33yOM_GwVYdV5CXPvZv-pQvlFnon2dNQ8HOH951G7zxiGjclt4UcmlX6jBPOv5YMu1NjY8uNPfy6GUMiVo",
+      "url": "https://play.google.com/store/apps/details?id=jbl.stc.com",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.6143,
+      "ratingText": "4.6"
+    },
+    {
+      "rank": 84,
+      "id": "com.depop",
+      "name": "Depop - Buy & Sell Clothes",
+      "artist": "Depop",
+      "icon": "https://play-lh.googleusercontent.com/HYpeXeDKSG0RDTvrjalnl7u10iGq6HssOpKtTaAKcJ_k3VXvVTgouVBvusUBzXWHDyiEXVoGNx3adVROGXjC8MU",
+      "url": "https://play.google.com/store/apps/details?id=com.depop",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.788303,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 85,
       "id": "com.azure.authenticator",
       "name": "Microsoft Authenticator",
       "artist": "Microsoft Corporation",
@@ -1076,35 +1028,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.azure.authenticator",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.61724,
+      "rating": 4.617123,
       "ratingText": "4.6"
     },
     {
-      "rank": 90,
-      "id": "io.unlo",
-      "name": "Unlocked: Get Paid",
-      "artist": "The Spotlight - Online Make Money Earning Apps",
-      "icon": "https://play-lh.googleusercontent.com/gcKHKvsPc8aafLqDCLQNbmq_akCWY-eiS5ZAPeBvGWVnM1CmintaFnH_nDz15hwkdIo6vM-MmHGCW8xQyDnrxQ",
-      "url": "https://play.google.com/store/apps/details?id=io.unlo",
+      "rank": 86,
+      "id": "com.dealseekorg.dealseek",
+      "name": "DealSeek: Coupons & Discounts",
+      "artist": "DealSeek LLC",
+      "icon": "https://play-lh.googleusercontent.com/-BloZ64DbcUpLcfM6c9mHB_WvgynNPrT0Oe2Mbh6h82K5YermHsnB_CL0H4lNDTNXpz_shjM9XzrYgT1TRij",
+      "url": "https://play.google.com/store/apps/details?id=com.dealseekorg.dealseek",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.430498,
-      "ratingText": "4.4"
+      "rating": 4.830862,
+      "ratingText": "4.8"
     },
     {
-      "rank": 91,
-      "id": "com.butterflylink.paradoor",
-      "name": "Paramia: Interactive Stories",
-      "artist": "Paramia",
-      "icon": "https://play-lh.googleusercontent.com/okPcvYIM2WaFtFz8U-0L8k-_gk4yMtxKW7Tu-U7HHFjEX15_gnRzWkZ7X-23g5pL84AZbwLvk39gbwpkCDceyQ",
-      "url": "https://play.google.com/store/apps/details?id=com.butterflylink.paradoor",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.3956523,
-      "ratingText": "4.4"
-    },
-    {
-      "rank": 92,
+      "rank": 87,
       "id": "com.ubercab",
       "name": "Uber: Rides, eats, hotels",
       "artist": "Uber Technologies, Inc.",
@@ -1112,8 +1052,68 @@
       "url": "https://play.google.com/store/apps/details?id=com.ubercab",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.742148,
+      "rating": 4.7420797,
       "ratingText": "4.7"
+    },
+    {
+      "rank": 88,
+      "id": "com.duolingo",
+      "name": "Duolingo: Learn Languages",
+      "artist": "Duolingo",
+      "icon": "https://play-lh.googleusercontent.com/pqFmHbv3xch90DSVOb5yPXiTSzhRUNeKwayFQog3ljIBfvDGyUBAJv7wX1ympc5mE__G6Mult5pd4siYXsp4Bg",
+      "url": "https://play.google.com/store/apps/details?id=com.duolingo",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.7514076,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 89,
+      "id": "com.alibaba.intl.android.apps.poseidon",
+      "name": "Alibaba.com - B2B marketplace",
+      "artist": "Alibaba Mobile",
+      "icon": "https://play-lh.googleusercontent.com/eSZC2nLJakBYTgk02Sh9VBmkn8TRaiGe9ZHnzkct_hFz55ev1aY0PKafk711JtfmCMP6leqx0O-UmyU_DvRuRQ",
+      "url": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.3558383,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 90,
+      "id": "co.vybs.app",
+      "name": "VYBS: Play & Earn Rewards",
+      "artist": "VYBS ENTERTAINMENT",
+      "icon": "https://play-lh.googleusercontent.com/xR5d-PcoKz73zT90VP2SiPPsFSCRJFHKZ-NXqABdXZEtdYcd5U2ImPcX2oBMnVnqG7U71KJAVhCXOVh97Xb7yQ",
+      "url": "https://play.google.com/store/apps/details?id=co.vybs.app",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.727199,
+      "ratingText": "4.7"
+    },
+    {
+      "rank": 91,
+      "id": "io.unlo",
+      "name": "Unlocked: Get Paid",
+      "artist": "The Spotlight - Online Make Money Earning Apps",
+      "icon": "https://play-lh.googleusercontent.com/gcKHKvsPc8aafLqDCLQNbmq_akCWY-eiS5ZAPeBvGWVnM1CmintaFnH_nDz15hwkdIo6vM-MmHGCW8xQyDnrxQ",
+      "url": "https://play.google.com/store/apps/details?id=io.unlo",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.4368467,
+      "ratingText": "4.4"
+    },
+    {
+      "rank": 92,
+      "id": "com.butterflylink.paradoor",
+      "name": "Paramia: Interactive Stories",
+      "artist": "Paramia",
+      "icon": "https://play-lh.googleusercontent.com/okPcvYIM2WaFtFz8U-0L8k-_gk4yMtxKW7Tu-U7HHFjEX15_gnRzWkZ7X-23g5pL84AZbwLvk39gbwpkCDceyQ",
+      "url": "https://play.google.com/store/apps/details?id=com.butterflylink.paradoor",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.383929,
+      "ratingText": "4.4"
     },
     {
       "rank": 93,
@@ -1124,23 +1124,11 @@
       "url": "https://play.google.com/store/apps/details?id=com.aofl.abcmouse",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.596485,
+      "rating": 4.598556,
       "ratingText": "4.6"
     },
     {
       "rank": 94,
-      "id": "com.drama.short.lovereels",
-      "name": "Drama Short: Love Reels",
-      "artist": "Lanie",
-      "icon": "https://play-lh.googleusercontent.com/sPaMJd29_7ru-6GOX4SnPw2vIereal7iFnq1W8ggisPXmj-XpwLVP8xrWx3uHqFVTVwA63IjpHHwuuniiQbTIeE",
-      "url": "https://play.google.com/store/apps/details?id=com.drama.short.lovereels",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.263158,
-      "ratingText": "4.3"
-    },
-    {
-      "rank": 95,
       "id": "com.peacocktv.peacockandroid",
       "name": "Peacock TV: Stream TV & Movies",
       "artist": "Peacock TV LLC",
@@ -1148,20 +1136,32 @@
       "url": "https://play.google.com/store/apps/details?id=com.peacocktv.peacockandroid",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.6053567,
+      "rating": 4.605681,
       "ratingText": "4.6"
     },
     {
-      "rank": 96,
-      "id": "com.canva.editor",
-      "name": "Canva: AI Photo & Video Editor",
-      "artist": "Canva",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaj33YA2y0x4UMwV49HJg0DET4Q8zLHpf7DZc0bVFyzpu6e3I_9k9WXysw1ilzWdUmnlY02X2yrhkJCVf5M3YFRgtRs8",
-      "url": "https://play.google.com/store/apps/details?id=com.canva.editor",
+      "rank": 95,
+      "id": "com.drama.short.lovereels",
+      "name": "Drama Short: Love Reels",
+      "artist": "Lanie",
+      "icon": "https://play-lh.googleusercontent.com/sPaMJd29_7ru-6GOX4SnPw2vIereal7iFnq1W8ggisPXmj-XpwLVP8xrWx3uHqFVTVwA63IjpHHwuuniiQbTIeE",
+      "url": "https://play.google.com/store/apps/details?id=com.drama.short.lovereels",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.7880836,
-      "ratingText": "4.8"
+      "rating": 4.22549,
+      "ratingText": "4.2"
+    },
+    {
+      "rank": 96,
+      "id": "com.camera.filter.finger.handtracking",
+      "name": "Hand Tracking: Magic Effects",
+      "artist": "Doly Studio",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYTlSs1Fime8LVleHtk1aJKudmqxph796Cp_HfSbYL2LBF_J6qgrASPPiZ46VAxthvjlB76p4IMctfMqe77KbXd7vPrvqQ",
+      "url": "https://play.google.com/store/apps/details?id=com.camera.filter.finger.handtracking",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 3.9908257,
+      "ratingText": "4.0"
     },
     {
       "rank": 97,
@@ -1172,11 +1172,23 @@
       "url": "https://play.google.com/store/apps/details?id=com.xstudios.cleanx",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.4086227,
+      "rating": 4.4077415,
       "ratingText": "4.4"
     },
     {
       "rank": 98,
+      "id": "com.canva.editor",
+      "name": "Canva: AI Photo & Video Editor",
+      "artist": "Canva",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZdaj33YA2y0x4UMwV49HJg0DET4Q8zLHpf7DZc0bVFyzpu6e3I_9k9WXysw1ilzWdUmnlY02X2yrhkJCVf5M3YFRgtRs8",
+      "url": "https://play.google.com/store/apps/details?id=com.canva.editor",
+      "price": 0,
+      "priceLabel": "免费",
+      "rating": 4.788045,
+      "ratingText": "4.8"
+    },
+    {
+      "rank": 99,
       "id": "net.frameo.app",
       "name": "Frameo: Share to photo frames",
       "artist": "Frameo",
@@ -1184,11 +1196,11 @@
       "url": "https://play.google.com/store/apps/details?id=net.frameo.app",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 4.758643,
+      "rating": 4.758054,
       "ratingText": "4.8"
     },
     {
-      "rank": 99,
+      "rank": 100,
       "id": "com.instagram.barcelona",
       "name": "Threads",
       "artist": "Instagram",
@@ -1196,20 +1208,8 @@
       "url": "https://play.google.com/store/apps/details?id=com.instagram.barcelona",
       "price": 0,
       "priceLabel": "免费",
-      "rating": 3.9774885,
+      "rating": 3.9770064,
       "ratingText": "4.0"
-    },
-    {
-      "rank": 100,
-      "id": "com.cbs.app",
-      "name": "Paramount+",
-      "artist": "CBS Interactive, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/k1l4W88OoOaTutOXjcZFAYaDWixhb9CDH3CyexsrtSYDFPbGr05qDsDNE6FTx2uDTM9SexZGfc9S6wHyqZF8Uw8",
-      "url": "https://play.google.com/store/apps/details?id=com.cbs.app",
-      "price": 0,
-      "priceLabel": "免费",
-      "rating": 4.1464777,
-      "ratingText": "4.1"
     }
   ]
 }
